@@ -54,6 +54,11 @@ export const ProtocolCard: React.FC<ProtocolCardProps> = ({
           {protocol.setting}
         </p>
 
+        {protocol.reference && (
+          <p className="mt-1 text-[10px] leading-snug text-slate-400 dark:text-slate-500">
+            Ref.: {protocol.reference}
+          </p>
+        )}
         {badges.map((b) => (
           <p key={b.label} className="mt-1.5 text-[11px] font-bold text-rose-700 dark:text-rose-300">
             ⚠ {b.label} — conferir item a item

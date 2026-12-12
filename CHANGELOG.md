@@ -2,6 +2,17 @@
 
 Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/); versionamento semântico.
 
+## [1.2.0] - 2026-12-12
+
+### Adicionado
+- Referência clínica visível em **todos** os itens da base (90 medicações, 27 protocolos, 8 evoluções), com hierarquia diretriz brasileira > internacional > bula ANVISA/RENAME e política de revisão semestral em `docs/FONTES-CLINICAS.md`. Teste automatizado falha se algum item ficar sem referência. A referência não entra no texto copiado para o MV/G2i.
+
+### Corrigido
+- Sulfato ferroso/ácido fólico: separadas profilaxia (40 mg Fe + folato 0,4 mg/dia; 5 mg só alto risco) e anemia ferropriva na gestação (60–200 mg/dia de ferro elementar).
+- CAD: limiar de potássio unificado pela ADA (não iniciar insulina se K+ < 3,3; repor junto entre 3,3–5,2).
+- Prednisona: esquemas por GINA/GOLD e retirada da indicação de alta de anafilaxia; fenoterol sem uso em hipercalemia e com preferência explícita por salbutamol.
+- Sepse: item de volume alinhado ao cristaloide balanceado e gatilho de vasopressina; atestado sem CPF/RG e com a Resolução CFM 2.381/2024.
+
 ## [1.1.0] - 2026-12-12
 
 ### Adicionado

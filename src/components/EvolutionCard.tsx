@@ -34,6 +34,11 @@ export const EvolutionCard: React.FC<EvolutionCardProps> = ({
           {evolution.title}
         </h3>
 
+        {evolution.reference && (
+          <p className="mt-1 text-[10px] leading-snug text-slate-400 dark:text-slate-500">
+            Ref.: {evolution.reference}
+          </p>
+        )}
         <pre className="mt-2.5 p-3 rounded-xl bg-clinical-subtle/70 dark:bg-clinical-darkBg border border-clinical-border dark:border-clinical-darkBorder font-mono text-[11px] text-slate-700 dark:text-slate-300 whitespace-pre-wrap max-h-40 overflow-y-auto leading-relaxed">
           {evolution.content}
         </pre>

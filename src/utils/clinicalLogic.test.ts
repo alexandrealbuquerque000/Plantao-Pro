@@ -33,6 +33,15 @@ test('database loads all 90 medications, 27 protocols, and 8 evolutions', () => 
   assert.equal(INITIAL_CLINICAL_DATABASE.evolutions.length, 8);
 });
 
+test('every bundled item carries a clinical reference (sem dose sem lastro)', () => {
+  const semRef = [
+    ...INITIAL_CLINICAL_DATABASE.medications,
+    ...INITIAL_CLINICAL_DATABASE.protocols,
+    ...INITIAL_CLINICAL_DATABASE.evolutions,
+  ].filter((item) => !item.reference || item.reference.trim().length < 10);
+  assert.deepEqual(semRef.map((i) => i.id), []);
+});
+
 test('normalizeStr strips diacritics and lowercases', () => {
   assert.equal(normalizeStr('Pré-Eclâmpsia Ácido'), 'pre-eclampsia acido');
 });

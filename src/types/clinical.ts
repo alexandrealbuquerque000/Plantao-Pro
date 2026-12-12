@@ -36,6 +36,8 @@ export interface Medication {
   weightRule?: string;
   /** Alerta de segurança na gestação/lactação exibido no card (revisado em docs/FONTES-CLINICAS.md). */
   pregnancyAlert?: string;
+  /** Fonte que sustenta dose/conduta (ver docs/FONTES-CLINICAS.md). Obrigatória na base oficial. */
+  reference?: string;
   builder?: MedicationBuilder;
   regimens: MedicationRegimen[];
 }
@@ -57,6 +59,8 @@ export interface Protocol {
   cid: string;
   items: ProtocolItem[];
   conduct: string;
+  /** Fonte que sustenta a conduta (ver docs/FONTES-CLINICAS.md). Obrigatória na base oficial. */
+  reference?: string;
   orientations: string;
 }
 
@@ -65,6 +69,8 @@ export interface EvolutionModel {
   category: string;
   title: string;
   tags?: string;
+  /** Fonte/norma que sustenta o modelo (ver docs/FONTES-CLINICAS.md). */
+  reference?: string;
   content: string;
 }
 

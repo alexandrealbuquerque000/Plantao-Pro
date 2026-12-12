@@ -1,9 +1,26 @@
-# Fontes clínicas da revisão
+# Fontes clínicas — política e revisão
 
-Revisão clínica da base (`src/data/clinicalDatabase.json`) feita em **12/12/2026**.
-Este aplicativo é apoio rápido de plantão: **confira sempre dose, via e
-contraindicações em fonte oficial e adapte ao paciente** (peso, função renal,
-idade gestacional, alergias e protocolo institucional).
+## Política de fontes (regra do projeto)
+
+- **Nenhuma dose, protocolo ou conduta sem referência.** Cada medicação,
+  protocolo e evolução da base oficial carrega o campo `reference` com a fonte
+  que sustenta dose/conduta, exibida no card/detalhe do aplicativo. Há teste
+  automatizado que falha se algum item ficar sem referência.
+- **Hierarquia:** diretriz brasileira (FEBRASGO, MS/PCDT, SBC, SBPT, SBP,
+  AMIB, ASBAI) > diretriz internacional (ACOG, AHA, SSC, ADA, GINA, GOLD,
+  WAO, OMS, ESC, IDSA) > bula oficial ANVISA/RENAME. Norma de prontuário e
+  atestado segue o CFM.
+- Onde não há fonte confiável confirmável, o item é marcado explicitamente
+  "conferir em fonte oficial antes de prescrever" — nunca dose sem lastro
+  silenciosa.
+- A referência **não vai no texto copiado** para o MV/G2i nem no receituário:
+  ela é lastro de consulta no aplicativo, não parte da prescrição.
+- **Revisão periódica:** revalidar a base a cada **6 meses** e sempre que uma
+  diretriz citada publicar edição nova. Última revisão: **12/12/2026**.
+  Próxima revisão programada: **junho/2027**.
+- Este aplicativo é apoio rápido de plantão: **confira sempre dose, via e
+  contraindicações em fonte oficial e adapte ao paciente** (peso, função
+  renal, idade gestacional, alergias e protocolo institucional).
 
 ## Ginecologia e obstetrícia
 
