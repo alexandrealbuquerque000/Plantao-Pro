@@ -24,7 +24,7 @@ jobs:
       - run: npm test
       - run: npm run build
         env:
-          VITE_BASE_PATH: /Plant-o-Pro/
+          VITE_BASE_PATH: /Plantao-Pro/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
