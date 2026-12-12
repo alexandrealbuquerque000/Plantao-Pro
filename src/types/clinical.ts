@@ -34,6 +34,8 @@ export interface Medication {
   presentation: string;
   dilution?: string;
   weightRule?: string;
+  /** Alerta de segurança na gestação/lactação exibido no card (revisado em docs/FONTES-CLINICAS.md). */
+  pregnancyAlert?: string;
   builder?: MedicationBuilder;
   regimens: MedicationRegimen[];
 }

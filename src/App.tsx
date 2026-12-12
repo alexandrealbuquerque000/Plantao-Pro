@@ -39,6 +39,7 @@ import {
   filterMedications,
   filterProtocols,
   formatProtocolText,
+  applyBundledBaseline,
   mergeClinicalDatabases,
 } from './utils/clinicalLogic';
 
@@ -97,7 +98,9 @@ function loadInitialDatabase(): ClinicalDatabase {
             localStorage.setItem(SEEN_EXPANSIONS_KEY, JSON.stringify(nextSeen));
           }
         }
-        return baseDb;
+        // Base oficial sempre por cima da salva: correções e medicações novas
+        // do site aparecem mesmo para quem já tinha base antiga no navegador.
+        return applyBundledBaseline(baseDb, INITIAL_CLINICAL_DATABASE);
       }
     }
   } catch {
@@ -467,8 +470,11 @@ export default function App() {
   }, []);
 
   const handleClearPad = useCallback(() => {
+    // Limpar tudo: itens, paciente e unidade (computador compartilhado).
     setActivePad([]);
-    showToast('Receita limpa', 'Todos os itens foram removidos da prancheta.');
+    setPatientName('');
+    setUnitName('');
+    showToast('Prancheta limpa', 'Itens, paciente e unidade removidos.');
   }, [showToast]);
 
   const handleCopyFullPrancheta = useCallback(() => {
@@ -737,8 +743,9 @@ export default function App() {
         </main>
 
         <footer className="max-w-6xl w-full mx-auto px-4 py-6 border-t border-clinical-border dark:border-clinical-darkBorder text-[11px] text-slate-500 dark:text-slate-400 flex flex-wrap items-center justify-between gap-2">
-          <span>
-            PlantãoPro — Guia clínico rápido, prescrições e protocolos hospitalares.
+          <span className="font-semibold text-amber-700 dark:text-amber-300">
+            ⚠ Confira sempre dose, via e contraindicações em fonte oficial
+            (bula/ANVISA, FEBRASGO, Ministério da Saúde) e adapte ao paciente.
           </span>
           <div className="flex items-center gap-3 flex-wrap">
             <span className="tabular-nums">

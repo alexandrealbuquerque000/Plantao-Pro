@@ -2,6 +2,17 @@
 
 Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/); versionamento semântico.
 
+## [1.1.0] - 2026-12-12
+
+### Adicionado
+- 19 medicações novas relevantes ao plantão/GO (misoprostol, metilergometrina, penicilina G cristalina, nitrofurantoína, fosfomicina, doxiciclina, gentamicina, meropenem, levetiracetam, heparina, metoprolol, digoxina, vasopressina, glicose 50%, ringer lactato, metoclopramida, dimenidrinato, progesterona e sulfato ferroso/ácido fólico) — base de 71 para 90 medicações.
+- Alerta de gestação visível nos cards de medicação e protocolo; aviso fixo para conferir dose em fonte oficial; busca por vários termos; botão "Limpar tudo" apaga itens, paciente e unidade.
+- `docs/FONTES-CLINICAS.md` com as fontes da revisão clínica.
+
+### Corrigido
+- Revisão clínica completa: analgesia na gestante com paracetamol como 1ª escolha (dipirona fora da rotina dos protocolos de GO e dose IV máxima corrigida), HPP com tranexâmico em até 3 h + metilergometrina/misoprostol, ITU na gestação com alternativas por cultura, anafilaxia sem corticoide rotineiro e sem teto de adrenalina, CAD sem bolus rotineiro e com trava de K+ 3,5, sepse com noradrenalina periférica, clopidogrel por estratégia/idade, hipercalemia com gluconato 30 mL e glicose 25 g, meningite com vancomicina condicionada, EME com levetiracetam e dengue grupo C atualizado.
+- A base salva no navegador agora recebe as correções e medicações novas do site (antes ficava presa à base antiga), preservando itens criados pelo usuário.
+
 ## [1.0.0] - 2026-12-12
 
 ### Adicionado

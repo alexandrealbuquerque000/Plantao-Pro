@@ -90,7 +90,7 @@ export const PranchetaDrawer: React.FC<PranchetaDrawerProps> = ({
               onClick={onClearPad}
               className="h-9 px-2.5 rounded-xl text-xs font-bold text-rose-600 dark:text-rose-400 hover:bg-rose-50 dark:hover:bg-rose-950/40 transition whitespace-nowrap"
             >
-              Limpar
+              Limpar tudo
             </button>
             <button
               type="button"

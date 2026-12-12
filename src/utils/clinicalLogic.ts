@@ -53,10 +53,20 @@ export function getSafetyBadges(
     norm.includes('ci gestacao') ||
     norm.includes('ibuprofeno') ||
     norm.includes('cetoprofeno') ||
+    norm.includes('naproxeno') ||
+    norm.includes('diclofenaco') ||
+    norm.includes('nimesulida') ||
     norm.includes('ciprofloxacino') ||
     norm.includes('levofloxacino') ||
+    norm.includes('doxiciclina') ||
     norm.includes('atorvastatina') ||
-    norm.includes('captopril')
+    norm.includes('captopril') ||
+    norm.includes('enalapril') ||
+    norm.includes('losartana') ||
+    norm.includes('varfarina') ||
+    norm.includes('metilergometrina') ||
+    norm.includes('misoprostol') ||
+    norm.includes('cabergolina')
   ) {
     badges.push({ label: 'Evitar Gestação', tone: 'rose' });
   }
@@ -88,7 +98,7 @@ export function filterMedications(
         .map((r) => r.condition)
         .join(' ')}`
     );
-    if (q && !hay.includes(q)) return false;
+    if (q && !q.split(/\s+/).every((t) => hay.includes(t))) return false;
 
     const rNorm = normalizeStr(m.route);
     if (activeFilter === 'oral') return rNorm.includes('oral');
@@ -120,7 +130,7 @@ export function filterProtocols(
         .map((i) => i.name)
         .join(' ')} ${p.conduct}`
     );
-    if (q && !hay.includes(q)) return false;
+    if (q && !q.split(/\s+/).every((t) => hay.includes(t))) return false;
     if (activeFilter === 'all') return true;
     if (activeFilter === 'emergencia' || activeFilter === 'go') {
       return p.area === activeFilter;
@@ -1224,3 +1234,25 @@ export function exportDatabaseJson(db: ClinicalDatabase): string {
   return JSON.stringify(db, null, 2);
 }
 
+
+/**
+ * Aplica a base oficial (embutida no site) sobre a base salva no navegador.
+ * Sem isso, quem já abriu o site fica preso à base antiga do localStorage e
+ * não vê medicações novas nem correções clínicas publicadas. Itens criados
+ * pelo usuário (ids fora da base oficial) são preservados ao final.
+ */
+export function applyBundledBaseline(
+  saved: ClinicalDatabase,
+  baseline: ClinicalDatabase
+): ClinicalDatabase {
+  const merge = <T extends { id: string }>(savedList: T[], baseList: T[]): T[] => {
+    const baseIds = new Set(baseList.map((i) => normalizeStr(i.id)));
+    const custom = savedList.filter((i) => !baseIds.has(normalizeStr(i.id)));
+    return [...baseList, ...custom];
+  };
+  return {
+    medications: merge(saved.medications, baseline.medications),
+    protocols: merge(saved.protocols, baseline.protocols),
+    evolutions: merge(saved.evolutions, baseline.evolutions),
+  };
+}
