@@ -6,8 +6,6 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
-    // No GitHub Pages o site vive em /Plantao-Pro/; local/AI Studio usa '/'.
-    base: process.env.VITE_BASE_PATH || '/',
     plugins: [
       react(),
       tailwindcss(),

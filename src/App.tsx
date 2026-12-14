@@ -5,6 +5,7 @@ import { EvolutionCard } from './components/EvolutionCard';
 import { FloatingRecipeBar } from './components/FloatingRecipeBar';
 import { HeaderBar } from './components/HeaderBar';
 import { ImportDatabaseModal } from './components/ImportDatabaseModal';
+import { LabTranscriberView } from './components/LabTranscriberView';
 import { MedicationCard } from './components/MedicationCard';
 import { PranchetaDrawer } from './components/PranchetaDrawer';
 import { PrescriberModal } from './components/PrescriberModal';
@@ -39,7 +40,6 @@ import {
   filterMedications,
   filterProtocols,
   formatProtocolText,
-  applyBundledBaseline,
   mergeClinicalDatabases,
 } from './utils/clinicalLogic';
 
@@ -98,9 +98,7 @@ function loadInitialDatabase(): ClinicalDatabase {
             localStorage.setItem(SEEN_EXPANSIONS_KEY, JSON.stringify(nextSeen));
           }
         }
-        // Base oficial sempre por cima da salva: correções e medicações novas
-        // do site aparecem mesmo para quem já tinha base antiga no navegador.
-        return applyBundledBaseline(baseDb, INITIAL_CLINICAL_DATABASE);
+        return baseDb;
       }
     }
   } catch {
@@ -138,7 +136,15 @@ export default function App() {
   const [activePad, setActivePad] = useState<PadItem[]>(loadInitialPad);
   const [isDark, setIsDark] = useState<boolean>(loadInitialTheme);
 
-  const [activeTab, setActiveTab] = useState<AppTab>('medications');
+  const [activeTab, setActiveTab] = useState<AppTab>(() => {
+    if (
+      typeof window !== 'undefined' &&
+      window.location.hash.startsWith('#lab_import=')
+    ) {
+      return 'labs';
+    }
+    return 'medications';
+  });
   const [activeFilter, setActiveFilter] = useState<string>('all');
   const [searchQuery, setSearchQuery] = useState<string>('');
   const [patientWeight, setPatientWeight] = useState<number>(70);
@@ -189,6 +195,17 @@ export default function App() {
       // ignore
     }
   }, [isDark]);
+
+  // Route #lab_import bookmarklet hash straight into Exames tab
+  useEffect(() => {
+    const handleHashRoute = () => {
+      if (window.location.hash.startsWith('#lab_import=')) {
+        setActiveTab('labs');
+      }
+    };
+    window.addEventListener('hashchange', handleHashRoute);
+    return () => window.removeEventListener('hashchange', handleHashRoute);
+  }, []);
 
   // Global keyboard shortcuts ('/' focuses search, 'Escape' closes modals/drawer)
   useEffect(() => {
@@ -470,11 +487,8 @@ export default function App() {
   }, []);
 
   const handleClearPad = useCallback(() => {
-    // Limpar tudo: itens, paciente e unidade (computador compartilhado).
     setActivePad([]);
-    setPatientName('');
-    setUnitName('');
-    showToast('Prancheta limpa', 'Itens, paciente e unidade removidos.');
+    showToast('Receita limpa', 'Todos os itens foram removidos da prancheta.');
   }, [showToast]);
 
   const handleCopyFullPrancheta = useCallback(() => {
@@ -661,91 +675,100 @@ export default function App() {
         />
 
         <main className="flex-1 max-w-6xl w-full mx-auto px-4 pt-6 pb-28">
-          <SearchAndFilters
-            activeTab={activeTab}
-            searchQuery={searchQuery}
-            onSearchChange={setSearchQuery}
-            onClearSearch={() => {
-              setSearchQuery('');
-              searchInputRef.current?.focus();
-            }}
-            activeFilter={activeFilter}
-            onSelectFilter={setActiveFilter}
-            currentClCr={currentClCr}
-            onOpenRenalCalc={() => {
-              setCalcInitialTab('renal');
-              setIsCalcOpen(true);
-            }}
-            searchInputRef={searchInputRef}
-          />
-
-          {activeItemCount === 0 ? (
-            <div
-              id="empty-state"
-              className="max-w-md mx-auto text-center py-14 px-6 rounded-3xl bg-white dark:bg-clinical-darkSurface border border-clinical-border dark:border-clinical-darkBorder"
-            >
-              <p className="text-base font-extrabold text-slate-900 dark:text-white">
-                Nenhum item encontrado
-              </p>
-              <p className="text-xs text-slate-500 dark:text-slate-400 mt-1">
-                Tente buscar por nome genérico, indicação clínica ou limpe os filtros.
-              </p>
-              <button
-                type="button"
-                onClick={() => {
-                  setSearchQuery('');
-                  setActiveFilter('all');
-                }}
-                className="mt-4 px-4 py-2 rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-xs font-bold transition"
-              >
-                Limpar Filtros
-              </button>
-            </div>
+          {activeTab === 'labs' ? (
+            <LabTranscriberView
+              onNotify={(title, subtitle, copiedText) =>
+                showToast(title, subtitle, copiedText || '')
+              }
+            />
           ) : (
-            <div
-              id="cards-grid"
-              className="grid grid-cols-1 md:grid-cols-2 gap-3.5"
-            >
-              {activeTab === 'medications' &&
-                filteredMeds.map((med) => (
-                  <MedicationCard
-                    key={med.id}
-                    medication={med}
-                    currentClCr={currentClCr}
-                    onOpenPrescriber={(id) => setPrescriberMedId(id)}
-                    onQuickAdd={handleQuickAddMed}
-                    onQuickCopy={handleQuickCopyMed}
-                  />
-                ))}
+            <>
+              <SearchAndFilters
+                activeTab={activeTab}
+                searchQuery={searchQuery}
+                onSearchChange={setSearchQuery}
+                onClearSearch={() => {
+                  setSearchQuery('');
+                  searchInputRef.current?.focus();
+                }}
+                activeFilter={activeFilter}
+                onSelectFilter={setActiveFilter}
+                currentClCr={currentClCr}
+                onOpenRenalCalc={() => {
+                  setCalcInitialTab('renal');
+                  setIsCalcOpen(true);
+                }}
+                searchInputRef={searchInputRef}
+              />
 
-              {activeTab === 'protocols' &&
-                filteredProtocols.map((prot) => (
-                  <ProtocolCard
-                    key={prot.id}
-                    protocol={prot}
-                    onOpenProtocol={(id) => setProtocolModalId(id)}
-                    onQuickAdd={handleQuickAddProtocol}
-                    onQuickCopy={handleQuickCopyProtocol}
-                  />
-                ))}
+              {activeItemCount === 0 ? (
+                <div
+                  id="empty-state"
+                  className="max-w-md mx-auto text-center py-14 px-6 rounded-3xl bg-white dark:bg-clinical-darkSurface border border-clinical-border dark:border-clinical-darkBorder"
+                >
+                  <p className="text-base font-extrabold text-slate-900 dark:text-white">
+                    Nenhum item encontrado
+                  </p>
+                  <p className="text-xs text-slate-500 dark:text-slate-400 mt-1">
+                    Tente buscar por nome genérico, indicação clínica ou limpe os filtros.
+                  </p>
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setSearchQuery('');
+                      setActiveFilter('all');
+                    }}
+                    className="mt-4 px-4 py-2 rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-xs font-bold transition"
+                  >
+                    Limpar Filtros
+                  </button>
+                </div>
+              ) : (
+                <div
+                  id="cards-grid"
+                  className="grid grid-cols-1 md:grid-cols-2 gap-3.5"
+                >
+                  {activeTab === 'medications' &&
+                    filteredMeds.map((med) => (
+                      <MedicationCard
+                        key={med.id}
+                        medication={med}
+                        currentClCr={currentClCr}
+                        onOpenPrescriber={(id) => setPrescriberMedId(id)}
+                        onQuickAdd={handleQuickAddMed}
+                        onQuickCopy={handleQuickCopyMed}
+                      />
+                    ))}
 
-              {activeTab === 'evolutions' &&
-                filteredEvolutions.map((evo) => (
-                  <EvolutionCard
-                    key={evo.id}
-                    evolution={evo}
-                    onEdit={(id) => setEditorContext({ type: 'evolution', id })}
-                    onCopy={handleCopyEvolution}
-                  />
-                ))}
-            </div>
+                  {activeTab === 'protocols' &&
+                    filteredProtocols.map((prot) => (
+                      <ProtocolCard
+                        key={prot.id}
+                        protocol={prot}
+                        onOpenProtocol={(id) => setProtocolModalId(id)}
+                        onQuickAdd={handleQuickAddProtocol}
+                        onQuickCopy={handleQuickCopyProtocol}
+                      />
+                    ))}
+
+                  {activeTab === 'evolutions' &&
+                    filteredEvolutions.map((evo) => (
+                      <EvolutionCard
+                        key={evo.id}
+                        evolution={evo}
+                        onEdit={(id) => setEditorContext({ type: 'evolution', id })}
+                        onCopy={handleCopyEvolution}
+                      />
+                    ))}
+                </div>
+              )}
+            </>
           )}
         </main>
 
         <footer className="max-w-6xl w-full mx-auto px-4 py-6 border-t border-clinical-border dark:border-clinical-darkBorder text-[11px] text-slate-500 dark:text-slate-400 flex flex-wrap items-center justify-between gap-2">
-          <span className="font-semibold text-amber-700 dark:text-amber-300">
-            ⚠ Confira sempre dose, via e contraindicações em fonte oficial
-            (bula/ANVISA, FEBRASGO, Ministério da Saúde) e adapte ao paciente.
+          <span>
+            PlantãoPro — Guia clínico rápido, prescrições e protocolos hospitalares.
           </span>
           <div className="flex items-center gap-3 flex-wrap">
             <span className="tabular-nums">

@@ -45,7 +45,7 @@ export const HeaderBar: React.FC<HeaderBarProps> = ({
 }) => {
   return (
     <header className="sticky top-0 z-40 bg-white/95 dark:bg-clinical-darkSurface/95 backdrop-blur-md border-b border-clinical-border dark:border-clinical-darkBorder">
-      <div className="max-w-6xl mx-auto px-2.5 sm:px-4 h-14 sm:h-16 flex items-center justify-between gap-1 sm:gap-2.5">
+      <div className="max-w-7xl mx-auto px-2.5 sm:px-4 h-14 sm:h-16 flex items-center justify-between gap-1 sm:gap-2">
         {/* Brand Logo */}
         <button
           type="button"
@@ -60,7 +60,7 @@ export const HeaderBar: React.FC<HeaderBarProps> = ({
             <div className="font-extrabold text-[13px] sm:text-base tracking-tight text-slate-900 dark:text-white leading-none">
               PlantãoPro
             </div>
-            <div className="text-[10px] font-semibold text-slate-500 dark:text-slate-400 mt-0.5 hidden sm:block">
+            <div className="text-[10px] font-semibold text-slate-500 dark:text-slate-400 mt-0.5 hidden xl:block">
               Guia Clínico &amp; Receituário
             </div>
           </div>
@@ -68,14 +68,14 @@ export const HeaderBar: React.FC<HeaderBarProps> = ({
 
         {/* Center Segmented Navigation */}
         <nav
-          className="hidden md:flex items-center gap-1 p-1 rounded-2xl bg-clinical-subtle dark:bg-clinical-darkBg border border-clinical-border dark:border-clinical-darkBorder"
+          className="hidden md:flex items-center gap-0.5 p-1 rounded-2xl bg-clinical-subtle dark:bg-clinical-darkBg border border-clinical-border dark:border-clinical-darkBorder"
           aria-label="Navegação Principal"
         >
           <button
             type="button"
             id="nav-tab-medications"
             onClick={() => onSwitchTab('medications')}
-            className={`px-4 py-1.5 rounded-xl text-xs transition-all whitespace-nowrap shrink-0 tabular-nums ${
+            className={`px-2.5 lg:px-3 py-1.5 rounded-xl text-xs transition-all whitespace-nowrap shrink-0 tabular-nums ${
               activeTab === 'medications'
                 ? 'font-extrabold bg-white dark:bg-clinical-darkSurface text-brand-700 dark:text-brand-400 shadow-xs'
                 : 'font-bold text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'
@@ -87,7 +87,7 @@ export const HeaderBar: React.FC<HeaderBarProps> = ({
             type="button"
             id="nav-tab-protocols"
             onClick={() => onSwitchTab('protocols')}
-            className={`px-4 py-1.5 rounded-xl text-xs transition-all whitespace-nowrap shrink-0 tabular-nums ${
+            className={`px-2.5 lg:px-3 py-1.5 rounded-xl text-xs transition-all whitespace-nowrap shrink-0 tabular-nums ${
               activeTab === 'protocols'
                 ? 'font-extrabold bg-white dark:bg-clinical-darkSurface text-brand-700 dark:text-brand-400 shadow-xs'
                 : 'font-bold text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'
@@ -99,7 +99,7 @@ export const HeaderBar: React.FC<HeaderBarProps> = ({
             type="button"
             id="nav-tab-evolutions"
             onClick={() => onSwitchTab('evolutions')}
-            className={`px-4 py-1.5 rounded-xl text-xs transition-all whitespace-nowrap shrink-0 tabular-nums ${
+            className={`px-2.5 lg:px-3 py-1.5 rounded-xl text-xs transition-all whitespace-nowrap shrink-0 tabular-nums ${
               activeTab === 'evolutions'
                 ? 'font-extrabold bg-white dark:bg-clinical-darkSurface text-brand-700 dark:text-brand-400 shadow-xs'
                 : 'font-bold text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'
@@ -107,13 +107,25 @@ export const HeaderBar: React.FC<HeaderBarProps> = ({
           >
             Evoluções (<span id="count-evos">{counts.evos}</span>)
           </button>
+          <button
+            type="button"
+            id="nav-tab-labs"
+            onClick={() => onSwitchTab('labs')}
+            className={`px-2.5 lg:px-3 py-1.5 rounded-xl text-xs transition-all whitespace-nowrap shrink-0 ${
+              activeTab === 'labs'
+                ? 'font-extrabold bg-white dark:bg-clinical-darkSurface text-brand-700 dark:text-brand-400 shadow-xs'
+                : 'font-bold text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'
+            }`}
+          >
+            Exames
+          </button>
         </nav>
 
         {/* Right Toolbar */}
-        <div className="flex items-center gap-1 sm:gap-2 shrink-0">
+        <div className="flex items-center gap-1 sm:gap-1.5 shrink-0">
           {/* Weight Selector */}
           <div
-            className="flex items-center gap-0.5 sm:gap-1 h-8 sm:h-9 px-1.5 sm:px-2.5 rounded-xl bg-clinical-subtle dark:bg-clinical-darkBg border border-clinical-border dark:border-clinical-darkBorder"
+            className="flex items-center gap-0.5 sm:gap-1 h-8 sm:h-9 px-1.5 sm:px-2 rounded-xl bg-clinical-subtle dark:bg-clinical-darkBg border border-clinical-border dark:border-clinical-darkBorder"
             title="Peso do paciente para cálculo automático de doses"
           >
             <label
@@ -134,7 +146,7 @@ export const HeaderBar: React.FC<HeaderBarProps> = ({
                 onWeightChange(Number.isNaN(parsed) ? 0 : parsed);
               }}
               aria-label="Peso do paciente em kg"
-              className="w-7 sm:w-10 bg-transparent text-center font-mono text-[11px] sm:text-xs font-extrabold text-brand-700 dark:text-brand-400 tabular-nums focus:outline-none"
+              className="w-7 sm:w-9 bg-transparent text-center font-mono text-[11px] sm:text-xs font-extrabold text-brand-700 dark:text-brand-400 tabular-nums focus:outline-none"
             />
             <span className="text-[10px] sm:text-[11px] font-bold text-slate-500 dark:text-slate-400">
               kg
@@ -146,12 +158,12 @@ export const HeaderBar: React.FC<HeaderBarProps> = ({
             type="button"
             id="btn-calc-tools"
             onClick={onOpenCalculators}
-            className="w-7 sm:w-auto h-8 sm:h-9 sm:px-3 rounded-xl bg-clinical-subtle hover:bg-slate-200/70 dark:bg-clinical-darkBg dark:hover:bg-clinical-darkElevated border border-clinical-border dark:border-clinical-darkBorder flex items-center justify-center gap-1.5 text-xs font-bold text-slate-700 dark:text-slate-200 transition whitespace-nowrap shrink-0"
+            className="w-7 sm:w-auto h-8 sm:h-9 sm:px-2.5 rounded-xl bg-clinical-subtle hover:bg-slate-200/70 dark:bg-clinical-darkBg dark:hover:bg-clinical-darkElevated border border-clinical-border dark:border-clinical-darkBorder flex items-center justify-center gap-1.5 text-xs font-bold text-slate-700 dark:text-slate-200 transition whitespace-nowrap shrink-0"
             title="Calculadoras Clínicas (IG/DPP DUM e 1º USG, ClCr, CURB-65, CHA2DS2-VASc, Wells, PAM, Sódio, Holliday)"
             aria-label="Calculadoras Clínicas"
           >
             <Calculator className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-brand-600 dark:text-brand-400 shrink-0" />
-            <span className="hidden sm:inline">Calculadoras</span>
+            <span className="hidden lg:inline">Calculadoras</span>
           </button>
 
           {/* Receita / Prancheta Split Action */}
@@ -159,7 +171,7 @@ export const HeaderBar: React.FC<HeaderBarProps> = ({
             <button
               type="button"
               onClick={onOpenPrancheta}
-              className="h-full pl-1.5 sm:pl-3 pr-1 sm:pr-2.5 flex items-center gap-1 sm:gap-1.5 rounded-l-xl hover:bg-brand-700 text-[11px] sm:text-xs font-extrabold transition whitespace-nowrap tabular-nums"
+              className="h-full pl-1.5 sm:pl-2.5 pr-1 sm:pr-2 flex items-center gap-1 sm:gap-1.5 rounded-l-xl hover:bg-brand-700 text-[11px] sm:text-xs font-extrabold transition whitespace-nowrap tabular-nums"
               title="Abrir Receita para revisar, editar itens ou imprimir"
             >
               <ClipboardList className="w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0" />
@@ -173,7 +185,7 @@ export const HeaderBar: React.FC<HeaderBarProps> = ({
             <button
               type="button"
               onClick={onCopyPrancheta}
-              className="w-6.5 sm:w-9 h-8 sm:h-9 flex items-center justify-center rounded-r-xl hover:bg-brand-700 transition"
+              className="w-6.5 sm:w-8 h-8 sm:h-9 flex items-center justify-center rounded-r-xl hover:bg-brand-700 transition"
               title="Copiar receita montada"
               aria-label="Copiar receita montada"
             >
@@ -190,7 +202,7 @@ export const HeaderBar: React.FC<HeaderBarProps> = ({
             aria-label="Novo cadastro clínico"
           >
             <Plus className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-brand-600 dark:text-brand-400" />
-            <span className="hidden lg:inline">Novo</span>
+            <span className="hidden xl:inline">Novo</span>
           </button>
 
           {/* Import / Expand JSON Database (Desktop) */}
@@ -221,42 +233,54 @@ export const HeaderBar: React.FC<HeaderBarProps> = ({
       </div>
 
       {/* Mobile Navigation */}
-      <div className="md:hidden px-2.5 sm:px-4 pb-2.5 flex items-center gap-1.5 overflow-x-auto">
+      <div className="md:hidden px-2.5 sm:px-4 pb-2.5 flex items-center gap-1 overflow-x-auto">
         <button
           type="button"
           id="mob-tab-medications"
           onClick={() => onSwitchTab('medications')}
-          className={`flex-1 py-1.5 px-2 rounded-xl text-[11px] sm:text-xs text-center transition whitespace-nowrap ${
+          className={`flex-1 py-1.5 px-1.5 rounded-xl text-[11px] sm:text-xs text-center transition whitespace-nowrap ${
             activeTab === 'medications'
               ? 'font-extrabold bg-brand-600 text-white'
               : 'font-bold bg-clinical-subtle dark:bg-clinical-darkBg text-slate-600 dark:text-slate-400'
           }`}
         >
-          Medicações ({counts.meds})
+          Medicações <span className="hidden sm:inline">({counts.meds})</span>
         </button>
         <button
           type="button"
           id="mob-tab-protocols"
           onClick={() => onSwitchTab('protocols')}
-          className={`flex-1 py-1.5 px-2 rounded-xl text-[11px] sm:text-xs text-center transition whitespace-nowrap ${
+          className={`flex-1 py-1.5 px-1.5 rounded-xl text-[11px] sm:text-xs text-center transition whitespace-nowrap ${
             activeTab === 'protocols'
               ? 'font-extrabold bg-brand-600 text-white'
               : 'font-bold bg-clinical-subtle dark:bg-clinical-darkBg text-slate-600 dark:text-slate-400'
           }`}
         >
-          Protocolos ({counts.prots})
+          Protocolos <span className="hidden sm:inline">({counts.prots})</span>
         </button>
         <button
           type="button"
           id="mob-tab-evolutions"
           onClick={() => onSwitchTab('evolutions')}
-          className={`flex-1 py-1.5 px-2 rounded-xl text-[11px] sm:text-xs text-center transition whitespace-nowrap ${
+          className={`flex-1 py-1.5 px-1.5 rounded-xl text-[11px] sm:text-xs text-center transition whitespace-nowrap ${
             activeTab === 'evolutions'
               ? 'font-extrabold bg-brand-600 text-white'
               : 'font-bold bg-clinical-subtle dark:bg-clinical-darkBg text-slate-600 dark:text-slate-400'
           }`}
         >
-          Evoluções ({counts.evos})
+          Evoluções <span className="hidden sm:inline">({counts.evos})</span>
+        </button>
+        <button
+          type="button"
+          id="mob-tab-labs"
+          onClick={() => onSwitchTab('labs')}
+          className={`flex-1 py-1.5 px-1.5 rounded-xl text-[11px] sm:text-xs text-center transition whitespace-nowrap ${
+            activeTab === 'labs'
+              ? 'font-extrabold bg-brand-600 text-white'
+              : 'font-bold bg-clinical-subtle dark:bg-clinical-darkBg text-slate-600 dark:text-slate-400'
+          }`}
+        >
+          Exames
         </button>
         <button
           type="button"

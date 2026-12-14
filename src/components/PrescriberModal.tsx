@@ -243,11 +243,6 @@ export const PrescriberModal: React.FC<PrescriberModalProps> = ({
                 );
               })}
             </div>
-            {medication.reference && (
-              <p className="mt-2 text-[10px] leading-snug text-slate-400 dark:text-slate-500">
-                Referência: {medication.reference}
-              </p>
-            )}
           </div>
 
           {weightCalc && (

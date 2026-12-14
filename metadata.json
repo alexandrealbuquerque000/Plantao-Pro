@@ -2,5 +2,5 @@
   "name": "PlantãoPro — Guia Clínico & Receituário",
   "description": "Guia clínico rápido, prescrição interativa por peso e BIC, protocolos hospitalares de emergência e GO, modelos de evolução e impressão de receituário SUS em 2 vias.",
   "requestFramePermissions": [],
-  "majorCapabilities": []
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

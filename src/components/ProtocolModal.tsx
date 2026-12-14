@@ -178,11 +178,6 @@ export const ProtocolModal: React.FC<ProtocolModalProps> = ({
             >
               {protocol.conduct}
             </div>
-            {protocol.reference && (
-              <p className="text-[10px] leading-snug text-slate-400 dark:text-slate-500">
-                Referência: {protocol.reference}
-              </p>
-            )}
           </div>
 
           <div className="p-4 rounded-2xl bg-slate-50 dark:bg-clinical-darkElevated/40 border border-clinical-border dark:border-clinical-darkBorder space-y-2">
