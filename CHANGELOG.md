@@ -2,6 +2,11 @@
 
 Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/); versionamento semântico.
 
+## [1.3.2] - 2026-12-14
+
+### Corrigido
+- **Exames**: alinhamento refeito — os dois quadros (entrada e texto formatado) agora têm exatamente a mesma largura, altura e topo, com cabeçalho e rodapé de altura fixa; as opções de formatação saíram de dentro do cartão e viraram uma barra própria em largura total, com controles do mesmo tamanho e capitalização uniforme em português (sem mistura de maiúsculas e minúsculas nos rótulos). Avisos e nota de privacidade também foram para fora dos cartões, para nada desalinhar. A saída para o prontuário continua em caixa alta, como deve ser.
+
 ## [1.3.1] - 2026-12-14
 
 ### Melhorado

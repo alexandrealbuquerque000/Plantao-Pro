@@ -9,7 +9,6 @@ import {
   Eraser,
   FileText,
   FlaskConical,
-  Image as ImageIcon,
   Loader2,
   Sparkles,
   Upload,
@@ -93,7 +92,7 @@ export const LabTranscriberView: React.FC<LabTranscriberViewProps> = ({
   const displayOutput = editedOutput !== null ? editedOutput : parsedResult.formatted;
 
   const triggerAutoCopy = useCallback(
-    (formatted: string, toastTitle = 'FORMATADO E COPIADO PARA O PRONTUÁRIO!') => {
+    (formatted: string, toastTitle = 'Formatado e copiado para o prontuário') => {
       if (!formatted) return;
       copyTextToClipboard(formatted);
       setJustCopied(true);
@@ -155,7 +154,7 @@ export const LabTranscriberView: React.FC<LabTranscriberViewProps> = ({
         if (!extracted.trim()) {
           onNotify(
             'PDF sem texto selecionável',
-            `${sourceName} parece ser digitalizado; tire um print ou use IA Avançada.`
+            `${sourceName} parece ser digitalizado; tire um print ou use IA avançada.`
           );
           return;
         }
@@ -172,7 +171,7 @@ export const LabTranscriberView: React.FC<LabTranscriberViewProps> = ({
         } else {
           onNotify(
             'Texto extraído do PDF',
-            'Revise o conteúdo ou clique em IA Avançada para laudos fora do padrão.'
+            'Revise o conteúdo ou clique em IA avançada para laudos fora do padrão.'
           );
         }
       } catch (err) {
@@ -198,7 +197,7 @@ export const LabTranscriberView: React.FC<LabTranscriberViewProps> = ({
         if (!recognized.trim()) {
           onNotify(
             'Imagem sem texto legível no OCR local',
-            'Tente um recorte mais próximo ou clique em IA Avançada.'
+            'Tente um recorte mais próximo ou clique em IA avançada.'
           );
           return;
         }
@@ -215,13 +214,13 @@ export const LabTranscriberView: React.FC<LabTranscriberViewProps> = ({
         } else {
           onNotify(
             'OCR concluído',
-            'Texto extraído. Clique em IA Avançada se a tabela estiver distorcida.'
+            'Texto extraído. Clique em IA avançada se a tabela estiver distorcida.'
           );
         }
       } catch {
         onNotify(
           'Falha no OCR local',
-          'Você pode usar o botão IA Avançada para ler diretamente a imagem.'
+          'Você pode usar o botão IA avançada para ler diretamente a imagem.'
         );
       } finally {
         setOcrState({ active: false, progress: 0, label: '' });
@@ -384,7 +383,7 @@ export const LabTranscriberView: React.FC<LabTranscriberViewProps> = ({
     if (!rawInput.trim() && !lastImageBlob) {
       onNotify(
         'Nada para processar',
-        'Cole um laudo, texto de exame ou print de tela antes de usar a IA Avançada.'
+        'Cole um laudo, texto de exame ou print de tela antes de usar a IA avançada.'
       );
       return;
     }
@@ -415,16 +414,16 @@ export const LabTranscriberView: React.FC<LabTranscriberViewProps> = ({
         | null;
       if (!data) {
         throw new Error(
-          'IA Avançada indisponível nesta versão do site (sem servidor). A transcrição local continua funcionando normalmente.'
+          'IA avançada indisponível nesta versão do site (sem servidor). A transcrição local continua funcionando normalmente.'
         );
       }
       if (!resp.ok || !data.formatted) {
         throw new Error(data.error || 'Falha na transcrição via IA.');
       }
       setEditedOutput(data.formatted);
-      triggerAutoCopy(data.formatted, 'TRANSCRITO VIA IA E COPIADO!');
+      triggerAutoCopy(data.formatted, 'Transcrito via IA e copiado');
     } catch (err) {
-      const msg = err instanceof Error ? err.message : 'Erro ao consultar IA Avançada.';
+      const msg = err instanceof Error ? err.message : 'Erro ao consultar a IA avançada.';
       setAiError(msg);
     } finally {
       setAiLoading(false);
@@ -480,18 +479,18 @@ export const LabTranscriberView: React.FC<LabTranscriberViewProps> = ({
   return (
     <section
       id="lab-transcriber-view"
-      aria-label="Transcrição Rápida de Exames Laboratoriais e de Imagem"
+      aria-label="Transcrição rápida de exames laboratoriais e de imagem"
       className="space-y-4 animate-reveal"
     >
       {/* Cabeçalho compacto, no mesmo padrão das outras abas */}
-      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-1 border-b border-clinical-border dark:border-clinical-darkBorder">
+      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-3 border-b border-clinical-border dark:border-clinical-darkBorder">
         <div>
           <h1 className="text-lg font-extrabold text-slate-900 dark:text-white tracking-tight flex items-center gap-2">
             <FlaskConical className="w-5 h-5 text-brand-600 dark:text-brand-400 shrink-0" />
-            <span>Transcrição de Exames para Prontuário</span>
+            <span>Transcrição de exames para prontuário</span>
           </h1>
           <p className="text-xs text-slate-500 dark:text-slate-400 mt-0.5">
-            Cole o exame e copie em CAIXA ALTA para MV, G2i, Tasy ou SoulMV · processamento local, sem sair do navegador
+            Cole o exame e copie em caixa alta para MV, G2i, Tasy ou SoulMV · processamento local, sem sair do navegador
           </p>
         </div>
 
@@ -503,31 +502,213 @@ export const LabTranscriberView: React.FC<LabTranscriberViewProps> = ({
             onClick={(e) => {
               e.preventDefault();
               onNotify(
-                'Arraste este botão para a Barra de Favoritos',
+                'Arraste este botão para a barra de favoritos',
                 'Clique nele dentro de qualquer aba de PDF/laboratório no hospital para puxar o exame em 1 clique.'
               );
             }}
             draggable
             title="Arraste para a barra de favoritos do navegador para capturar PDFs protegidos por sessão hospitalar com 1 clique"
-            className="h-8 px-3 rounded-xl bg-clinical-subtle hover:bg-slate-200/70 dark:bg-clinical-darkSurface dark:hover:bg-clinical-darkElevated border border-clinical-border dark:border-clinical-darkBorder text-[11px] font-bold text-slate-700 dark:text-slate-200 inline-flex items-center gap-1.5 transition whitespace-nowrap cursor-grab active:cursor-grabbing"
+            className="h-9 px-3 rounded-xl bg-clinical-subtle hover:bg-slate-200/70 dark:bg-clinical-darkSurface dark:hover:bg-clinical-darkElevated border border-clinical-border dark:border-clinical-darkBorder text-xs font-bold text-slate-700 dark:text-slate-200 inline-flex items-center gap-1.5 transition whitespace-nowrap cursor-grab active:cursor-grabbing"
           >
             <Bookmark className="w-3.5 h-3.5 text-brand-600 dark:text-brand-400 shrink-0" />
-            <span>Puxar do PDF com 1 Clique</span>
+            <span>Puxar do PDF com 1 clique</span>
           </a>
 
           <button
             type="button"
             id="lab-btn-sample"
             onClick={handleLoadSample}
-            className="h-8 px-3 rounded-xl bg-white dark:bg-clinical-darkSurface border border-clinical-border dark:border-clinical-darkBorder hover:border-brand-600 text-[11px] font-extrabold text-brand-700 dark:text-brand-400 transition whitespace-nowrap"
+            className="h-9 px-3 rounded-xl bg-white dark:bg-clinical-darkSurface border border-clinical-border dark:border-clinical-darkBorder hover:border-brand-600 text-xs font-bold text-brand-700 dark:text-brand-400 transition whitespace-nowrap"
           >
             Ver exemplo
           </button>
         </div>
       </div>
 
-      {/* Duas colunas no computador; empilhado no celular */}
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-4 items-stretch">
+      {/* Barra de formatação em largura total: opções fora dos cartões para
+          os dois quadros começarem exatamente na mesma altura. Todos os
+          controles têm a mesma altura (h-9) e capitalização uniforme. */}
+      <div className="flex flex-wrap items-end gap-x-5 gap-y-3 rounded-2xl bg-white dark:bg-clinical-darkSurface border border-clinical-border dark:border-clinical-darkBorder px-4 py-3">
+        {/* Modo de exibição */}
+        <div className="space-y-1">
+          <span className="block text-[11px] font-bold text-slate-500 dark:text-slate-400">
+            Formato
+          </span>
+          <div
+            className="inline-flex items-center h-9 p-0.5 rounded-xl bg-clinical-subtle dark:bg-clinical-darkBg border border-clinical-border dark:border-clinical-darkBorder"
+            role="group"
+            aria-label="Formato do texto"
+          >
+            {(
+              [
+                { id: 'lean', label: 'Enxuto' },
+                { id: 'complete', label: 'Completo' },
+                { id: 'abnormal', label: 'Só alterados' },
+              ] as const
+            ).map((item) => (
+              <button
+                key={item.id}
+                type="button"
+                id={`lab-mode-${item.id}`}
+                aria-pressed={mode === item.id}
+                onClick={() => handleControlChange(() => setMode(item.id))}
+                className={`h-full px-3 rounded-lg text-xs transition whitespace-nowrap ${
+                  mode === item.id
+                    ? 'font-extrabold bg-white dark:bg-clinical-darkSurface text-brand-700 dark:text-brand-400 shadow-xs'
+                    : 'font-bold text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'
+                }`}
+              >
+                {item.label}
+              </button>
+            ))}
+          </div>
+        </div>
+
+        {/* Percentuais do leucograma */}
+        <div className="space-y-1">
+          <span className="block text-[11px] font-bold text-slate-500 dark:text-slate-400">
+            Percentuais do leucograma
+          </span>
+          <div
+            className="inline-flex items-center h-9 p-0.5 rounded-xl bg-clinical-subtle dark:bg-clinical-darkBg border border-clinical-border dark:border-clinical-darkBorder"
+            role="group"
+            aria-label="Percentuais do leucograma"
+          >
+            {(
+              [
+                { value: true, label: 'Mostrar', id: 'sim' },
+                { value: false, label: 'Ocultar', id: 'nao' },
+              ] as const
+            ).map((item) => (
+              <button
+                key={item.id}
+                type="button"
+                id={`lab-diff-${item.id}`}
+                aria-pressed={showDifferential === item.value}
+                onClick={() =>
+                  handleControlChange(() => setShowDifferential(item.value))
+                }
+                className={`h-full px-3 rounded-lg text-xs transition whitespace-nowrap ${
+                  showDifferential === item.value
+                    ? 'font-extrabold bg-white dark:bg-clinical-darkSurface text-brand-700 dark:text-brand-400 shadow-xs'
+                    : 'font-bold text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'
+                }`}
+              >
+                {item.label}
+              </button>
+            ))}
+          </div>
+        </div>
+
+        {/* Separador entre itens */}
+        <div className="space-y-1">
+          <span className="block text-[11px] font-bold text-slate-500 dark:text-slate-400">
+            Separador
+          </span>
+          <div
+            className="inline-flex items-center h-9 p-0.5 rounded-xl bg-clinical-subtle dark:bg-clinical-darkBg border border-clinical-border dark:border-clinical-darkBorder"
+            role="group"
+            aria-label="Separador entre exames"
+          >
+            {(
+              [
+                { sep: ' | ' as const, label: '|', id: 'pipe' },
+                { sep: ' / ' as const, label: '/', id: 'slash' },
+                { sep: ' ; ' as const, label: ';', id: 'semi' },
+              ] as const
+            ).map((s) => (
+              <button
+                key={s.id}
+                type="button"
+                id={`lab-sep-${s.id}`}
+                aria-pressed={separator === s.sep}
+                onClick={() => handleControlChange(() => setSeparator(s.sep))}
+                className={`h-full w-9 rounded-lg font-mono text-xs transition ${
+                  separator === s.sep
+                    ? 'font-extrabold bg-white dark:bg-clinical-darkSurface text-brand-700 dark:text-brand-400 shadow-xs'
+                    : 'font-bold text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'
+                }`}
+                title={`Separador "${s.label}"`}
+              >
+                {s.label}
+              </button>
+            ))}
+          </div>
+        </div>
+
+        {/* Data de hoje quando o laudo vem sem data */}
+        {parsedResult.hasMissingDate && (
+          <div className="space-y-1">
+            <span className="block text-[11px] font-bold text-slate-500 dark:text-slate-400">
+              Data do exame
+            </span>
+            <button
+              type="button"
+              id="lab-btn-today-date"
+              onClick={() =>
+                handleControlChange(() => setOverrideDate(getTodayDayMonth()))
+              }
+              className="h-9 px-3 rounded-xl bg-amber-50 dark:bg-amber-950/30 border border-amber-300 dark:border-amber-700 text-xs font-bold text-amber-800 dark:text-amber-200 inline-flex items-center gap-1.5 transition whitespace-nowrap"
+            >
+              <Calendar className="w-3.5 h-3.5" />
+              <span>Usar data de hoje</span>
+            </button>
+          </div>
+        )}
+      </div>
+
+      {/* Avisos em largura total, para não desalinhar os cartões */}
+      {corsNoticeUrl && (
+        <div
+          id="lab-cors-banner"
+          className="p-3 rounded-xl bg-amber-50 dark:bg-amber-950/30 border border-amber-200 dark:border-amber-800/60 text-xs text-amber-900 dark:text-amber-200 flex items-start gap-2"
+        >
+          <AlertTriangle className="w-4 h-4 text-amber-600 dark:text-amber-400 shrink-0 mt-0.5" />
+          <div className="space-y-1">
+            <div className="font-bold">
+              Servidor protegido por sessão: na aba do PDF, aperte Ctrl+A, Ctrl+C e cole aqui (Ctrl+V).
+            </div>
+            <div className="text-[11px] text-amber-800/90 dark:text-amber-300/90">
+              Ou arraste o botão <strong>Puxar do PDF com 1 clique</strong> acima para seus favoritos e clique nele com o laudo aberto.
+            </div>
+          </div>
+        </div>
+      )}
+
+      {(isProcessingPdf || ocrState.active) && (
+        <div className="p-3 rounded-xl bg-brand-50 dark:bg-brand-950/30 border border-brand-200 dark:border-brand-800/60 space-y-1.5">
+          <div className="flex items-center justify-between text-xs font-bold text-brand-800 dark:text-brand-200">
+            <span className="flex items-center gap-1.5">
+              <Loader2 className="w-3.5 h-3.5 animate-spin" />
+              <span>
+                {isProcessingPdf ? 'Lendo o texto do PDF...' : ocrState.label}
+              </span>
+            </span>
+            {ocrState.active && (
+              <span className="font-mono tabular-nums">{ocrState.progress}%</span>
+            )}
+          </div>
+          {ocrState.active && (
+            <div className="w-full h-1.5 rounded-full bg-brand-100 dark:bg-brand-900 overflow-hidden">
+              <div
+                className="h-full bg-brand-600 transition-all duration-150"
+                style={{ width: `${ocrState.progress}%` }}
+              />
+            </div>
+          )}
+        </div>
+      )}
+
+      {aiError && (
+        <div className="p-3 rounded-xl bg-rose-50 dark:bg-rose-950/30 border border-rose-200 dark:border-rose-800/60 text-xs font-semibold text-rose-700 dark:text-rose-300">
+          {aiError}
+        </div>
+      )}
+
+      {/* Dois cartões idênticos em estrutura: cabeçalho de altura fixa,
+          quadro de texto com a mesma altura e rodapé de altura fixa.
+          Lado a lado no computador, empilhados no celular. */}
+      <div className="grid grid-cols-1 lg:grid-cols-2 gap-4 items-stretch">
         {/* Passo 1: entrada do exame */}
         <div
           onDragOver={(e) => {
@@ -549,22 +730,22 @@ export const LabTranscriberView: React.FC<LabTranscriberViewProps> = ({
               }
             }
           }}
-          className={`lg:col-span-6 flex flex-col rounded-2xl bg-white dark:bg-clinical-darkSurface border transition p-4 sm:p-5 space-y-3 ${
+          className={`flex flex-col rounded-2xl bg-white dark:bg-clinical-darkSurface border transition p-4 sm:p-5 gap-3 ${
             isDragging
               ? 'border-brand-600 ring-4 ring-brand-600/10'
               : 'border-clinical-border dark:border-clinical-darkBorder'
           }`}
         >
-          <div className="flex items-center justify-between gap-2 flex-wrap">
+          <div className="flex h-6 items-center justify-between gap-2">
             <label
               htmlFor="lab-raw-input"
-              className="text-xs font-extrabold text-slate-900 dark:text-white flex items-center gap-1.5"
+              className="text-xs font-extrabold text-slate-900 dark:text-white flex items-center gap-1.5 whitespace-nowrap"
             >
               <Upload className="w-4 h-4 text-brand-600 dark:text-brand-400 shrink-0" />
               <span>1 · Cole ou envie o exame</span>
             </label>
-            <span className="text-[11px] text-slate-500 dark:text-slate-400">
-              Texto, PDF, link ou print da tela
+            <span className="text-[11px] text-slate-500 dark:text-slate-400 whitespace-nowrap">
+              Texto, PDF, link ou print
             </span>
           </div>
 
@@ -579,72 +760,13 @@ export const LabTranscriberView: React.FC<LabTranscriberViewProps> = ({
             }}
             onPaste={handleInputPaste}
             rows={13}
-            placeholder={`Cole aqui (Ctrl+V) direto do PDF do laboratório, cole um Print de Tela (Win+Shift+S), cole a URL do laudo ou arraste um arquivo .pdf / imagem para cá...\n\nAceita: Hemograma, Renal/Eletrólitos, Hepatograma, Inflamatórios, Gasometria, EAS, Sorologias e Laudos de Imagem (TC, RX, USG, ECG).`}
-            className="w-full flex-1 min-h-[260px] p-3.5 rounded-xl bg-clinical-subtle/60 dark:bg-clinical-darkBg border border-clinical-border dark:border-clinical-darkBorder text-xs font-mono text-slate-800 dark:text-slate-100 placeholder-slate-400 leading-relaxed focus:outline-none focus:border-brand-600 focus:ring-2 focus:ring-brand-600/10 resize-y"
+            placeholder={`Cole aqui (Ctrl+V) direto do PDF do laboratório, cole um print de tela (Win+Shift+S), cole o link do laudo ou arraste um arquivo PDF ou imagem para cá.\n\nAceita hemograma, função renal e eletrólitos, hepatograma, marcadores inflamatórios, gasometria, EAS, sorologias e laudos de imagem (TC, RX, USG, ECG).`}
+            className="w-full flex-1 min-h-[280px] p-3.5 rounded-xl bg-clinical-subtle/60 dark:bg-clinical-darkBg border border-clinical-border dark:border-clinical-darkBorder text-xs font-mono text-slate-800 dark:text-slate-100 placeholder-slate-400 leading-relaxed focus:outline-none focus:border-brand-600 focus:ring-2 focus:ring-brand-600/10 resize-none"
           />
 
-          {/* Aviso quando o portal do hospital bloqueia o download direto */}
-          {corsNoticeUrl && (
-            <div
-              id="lab-cors-banner"
-              className="p-3 rounded-xl bg-amber-50 dark:bg-amber-950/30 border border-amber-200 dark:border-amber-800/60 text-xs text-amber-900 dark:text-amber-200 flex items-start gap-2"
-            >
-              <AlertTriangle className="w-4 h-4 text-amber-600 dark:text-amber-400 shrink-0 mt-0.5" />
-              <div className="space-y-1">
-                <div className="font-bold">
-                  Servidor protegido por sessão: na aba do PDF, aperte Ctrl+A, Ctrl+C e cole aqui (Ctrl+V).
-                </div>
-                <div className="text-[11px] text-amber-800/90 dark:text-amber-300/90">
-                  Ou arraste o botão <strong>Puxar do PDF com 1 Clique</strong> acima para seus favoritos e clique nele com o laudo aberto.
-                </div>
-              </div>
-            </div>
-          )}
-
-          {/* Andamento da leitura de PDF/imagem */}
-          {(isProcessingPdf || ocrState.active) && (
-            <div className="p-3 rounded-xl bg-brand-50 dark:bg-brand-950/30 border border-brand-200 dark:border-brand-800/60 space-y-1.5">
-              <div className="flex items-center justify-between text-xs font-bold text-brand-800 dark:text-brand-200">
-                <span className="flex items-center gap-1.5">
-                  <Loader2 className="w-3.5 h-3.5 animate-spin" />
-                  <span>
-                    {isProcessingPdf
-                      ? 'Lendo o texto do PDF...'
-                      : ocrState.label}
-                  </span>
-                </span>
-                {ocrState.active && (
-                  <span className="font-mono tabular-nums">{ocrState.progress}%</span>
-                )}
-              </div>
-              {ocrState.active && (
-                <div className="w-full h-1.5 rounded-full bg-brand-100 dark:bg-brand-900 overflow-hidden">
-                  <div
-                    className="h-full bg-brand-600 transition-all duration-150"
-                    style={{ width: `${ocrState.progress}%` }}
-                  />
-                </div>
-              )}
-            </div>
-          )}
-
-          {aiError && (
-            <div className="p-3 rounded-xl bg-rose-50 dark:bg-rose-950/30 border border-rose-200 dark:border-rose-800/60 text-xs font-semibold text-rose-700 dark:text-rose-300">
-              {aiError}
-            </div>
-          )}
-
-          {/* Privacidade: só a IA Avançada envia o exame para fora (API do Gemini). */}
-          <p className="text-[11px] leading-snug text-slate-500 dark:text-slate-400">
-            Privacidade: a transcrição comum roda só neste navegador. Apenas o
-            botão <strong>IA Avançada</strong> envia o texto/imagem do exame
-            para a API do Gemini (Google) — evite incluir nome ou documento do
-            paciente e confira o resultado antes de colar no prontuário.
-          </p>
-
-          {/* Ações da entrada */}
-          <div className="flex flex-wrap items-center justify-between gap-2 pt-1">
-            <div className="flex flex-wrap items-center gap-2">
+          {/* Rodapé da entrada: mesma altura do rodapé da saída */}
+          <div className="flex h-10 items-center justify-between gap-2">
+            <div className="flex items-center gap-2">
               <input
                 ref={fileInputRef}
                 id="lab-file-input"
@@ -660,11 +782,10 @@ export const LabTranscriberView: React.FC<LabTranscriberViewProps> = ({
                 type="button"
                 id="lab-btn-upload"
                 onClick={() => fileInputRef.current?.click()}
-                className="h-9 px-3 rounded-xl bg-clinical-subtle hover:bg-slate-200/70 dark:bg-clinical-darkBg dark:hover:bg-clinical-darkElevated border border-clinical-border dark:border-clinical-darkBorder text-xs font-bold text-slate-700 dark:text-slate-200 inline-flex items-center gap-1.5 transition whitespace-nowrap"
+                className="h-10 px-3 rounded-xl bg-clinical-subtle hover:bg-slate-200/70 dark:bg-clinical-darkBg dark:hover:bg-clinical-darkElevated border border-clinical-border dark:border-clinical-darkBorder text-xs font-bold text-slate-700 dark:text-slate-200 inline-flex items-center gap-1.5 transition whitespace-nowrap"
               >
                 <FileText className="w-3.5 h-3.5 text-brand-600 dark:text-brand-400" />
-                <ImageIcon className="w-3.5 h-3.5 text-brand-600 dark:text-brand-400 -ml-1" />
-                <span>Enviar PDF / Print</span>
+                <span>Enviar PDF ou print</span>
               </button>
 
               <button
@@ -673,14 +794,14 @@ export const LabTranscriberView: React.FC<LabTranscriberViewProps> = ({
                 disabled={aiLoading}
                 onClick={handleRunAiFallback}
                 title="Opcional: processa fotos ilegíveis ou laudos complexos via Gemini"
-                className="h-9 px-3 rounded-xl bg-clinical-subtle hover:bg-slate-200/70 dark:bg-clinical-darkBg dark:hover:bg-clinical-darkElevated border border-clinical-border dark:border-clinical-darkBorder text-xs font-bold text-slate-700 dark:text-slate-200 inline-flex items-center gap-1.5 transition whitespace-nowrap disabled:opacity-50"
+                className="h-10 px-3 rounded-xl bg-clinical-subtle hover:bg-slate-200/70 dark:bg-clinical-darkBg dark:hover:bg-clinical-darkElevated border border-clinical-border dark:border-clinical-darkBorder text-xs font-bold text-slate-700 dark:text-slate-200 inline-flex items-center gap-1.5 transition whitespace-nowrap disabled:opacity-50"
               >
                 {aiLoading ? (
                   <Loader2 className="w-3.5 h-3.5 animate-spin text-brand-600 dark:text-brand-400" />
                 ) : (
                   <Sparkles className="w-3.5 h-3.5 text-brand-600 dark:text-brand-400" />
                 )}
-                <span>{aiLoading ? 'Transcrevendo...' : 'IA Avançada'}</span>
+                <span>{aiLoading ? 'Transcrevendo...' : 'IA avançada'}</span>
               </button>
             </div>
 
@@ -689,7 +810,7 @@ export const LabTranscriberView: React.FC<LabTranscriberViewProps> = ({
                 type="button"
                 id="lab-btn-clear"
                 onClick={handleClearAll}
-                className="h-9 px-3 rounded-xl text-xs font-bold text-slate-500 hover:text-rose-600 dark:text-slate-400 inline-flex items-center gap-1 transition whitespace-nowrap"
+                className="h-10 px-3 rounded-xl text-xs font-bold text-slate-500 hover:text-rose-600 dark:text-slate-400 inline-flex items-center gap-1 transition whitespace-nowrap"
               >
                 <Eraser className="w-3.5 h-3.5" />
                 <span>Limpar</span>
@@ -699,126 +820,18 @@ export const LabTranscriberView: React.FC<LabTranscriberViewProps> = ({
         </div>
 
         {/* Passo 2: texto pronto para o prontuário */}
-        <div className="lg:col-span-6 flex flex-col rounded-2xl bg-white dark:bg-clinical-darkSurface border border-clinical-border dark:border-clinical-darkBorder p-4 sm:p-5 space-y-3">
-          {/* Formato da saída */}
-          <div className="space-y-2">
-            <div className="flex flex-wrap items-center justify-between gap-2">
-              <span className="text-xs font-extrabold text-slate-900 dark:text-white flex items-center gap-1.5">
-                <ClipboardCheck className="w-4 h-4 text-brand-600 dark:text-brand-400 shrink-0" />
-                <span>2 · Texto para o prontuário</span>
-              </span>
-
-              {editedOutput !== null && (
-                <button
-                  type="button"
-                  onClick={() => setEditedOutput(null)}
-                  className="min-h-9 px-2.5 rounded-xl text-[11px] font-bold text-brand-700 dark:text-brand-400 hover:bg-brand-50 dark:hover:bg-brand-950/30 transition whitespace-nowrap"
-                  title="Descarta sua edição manual e volta ao texto formatado automaticamente"
-                >
-                  Editado à mão · restaurar automático
-                </button>
-              )}
-              <span
-                id="lab-char-count"
-                className="text-[11px] font-mono font-bold text-slate-500 dark:text-slate-400 tabular-nums"
-              >
-                {displayOutput.length} caracteres
-              </span>
-            </div>
-
-            <div className="flex flex-wrap items-center gap-1.5">
-              {/* Modo de exibição */}
-              <div
-                className="inline-flex items-center p-0.5 rounded-xl bg-clinical-subtle dark:bg-clinical-darkBg border border-clinical-border dark:border-clinical-darkBorder"
-                role="group"
-                aria-label="Modo de exibição"
-              >
-                {(
-                  [
-                    { id: 'lean', label: 'Enxuto' },
-                    { id: 'complete', label: 'Completo' },
-                    { id: 'abnormal', label: 'Só alterados' },
-                  ] as const
-                ).map((item) => (
-                  <button
-                    key={item.id}
-                    type="button"
-                    id={`lab-mode-${item.id}`}
-                    aria-pressed={mode === item.id}
-                    onClick={() => handleControlChange(() => setMode(item.id))}
-                    className={`min-h-9 px-2.5 py-1 rounded-lg text-[11px] transition whitespace-nowrap ${
-                      mode === item.id
-                        ? 'font-extrabold bg-white dark:bg-clinical-darkSurface text-brand-700 dark:text-brand-400 shadow-xs'
-                        : 'font-bold text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'
-                    }`}
-                  >
-                    {item.label}
-                  </button>
-                ))}
-              </div>
-
-              {/* Percentuais do leucograma */}
-              <button
-                type="button"
-                id="lab-toggle-diff"
-                onClick={() =>
-                  handleControlChange(() => setShowDifferential((prev) => !prev))
-                }
-                className={`min-h-9 px-2.5 py-1.5 rounded-xl text-[11px] font-bold border transition whitespace-nowrap ${
-                  showDifferential
-                    ? 'bg-brand-50 dark:bg-brand-950/30 border-brand-600/40 text-brand-700 dark:text-brand-300'
-                    : 'bg-clinical-subtle dark:bg-clinical-darkBg border-clinical-border dark:border-clinical-darkBorder text-slate-600 dark:text-slate-400'
-                }`}
-              >
-                {showDifferential ? '% leucograma: sim' : '% leucograma: não'}
-              </button>
-
-              {/* Separador entre itens */}
-              <div
-                className="inline-flex items-center p-0.5 rounded-xl bg-clinical-subtle dark:bg-clinical-darkBg border border-clinical-border dark:border-clinical-darkBorder"
-                role="group"
-                aria-label="Separador entre exames"
-              >
-                {(
-                  [
-                    { sep: ' | ' as const, label: '|', id: 'pipe' },
-                    { sep: ' / ' as const, label: '/', id: 'slash' },
-                    { sep: ' ; ' as const, label: ';', id: 'semi' },
-                  ] as const
-                ).map((s) => (
-                  <button
-                    key={s.id}
-                    type="button"
-                    id={`lab-sep-${s.id}`}
-                    aria-pressed={separator === s.sep}
-                    onClick={() => handleControlChange(() => setSeparator(s.sep))}
-                    className={`min-h-9 w-9 py-1 rounded-lg font-mono text-[11px] transition ${
-                      separator === s.sep
-                        ? 'font-extrabold bg-white dark:bg-clinical-darkSurface text-brand-700 dark:text-brand-400 shadow-xs'
-                        : 'font-bold text-slate-600 dark:text-slate-400'
-                    }`}
-                    title={`Separador "${s.label}"`}
-                  >
-                    {s.label}
-                  </button>
-                ))}
-              </div>
-
-              {/* Data de hoje quando o laudo vem sem data */}
-              {parsedResult.hasMissingDate && (
-                <button
-                  type="button"
-                  id="lab-btn-today-date"
-                  onClick={() =>
-                    handleControlChange(() => setOverrideDate(getTodayDayMonth()))
-                  }
-                  className="min-h-9 px-2.5 py-1.5 rounded-xl bg-amber-50 dark:bg-amber-950/30 border border-amber-300 dark:border-amber-700 text-[11px] font-extrabold text-amber-800 dark:text-amber-200 inline-flex items-center gap-1 transition whitespace-nowrap"
-                >
-                  <Calendar className="w-3.5 h-3.5" />
-                  <span>Usar Data de Hoje</span>
-                </button>
-              )}
-            </div>
+        <div className="flex flex-col rounded-2xl bg-white dark:bg-clinical-darkSurface border border-clinical-border dark:border-clinical-darkBorder p-4 sm:p-5 gap-3">
+          <div className="flex h-6 items-center justify-between gap-2">
+            <span className="text-xs font-extrabold text-slate-900 dark:text-white flex items-center gap-1.5 whitespace-nowrap">
+              <ClipboardCheck className="w-4 h-4 text-brand-600 dark:text-brand-400 shrink-0" />
+              <span>2 · Texto para o prontuário</span>
+            </span>
+            <span
+              id="lab-char-count"
+              className="text-[11px] font-mono font-bold text-slate-500 dark:text-slate-400 tabular-nums whitespace-nowrap"
+            >
+              {displayOutput.length} caracteres
+            </span>
           </div>
 
           <textarea
@@ -826,44 +839,61 @@ export const LabTranscriberView: React.FC<LabTranscriberViewProps> = ({
             value={displayOutput}
             onChange={(e) => setEditedOutput(e.target.value)}
             rows={13}
-            placeholder="O texto em CAIXA ALTA aparece aqui assim que você colar ou enviar o exame. Você pode editar antes de copiar."
-            className="w-full flex-1 min-h-[260px] p-3.5 rounded-xl bg-slate-900 dark:bg-clinical-darkBg border border-slate-800 dark:border-clinical-darkBorder font-mono text-xs text-emerald-300 dark:text-brand-300 placeholder-slate-500 leading-relaxed focus:outline-none focus:border-brand-500 resize-y"
+            placeholder="O texto em caixa alta aparece aqui assim que você colar ou enviar o exame. Você pode editar antes de copiar."
+            className="w-full flex-1 min-h-[280px] p-3.5 rounded-xl bg-slate-900 dark:bg-clinical-darkBg border border-slate-800 dark:border-clinical-darkBorder font-mono text-xs text-emerald-300 dark:text-brand-300 placeholder-slate-500 leading-relaxed focus:outline-none focus:border-brand-500 resize-none"
           />
 
-          {/* Ação principal: copiar */}
-          <div className="flex items-center justify-between gap-2 pt-1">
-            <span className="text-[11px] text-slate-500 dark:text-slate-400">
-              {parsedResult.kind === 'imaging'
-                ? 'Laudo de imagem condensado'
-                : parsedResult.detectedDates.length > 0
-                ? `Datas detectadas: ${parsedResult.detectedDates.join(', ')}`
-                : 'Cole um exame ao lado para começar'}
-            </span>
+          {/* Rodapé da saída: mesma altura do rodapé da entrada */}
+          <div className="flex h-10 items-center justify-between gap-2">
+            {editedOutput !== null ? (
+              <button
+                type="button"
+                onClick={() => setEditedOutput(null)}
+                className="h-10 px-2 rounded-xl text-xs font-bold text-brand-700 dark:text-brand-400 hover:bg-brand-50 dark:hover:bg-brand-950/30 transition whitespace-nowrap"
+                title="Descarta sua edição manual e volta ao texto formatado automaticamente"
+              >
+                Editado à mão · restaurar automático
+              </button>
+            ) : (
+              <span className="text-[11px] text-slate-500 dark:text-slate-400">
+                {parsedResult.kind === 'imaging'
+                  ? 'Laudo de imagem condensado'
+                  : parsedResult.detectedDates.length > 0
+                  ? `Datas detectadas: ${parsedResult.detectedDates.join(', ')}`
+                  : 'Cole um exame para começar'}
+              </span>
+            )}
 
             <button
               type="button"
               id="lab-btn-copy-output"
               disabled={!displayOutput.trim()}
-              onClick={() =>
-                triggerAutoCopy(displayOutput, 'FORMATADO E COPIADO PARA O PRONTUÁRIO!')
-              }
+              onClick={() => triggerAutoCopy(displayOutput)}
               className="h-10 px-5 rounded-xl bg-brand-600 hover:bg-brand-700 disabled:opacity-40 disabled:cursor-not-allowed text-white text-xs font-extrabold inline-flex items-center gap-2 shadow-sm transition whitespace-nowrap shrink-0"
             >
               {justCopied ? (
                 <>
                   <Check className="w-4 h-4" />
-                  <span>COPIADO!</span>
+                  <span>Copiado</span>
                 </>
               ) : (
                 <>
                   <Copy className="w-4 h-4" />
-                  <span>COPIAR TEXTO</span>
+                  <span>Copiar texto</span>
                 </>
               )}
             </button>
           </div>
         </div>
       </div>
+
+      {/* Privacidade: só a IA avançada envia o exame para fora (API do Gemini). */}
+      <p className="text-[11px] leading-snug text-slate-500 dark:text-slate-400">
+        Privacidade: a transcrição comum roda só neste navegador. Apenas o botão{' '}
+        <strong>IA avançada</strong> envia o texto ou a imagem do exame para a
+        API do Gemini (Google) — evite incluir nome ou documento do paciente e
+        confira o resultado antes de colar no prontuário.
+      </p>
     </section>
   );
 };
