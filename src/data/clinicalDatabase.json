@@ -73,7 +73,7 @@
         },
         {
           "condition": "Profilaxia de Pré-Eclâmpsia (12 a 36 semanas)",
-          "dose": "01 comprimido (100 mg) VO à noite, ao deitar, até 36 semanas.",
+          "dose": "100 mg VO à noite, ao deitar, da 12ª até a 36ª semana (iniciar preferencialmente antes de 16 semanas em alto risco).",
           "protocolId": "prot-pre-eclampsia",
           "preset": {
             "presentation": "Comprimido 100 mg",
@@ -85,7 +85,9 @@
             "instruction": "Tomar via oral à noite ao deitar."
           }
         }
-      ]
+      ],
+      "pregnancyAlert": "dose analgésica evitar no 3º trimestre; 100 mg/dia é a profilaxia de pré-eclâmpsia indicada.",
+      "reference": "SBC — Diretriz de SCA; MS, Manual de Gestação de Alto Risco (2022) e FEBRASGO, pré-eclâmpsia (profilaxia)"
     },
     {
       "id": "med-acido-tranexamico",
@@ -145,7 +147,7 @@
         },
         {
           "condition": "Sangramento Uterino Anormal (SUA Agudo VO)",
-          "dose": "02 comprimidos (500 mg) VO de 8/8 horas por 3 a 5 dias.",
+          "dose": "1 g VO de 8/8 horas por até 5 dias nos dias de maior sangramento (conferir bula/contraindicações trombóticas).",
           "protocolId": "prot-sua",
           "preset": {
             "presentation": "Comprimido 250 mg",
@@ -157,7 +159,8 @@
             "instruction": "Tomar via oral com água."
           }
         }
-      ]
+      ],
+      "reference": "FEBRASGO/MS, hemorragia pós-parto; estudos WOMAN (2017) e CRASH-2"
     },
     {
       "id": "med-acetilcisteina",
@@ -231,7 +234,8 @@
             "instruction": "Diluir em 200 mL SF 0,9% e infundir IV em 1 hora."
           }
         }
-      ]
+      ],
+      "reference": "Bula ANVISA (Fluimucil); esquema de Prescott/Rumack-Matthew na intoxicação por paracetamol — conferir tetos por peso em fonte oficial antes de prescrever"
     },
     {
       "id": "med-adenosina",
@@ -280,7 +284,8 @@
             "instruction": "Administrar pura em bolus ultra-rápido via torneira de 3 vias + flush imediato de 20 mL SF 0,9% e elevação do membro."
           }
         }
-      ]
+      ],
+      "reference": "AHA, ACLS (2020); ACC/AHA/HRS, taquicardia supraventricular"
     },
     {
       "id": "med-adrenalina",
@@ -369,7 +374,8 @@
             "instruction": "Diluir 6 amp (6 mg) em 94 mL SF 0,9% (60 mcg/mL) e infundir em BIC."
           }
         }
-      ]
+      ],
+      "reference": "WAO, Anaphylaxis Guidance (2020) e ASBAI (anafilaxia); AHA, ACLS (2020) (PCR/bradicardia)"
     },
     {
       "id": "med-albumina",
@@ -425,7 +431,7 @@
         },
         {
           "condition": "Paracentese de Grande Volume (> 5 Litros)",
-          "dose": "8 a 10 g (40 a 50 mL) IV para cada litro de líquido ascítico retirado.",
+          "dose": "6 a 8 g IV para cada litro de líquido ascítico retirado acima de 5 litros.",
           "protocolId": "prot-ascite",
           "preset": {
             "presentation": "Frasco 50 mL (200 mg/mL = 10 g)",
@@ -437,7 +443,8 @@
             "instruction": "Infundir IV lento diretamente sem diluir em água destilada."
           }
         }
-      ]
+      ],
+      "reference": "EASL, doença hepática descompensada (2018); AASLD, ascite/PBE"
     },
     {
       "id": "med-alteplase",
@@ -502,7 +509,8 @@
             "instruction": "Reconstituir suavemente sem agitar e infundir 100 mg IV em BIC durante 2 horas."
           }
         }
-      ]
+      ],
+      "reference": "AHA/ASA, AVC isquêmico agudo (2019); ESC, tromboembolismo pulmonar (2019)"
     },
     {
       "id": "med-amiodarona",
@@ -577,7 +585,8 @@
             "instruction": "Diluir 150 mg em 100 mL SG 5% e infundir IV em 10 min, seguido de 900 mg + 250 mL SG 5% em 24h."
           }
         }
-      ]
+      ],
+      "reference": "AHA, ACLS (2020); SBC, fibrilação atrial"
     },
     {
       "id": "med-amoxicilina",
@@ -647,7 +656,8 @@
             "instruction": "Tomar via oral com água nos horários prescritos."
           }
         }
-      ]
+      ],
+      "reference": "SBPT, Diretrizes de PAC (2018); IDSA, sinusite/faringite"
     },
     {
       "id": "med-amoxicilina-ped",
@@ -700,7 +710,8 @@
             "instruction": "Reconstituir o pó com água filtrada até a marca do frasco e agitar bem antes de cada dose."
           }
         }
-      ]
+      ],
+      "reference": "SBP, otite/pneumonia; AAP, otite média aguda (2013) — conferir divisão/teto por dose em fonte oficial antes de prescrever"
     },
     {
       "id": "med-amox-clav",
@@ -773,7 +784,8 @@
             "instruction": "Tomar no início das refeições para melhor tolerância gástrica."
           }
         }
-      ]
+      ],
+      "reference": "SBPT, Diretrizes de PAC (2018); GOLD (2024), exacerbação de DPOC"
     },
     {
       "id": "med-ampicilina",
@@ -840,7 +852,8 @@
             "instruction": "Diluir em 100 mL SF 0,9% e infundir IV em 30 minutos."
           }
         }
-      ]
+      ],
+      "reference": "MS/FEBRASGO, GBS e rotura prematura de membranas; IDSA/ESCMID, meningite bacteriana"
     },
     {
       "id": "med-atorvastatina",
@@ -892,7 +905,9 @@
             "instruction": "Tomar via oral à noite."
           }
         }
-      ]
+      ],
+      "pregnancyAlert": "contraindicada na gestação.",
+      "reference": "SBC, dislipidemia/SCA; AHA, colesterol — suspender na gestação salvo indicação específica"
     },
     {
       "id": "med-atropina",
@@ -957,7 +972,8 @@
             "instruction": "Administrar pura IV em bolus rápido."
           }
         }
-      ]
+      ],
+      "reference": "AHA, ACLS (2020), bradicardia; OMS, intoxicação por organofosforados"
     },
     {
       "id": "med-azitromicina",
@@ -1029,7 +1045,8 @@
             "instruction": "Tomar via oral com água."
           }
         }
-      ]
+      ],
+      "reference": "SBPT, Diretrizes de PAC (2018); MS, PCDT de IST (2022)"
     },
     {
       "id": "med-betametasona",
@@ -1077,7 +1094,8 @@
             "instruction": "Aplicar via IM profunda no glúteo."
           }
         }
-      ]
+      ],
+      "reference": "FEBRASGO/MS, trabalho de parto prematuro e Gestação de Alto Risco (2022); ACOG, corticoide antenatal"
     },
     {
       "id": "med-bicarbonato",
@@ -1147,7 +1165,8 @@
             "instruction": "Diluir 150 mL em 1000 mL SG 5% e infundir IV a 200 mL/h."
           }
         }
-      ]
+      ],
+      "reference": "ADA, Standards of Care (cetoacidose diabética) — sem uso rotineiro fora de acidemia grave"
     },
     {
       "id": "med-ipratropio",
@@ -1199,7 +1218,8 @@
             "instruction": "Diluir em 3 a 5 mL de SF 0,9% e realizar nebulização (associado ao beta-2-agonista)."
           }
         }
-      ]
+      ],
+      "reference": "GINA (2024); SBPT, asma"
     },
     {
       "id": "med-bromoprida",
@@ -1245,8 +1265,8 @@
       },
       "regimens": [
         {
-          "condition": "Náuseas e Vômitos (Urgência, Gestação e Pós-Operatório)",
-          "dose": "01 comprimido (10 mg) VO ou 1 ampola (10 mg) IV de 8/8 horas se náuseas ou vômitos.",
+          "condition": "Náuseas e Vômitos (Urgência e Pós-Operatório)",
+          "dose": "10 mg VO ou IV de 8/8 horas se náuseas ou vômitos. Na gestação, preferir dimenidrinato/metoclopramida conforme protocolo.",
           "protocolId": "prot-hiperemese",
           "preset": {
             "presentation": "Comprimido 10 mg",
@@ -1258,7 +1278,8 @@
             "instruction": "Tomar via oral 30 min antes das refeições."
           }
         }
-      ]
+      ],
+      "reference": "Bula ANVISA/RENAME — sintomático sem diretriz forte; conferir em fonte oficial antes de prescrever"
     },
     {
       "id": "med-cabergolina",
@@ -1306,7 +1327,9 @@
             "instruction": "Tomar 02 comprimidos (1,0 mg) VO em dose única para inibição da lactação."
           }
         }
-      ]
+      ],
+      "pregnancyAlert": "não usar se deseja amamentar; contraindicada em hipertensão/pré-eclâmpsia.",
+      "reference": "Bula ANVISA (Dostinex); FEBRASGO, lactação"
     },
     {
       "id": "med-captopril",
@@ -1360,7 +1383,9 @@
             "instruction": "Tomar via oral com água."
           }
         }
-      ]
+      ],
+      "pregnancyAlert": "contraindicado na gestação (fetotoxicidade). Compatível com lactação.",
+      "reference": "SBC, Diretriz Brasileira de Hipertensão Arterial (2020); FEBRASGO, puerpério"
     },
     {
       "id": "med-cefazolina",
@@ -1401,7 +1426,7 @@
       "regimens": [
         {
           "condition": "Antibioticoprofilaxia Cirúrgica (Cesárea / Histerectomia)",
-          "dose": "2 g IV em dose única 30 a 60 minutos antes da incisão cirúrgica (3 g se > 120 kg).",
+          "dose": "2 g IV em dose única dentro de 60 min antes da incisão (3 g se ≥120 kg). Alergia grave a betalactâmico: clindamicina 900 mg IV + gentamicina 5 mg/kg IV.",
           "protocolId": "prot-alta-cesarea",
           "preset": {
             "presentation": "Frasco-ampola 1 g",
@@ -1427,7 +1452,8 @@
             "instruction": "Diluir em 100 mL SF 0,9% e infundir IV em 30 minutos."
           }
         }
-      ]
+      ],
+      "reference": "ASHP, profilaxia cirúrgica; FEBRASGO/ACOG, profilaxia em cesárea"
     },
     {
       "id": "med-cefalexina",
@@ -1495,7 +1521,8 @@
             "instruction": "Tomar via oral com água nos horários prescritos."
           }
         }
-      ]
+      ],
+      "reference": "MS/FEBRASGO, ITU na gestação; IDSA, infecções de pele e partes moles"
     },
     {
       "id": "med-ceftriaxona",
@@ -1585,7 +1612,7 @@
         },
         {
           "condition": "DIP / Cervicite Gonocócica (Dose Única IM)",
-          "dose": "500 mg IM em dose única (associar Doxiciclina + Metronidazol na DIP).",
+          "dose": "500 mg IM em dose única (1 g se ≥150 kg) + doxiciclina 100 mg VO 12/12h por 14 dias + metronidazol 500 mg VO 12/12h por 14 dias na DIP.",
           "protocolId": "prot-dip",
           "preset": {
             "presentation": "Frasco-ampola 500 mg (IM)",
@@ -1597,7 +1624,8 @@
             "instruction": "Aplicar via IM profunda no glúteo em dose única."
           }
         }
-      ]
+      ],
+      "reference": "SBPT, Diretrizes de PAC (2018); MS, PCDT de IST (2022); IDSA, meningite"
     },
     {
       "id": "med-cetoprofeno",
@@ -1653,7 +1681,9 @@
             "instruction": "Diluir 100 mg em 100 mL SF 0,9% e infundir IV em 20 minutos."
           }
         }
-      ]
+      ],
+      "pregnancyAlert": "evitar na gestação, sobretudo ≥20 semanas.",
+      "reference": "Bula ANVISA; EAU, urolitíase (cólica nefrética)"
     },
     {
       "id": "med-ciprofloxacino",
@@ -1708,7 +1738,9 @@
             "instruction": "Tomar via oral com água."
           }
         }
-      ]
+      ],
+      "pregnancyAlert": "evitar na gestação — usar alternativa.",
+      "reference": "MS/IDSA, ITU complicada/pielonefrite; alertas ANVISA sobre fluoroquinolonas (uso de reserva)"
     },
     {
       "id": "med-clindamicina",
@@ -1757,8 +1789,8 @@
       },
       "regimens": [
         {
-          "condition": "Vaginose Bacteriana / DIP / Anaeróbios",
-          "dose": "02 cápsulas (600 mg) VO de 6/6 horas por 7 dias.",
+          "condition": "Vaginose Bacteriana (VO)",
+          "dose": "300 mg VO de 12/12 horas por 7 dias. Na DIP: 900 mg IV de 8/8h + gentamicina (esquema internado).",
           "protocolId": "prot-vaginose",
           "preset": {
             "presentation": "Cápsula 300 mg",
@@ -1784,7 +1816,8 @@
             "instruction": "Diluir 600 mg em 100 mL SF 0,9% e infundir IV em 30 minutos."
           }
         }
-      ]
+      ],
+      "reference": "MS, PCDT de IST (2022); IDSA, pele e partes moles"
     },
     {
       "id": "med-clopidogrel",
@@ -1853,7 +1886,8 @@
             "instruction": "Tomar via oral com água."
           }
         }
-      ]
+      ],
+      "reference": "SBC, SCA (2021); AHA/ASA, prevenção secundária de AVC (2021)"
     },
     {
       "id": "med-kcl-iv",
@@ -1904,7 +1938,8 @@
             "instruction": "NUNCA infundir puro! Diluir em 1000 mL SF 0,9% (máx 40 mEq/L periférico) e infundir em 3 horas."
           }
         }
-      ]
+      ],
+      "reference": "Bula ANVISA/RENAME; reposição hospitalar de potássio com monitorização conforme velocidade"
     },
     {
       "id": "med-dexametasona",
@@ -1993,7 +2028,8 @@
             "instruction": "Administrar IV lento."
           }
         }
-      ]
+      ],
+      "reference": "IDSA/ESCMID, meningite bacteriana; RECOVERY (2021)/MS, COVID-19"
     },
     {
       "id": "med-diazepam",
@@ -2065,7 +2101,8 @@
             "instruction": "Administrar puro e lento IV."
           }
         }
-      ]
+      ],
+      "reference": "AES, estado de mal epiléptico (2016); ASAM, abstinência alcoólica"
     },
     {
       "id": "med-dipirona",
@@ -2074,7 +2111,7 @@
       "aliases": "novalgina dor febre analgesico pediatria",
       "route": "USO ORAL / INTRAVENOSO",
       "presentation": "Comp. 500 mg | Ampola 1 g/2 mL | Gotas 500 mg/mL",
-      "dilution": "IV: 1 a 2 g diluídos em 20 a 100 mL SF 0,9% lento",
+      "dilution": "IV: 1 g diluído em 20 a 100 mL SF 0,9% lento (máx. 4 g/dia)",
       "builder": {
         "presentations": [
           "Comprimido 500 mg",
@@ -2119,7 +2156,7 @@
       },
       "regimens": [
         {
-          "condition": "Analgesia e Antitérmico Adulto (Alta / Domiciliar)",
+          "condition": "Analgesia e Antitérmico Adulto NÃO Gestante (Alta / Domiciliar)",
           "dose": "01 a 02 comprimidos (500 mg a 1 g) VO de 6/6 horas se dor ou febre.",
           "protocolId": "prot-alta-cesarea",
           "preset": {
@@ -2134,12 +2171,12 @@
         },
         {
           "condition": "Analgesia Intravenosa (Pronto-Socorro / Enfermaria)",
-          "dose": "1 a 2 g diluídos em 20 a 100 mL SF 0,9% IV lento de 6/6 horas.",
+          "dose": "1 g diluído em 20 a 100 mL SF 0,9% IV lento de 6/6 horas (máx. 4 g/dia). Na gestante, preferir paracetamol; dipirona só com indicação médica, evitando 1º/3º trimestres.",
           "protocolId": "prot-colica-nefretica",
           "preset": {
             "presentation": "Ampola 1 g/2 mL (500 mg/mL)",
             "route": "USO INTRAVENOSO",
-            "dose": "2 g (02 ampolas)",
+            "dose": "1 g (01 ampola)",
             "frequency": "De 6/6 horas fixo",
             "duration": "Se dor ou febre",
             "quantity": "02 AMPOLAS",
@@ -2159,7 +2196,9 @@
             "instruction": "Administrar via oral diluído em pequena quantidade de água."
           }
         }
-      ]
+      ],
+      "pregnancyAlert": "não usar no 1º trimestre nem nos últimos 3 meses; 2º trimestre só com avaliação risco/benefício. Na amamentação, bula ANVISA orienta evitar durante e por 48 h após. Na gestação, paracetamol é a 1ª escolha.",
+      "reference": "Bula ANVISA (gestação/lactação e teto diário); SBP, febre na criança"
     },
     {
       "id": "med-dobutamina",
@@ -2211,7 +2250,8 @@
             "instruction": "Diluir 1 ampola (250 mg) em 230 mL SF 0,9% ou SG 5% (1000 mcg/mL) e infundir em BIC."
           }
         }
-      ]
+      ],
+      "reference": "SBC, insuficiência cardíaca; AHA, insuficiência cardíaca (2022)"
     },
     {
       "id": "med-enoxaparina",
@@ -2283,7 +2323,9 @@
             "instruction": "Aplicar via subcutânea no abdome."
           }
         }
-      ]
+      ],
+      "pregnancyAlert": "anticoagulante de escolha na gestação; suspender 12–24 h antes de neuroeixo conforme dose.",
+      "reference": "CHEST, tromboembolismo venoso (2021); FEBRASGO, tromboembolismo na gestação"
     },
     {
       "id": "med-escopolamina",
@@ -2339,7 +2381,8 @@
             "instruction": "Tomar via oral com água se cólica."
           }
         }
-      ]
+      ],
+      "reference": "Bula ANVISA (Buscopan) — evidência limitada; conferir em fonte oficial antes de prescrever"
     },
     {
       "id": "med-etomidato",
@@ -2390,7 +2433,8 @@
             "instruction": "Administrar puro IV em bolus rápido na Sequência Rápida de Intubação."
           }
         }
-      ]
+      ],
+      "reference": "Bula ANVISA; literatura de sequência rápida de intubação"
     },
     {
       "id": "med-fenitoina",
@@ -2446,13 +2490,15 @@
             "instruction": "Diluir EXCLUSIVAMENTE em 250 mL SF 0,9% (nunca em SG 5%) e infundir IV em 30 min (máx 50 mg/min) com monitorização cardíaca."
           }
         }
-      ]
+      ],
+      "pregnancyAlert": "não substitui MgSO4 na eclâmpsia; teratogenicidade — uso só com indicação neurológica.",
+      "reference": "AES, estado de mal epiléptico (2016); bula ANVISA"
     },
     {
       "id": "med-fenoterol",
       "name": "Fenoterol (Berotec)",
       "class": "Broncodilatador Beta-2 Agonista",
-      "aliases": "berotec inalacao nebulizacao asma dpoc hipercalemia",
+      "aliases": "berotec inalacao nebulizacao asma dpoc",
       "route": "USO INALATÓRIO",
       "presentation": "Frasco gotas 5 mg/mL",
       "dilution": "10 a 20 gotas + 3 a 5 mL SF 0,9%",
@@ -2466,13 +2512,12 @@
         "doses": [
           "10 gotas",
           "15 gotas",
-          "20 gotas (Hipercalemia / Grave)"
+          "20 gotas (grave)"
         ],
         "frequencies": [
           "De 20/20 min na 1ª hora (3 ciclos)",
           "De 4/4 horas",
-          "De 6/6 horas",
-          "Dose única (Hipercalemia)"
+          "De 6/6 horas"
         ],
         "durations": [
           "Na emergência / 1ª hora",
@@ -2487,8 +2532,8 @@
       },
       "regimens": [
         {
-          "condition": "Crise Asmática / DPOC Exacerbado / Hipercalemia",
-          "dose": "Inalação com 10 a 20 gotas diluídas em 3 a 5 mL de SF 0,9% (3 ciclos de 20/20 min na 1ª hora na asma/DPOC).",
+          "condition": "Crise Asmática / DPOC Exacerbado (preferir salbutamol — GINA)",
+          "dose": "Preferir salbutamol (SABA da GINA). Se fenoterol for a opção disponível: 10 a 20 gotas diluídas em 3 a 5 mL de SF 0,9% (3 ciclos de 20/20 min na 1ª hora), vigiando taquicardia/tremor. Não usar como tratamento de hipercalemia.",
           "protocolId": "prot-asma",
           "preset": {
             "presentation": "Frasco gotas 5 mg/mL",
@@ -2500,7 +2545,8 @@
             "instruction": "Diluir em 3 a 5 mL de SF 0,9% e realizar nebulização."
           }
         }
-      ]
+      ],
+      "reference": "Bula ANVISA (Berotec) — não é o SABA preferido da GINA (2024); preferir salbutamol"
     },
     {
       "id": "med-fentanil",
@@ -2569,7 +2615,8 @@
             "instruction": "Diluir 20 mL (1000 mcg) em 80 mL SF 0,9% (10 mcg/mL) e infundir em BIC."
           }
         }
-      ]
+      ],
+      "reference": "Bula ANVISA; SCCM, PADIS (2018), analgesia/sedação"
     },
     {
       "id": "med-furosemida",
@@ -2644,7 +2691,8 @@
             "instruction": "Tomar via oral pela manhã."
           }
         }
-      ]
+      ],
+      "reference": "SBC/ESC, insuficiência cardíaca"
     },
     {
       "id": "med-gluconato-calcio",
@@ -2707,7 +2755,8 @@
             "instruction": "Infundir IV lento em 3 a 5 minutos."
           }
         }
-      ]
+      ],
+      "reference": "UK Kidney Association, hipercalemia aguda (2023); KDIGO"
     },
     {
       "id": "med-haloperidol",
@@ -2763,7 +2812,8 @@
             "instruction": "Aplicar puro via IM profunda (ou IV lento monitorizando QTc)."
           }
         }
-      ]
+      ],
+      "reference": "Bula ANVISA; SCCM, PADIS (delirium) — cautela com QT e em idosos"
     },
     {
       "id": "med-hidralazina",
@@ -2821,7 +2871,7 @@
         },
         {
           "condition": "Hipertensão Arterial na Gestação / Puerpério (VO)",
-          "dose": "02 comprimidos (50 mg) VO de 8/8 horas.",
+          "dose": "25 a 50 mg VO de 8/8 horas (titular conforme PA; associar metildopa/nifedipina retard conforme protocolo).",
           "protocolId": "prot-has-puerperio",
           "preset": {
             "presentation": "Comprimido 25 mg",
@@ -2833,7 +2883,8 @@
             "instruction": "Tomar via oral com água."
           }
         }
-      ]
+      ],
+      "reference": "FEBRASGO, pré-eclâmpsia; MS, Gestação de Alto Risco (2022); ACOG, hipertensão na gestação"
     },
     {
       "id": "med-hidrocortisona",
@@ -2888,7 +2939,8 @@
             "instruction": "Reconstituir em Água Destilada e infundir IV lento."
           }
         }
-      ]
+      ],
+      "reference": "Surviving Sepsis Campaign (2021) — choque com vasopressor persistente"
     },
     {
       "id": "med-ibuprofeno",
@@ -2958,7 +3010,9 @@
             "instruction": "Administrar via oral após alimentação."
           }
         }
-      ]
+      ],
+      "pregnancyAlert": "evitar na gestação, sobretudo ≥20 semanas (oligoidrâmnio/ducto). No pós-parto é opção compatível com amamentação.",
+      "reference": "Bula ANVISA; SBP, analgesia/antitérmico"
     },
     {
       "id": "med-insulina-regular",
@@ -2967,7 +3021,7 @@
       "aliases": "cad cetoacidose hipercalemia polarizante bic",
       "route": "USO INTRAVENOSO / SUBCUTÂNEO",
       "presentation": "Frasco-ampola 100 UI/mL",
-      "dilution": "CAD: 50 UI + 250 mL SF (0,2 UI/mL) | Polarizante: 10 UI + Glicose 50% 100 mL + AD 100 mL",
+      "dilution": "CAD: 50 UI + 250 mL SF (0,2 UI/mL) | Hipercalemia: 10 UI + Glicose 50% 50 mL (25 g)",
       "weightRule": "insulina",
       "builder": {
         "presentations": [
@@ -3002,7 +3056,7 @@
       "regimens": [
         {
           "condition": "Cetoacidose Diabética (CAD) — BIC (Somente se K+ ≥ 3,3)",
-          "dose": "Bolus: 0,1 UI/kg IV. BIC: 0,1 UI/kg/h (queda ideal HGT 50–70 mg/dL/h).",
+          "dose": "BIC 0,1 UI/kg/h (sem bolus rotineiro; bolus só se atraso da infusão). Não iniciar se K+ < 3,3 (repor K+ e só então insulina); entre 3,3–5,2 repor K+ junto mEq/L — repor potássio antes.",
           "protocolId": "prot-cad",
           "preset": {
             "presentation": "Frasco-ampola 100 UI/mL",
@@ -3016,7 +3070,7 @@
         },
         {
           "condition": "Hipercalemia Grave (Solução Polarizante)",
-          "dose": "10 UI de Insulina Regular + 100 mL de Glicose 50% + 100 mL de Água Destilada IV em 30 a 60 minutos.",
+          "dose": "10 UI IV + Glicose 50% 50 mL (25 g) IV em 15–30 min, com glicemia seriada por até 6 h (risco de hipoglicemia).",
           "protocolId": "prot-hipercalemia",
           "preset": {
             "presentation": "Frasco-ampola 100 UI/mL",
@@ -3028,7 +3082,8 @@
             "instruction": "Polarizante: 10 UI + 100 mL Glicose 50% + 100 mL AD IV em 30–60 min."
           }
         }
-      ]
+      ],
+      "reference": "ADA, Standards of Care (CAD e hipercalemia); SBD, cetoacidose diabética"
     },
     {
       "id": "med-levofloxacino",
@@ -3085,7 +3140,9 @@
             "instruction": "Tomar via oral com água."
           }
         }
-      ]
+      ],
+      "pregnancyAlert": "evitar na gestação — usar alternativa.",
+      "reference": "SBPT, Diretrizes de PAC (2018); IDSA, PAC/pielonefrite — fluoroquinolona de reserva"
     },
     {
       "id": "med-metildopa",
@@ -3139,7 +3196,8 @@
             "instruction": "Tomar via oral com água nos horários prescritos."
           }
         }
-      ]
+      ],
+      "reference": "FEBRASGO, hipertensão na gestação; MS, Gestação de Alto Risco (2022)"
     },
     {
       "id": "med-metronidazol",
@@ -3217,7 +3275,9 @@
             "instruction": "Infundir bolsa de 100 mL IV em 30 minutos."
           }
         }
-      ]
+      ],
+      "pregnancyAlert": "pode ser usado na gestação quando indicado (vaginose/tricomoníase/DIP), inclusive 1º trimestre.",
+      "reference": "MS, PCDT de IST (2022); IDSA, infecção intra-abdominal"
     },
     {
       "id": "med-midazolam",
@@ -3288,7 +3348,8 @@
             "instruction": "Diluir 10 amp (150 mg) em 120 mL SG 5% (1 mg/mL) e infundir em BIC."
           }
         }
-      ]
+      ],
+      "reference": "AES, estado de mal epiléptico (2016); SCCM, PADIS"
     },
     {
       "id": "med-morfina",
@@ -3345,7 +3406,8 @@
             "instruction": "Diluir 1 ampola (10 mg) em 9 mL de Água Destilada (solução decimal 1 mg/mL) e administrar IV lento."
           }
         }
-      ]
+      ],
+      "reference": "SBC, SCA/insuficiência cardíaca; bula ANVISA — sem uso rotineiro em SCA/EAP"
     },
     {
       "id": "med-nifedipina",
@@ -3404,7 +3466,7 @@
         },
         {
           "condition": "Tocólise no Trabalho de Parto Prematuro (24 a 34 sem)",
-          "dose": "Ataque: 20 mg VO a cada 20–30 min (até 3 doses). Manutenção: 20 mg VO de 6/6h ou 8/8h por 48h.",
+          "dose": "10 mg VO, repetir 10 mg a cada 20 min até 2x na 1ª hora (total 30 mg); depois 20 mg VO de 8/8h por 48h. Engolir inteiro, nunca sublingual.",
           "protocolId": "prot-tpp",
           "preset": {
             "presentation": "Comprimido 10 mg (ação rápida)",
@@ -3416,7 +3478,8 @@
             "instruction": "Deglutir inteiro com água."
           }
         }
-      ]
+      ],
+      "reference": "FEBRASGO, pré-eclâmpsia e trabalho de parto prematuro; MS, Gestação de Alto Risco (2022) — liberação imediata na emergência/tocólise, nunca sublingual"
     },
     {
       "id": "med-nitroglicerina",
@@ -3466,7 +3529,8 @@
             "instruction": "Diluir 1 ampola (50 mg) em 240 mL SF 0,9% ou SG 5% (200 mcg/mL) e infundir em BIC."
           }
         }
-      ]
+      ],
+      "reference": "SBC, SCA e insuficiência cardíaca aguda"
     },
     {
       "id": "med-noradrenalina",
@@ -3518,7 +3582,8 @@
             "instruction": "Diluir 4 ampolas (16 mg) em 234 mL SG 5% (64 mcg/mL) em equipo fotoprotegido e titular para PAM ≥ 65 mmHg."
           }
         }
-      ]
+      ],
+      "reference": "Surviving Sepsis Campaign (2021)"
     },
     {
       "id": "med-omeprazol",
@@ -3592,7 +3657,9 @@
             "instruction": "Tomar via oral pela manhã em jejum, 30 a 60 minutos antes do café."
           }
         }
-      ]
+      ],
+      "pregnancyAlert": "pode ser usado na gestação quando indicado.",
+      "reference": "ACG, hemorragia digestiva alta (2021); ESGE (2021)"
     },
     {
       "id": "med-ondansetrona",
@@ -3640,7 +3707,7 @@
       "regimens": [
         {
           "condition": "Náuseas e Hiperêmese Gravídica",
-          "dose": "01 comprimido (8 mg) VO ou 4–8 mg IV de 8/8 horas em caso de náuseas ou vômitos.",
+          "dose": "4 a 8 mg VO ou IV de 8/8 horas se náuseas/vômitos refratários (cautela no 1º trimestre e com QT longo).",
           "protocolId": "prot-hiperemese",
           "preset": {
             "presentation": "Comprimido 8 mg",
@@ -3665,7 +3732,9 @@
             "instruction": "Infundir IV lento diluído em SF 0,9%."
           }
         }
-      ]
+      ],
+      "pregnancyAlert": "usar com cautela no 1º trimestre (pequeno aumento de fenda oral); preferir medidas/antieméticos de 1ª linha.",
+      "reference": "ACOG, náusea/vômito na gestação; SBP"
     },
     {
       "id": "med-oseltamivir",
@@ -3715,7 +3784,8 @@
             "instruction": "Tomar via oral junto com alimento para reduzir náuseas."
           }
         }
-      ]
+      ],
+      "reference": "MS, protocolo de tratamento de influenza"
     },
     {
       "id": "med-oxitocina",
@@ -3784,7 +3854,8 @@
             "instruction": "Diluir 20 a 40 UI em 500 mL SF 0,9% e infundir IV a 125–250 mL/h."
           }
         }
-      ]
+      ],
+      "reference": "FEBRASGO, hemorragia pós-parto; OMS, recomendações de HPP (2023)"
     },
     {
       "id": "med-paracetamol",
@@ -3793,7 +3864,7 @@
       "aliases": "tylenol dor febre gestante pediatria",
       "route": "USO ORAL",
       "presentation": "Comp. 500 mg / 750 mg | Gotas 200 mg/mL",
-      "dilution": "Seguro na gestação (dose máx adulto 4 g/dia)",
+      "dilution": "1ª escolha na gestação (máx. 3 g/dia na gestante)",
       "builder": {
         "presentations": [
           "Comprimido 500 mg",
@@ -3828,7 +3899,7 @@
       "regimens": [
         {
           "condition": "Dor ou Febre na Gestação / Síndrome Gripal / Dengue",
-          "dose": "01 comprimido (500 mg ou 750 mg) VO de 6/6 horas em caso de dor ou febre.",
+          "dose": "500 a 750 mg VO de 6/6 horas se dor ou febre, menor dose eficaz e menor tempo possível (máx. 3 g/dia na gestante; 4 g/dia no adulto não gestante sem hepatopatia).",
           "protocolId": "prot-sindrome-gripal",
           "preset": {
             "presentation": "Comprimido 500 mg",
@@ -3853,7 +3924,9 @@
             "instruction": "Administrar via oral."
           }
         }
-      ]
+      ],
+      "pregnancyAlert": "1ª escolha na gestação: menor dose eficaz, menor tempo; não ultrapassar 3 g/dia na gestante.",
+      "reference": "Bula ANVISA; ACOG/FEBRASGO, analgesia na gestação (1ª escolha)"
     },
     {
       "id": "med-penicilina-benzatina",
@@ -3907,7 +3980,8 @@
             "instruction": "Reconstituir cada frasco em 4 mL de Água Destilada e aplicar 1,2 milhão UI em cada glúteo via IM profunda."
           }
         }
-      ]
+      ],
+      "reference": "MS, PCDT de IST/sífilis (2022)"
     },
     {
       "id": "med-piperacilina-tazobactam",
@@ -3958,7 +4032,8 @@
             "instruction": "Diluir 4,5 g em 100 mL SF 0,9% e infundir IV em 30 minutos (ou em 4 horas na infusão estendida)."
           }
         }
-      ]
+      ],
+      "reference": "IDSA, pneumonia hospitalar/associada à ventilação; Surviving Sepsis Campaign (2021)"
     },
     {
       "id": "med-prednisona",
@@ -4001,8 +4076,8 @@
       },
       "regimens": [
         {
-          "condition": "Crise Asmática / DPOC Exacerbado / Alta Anafilaxia",
-          "dose": "40 a 60 mg (02 a 03 comprimidos de 20 mg) VO 1x/dia pela manhã por 5 a 7 dias.",
+          "condition": "Crise Asmática / DPOC Exacerbado",
+          "dose": "Asma: 40–50 mg VO 1x/dia por 5 dias. DPOC (GOLD): 40 mg VO 1x/dia por 5 dias. Sem corticoide para prevenir reação bifásica da anafilaxia.",
           "protocolId": "prot-asma",
           "preset": {
             "presentation": "Comprimido 20 mg",
@@ -4014,7 +4089,8 @@
             "instruction": "Tomar via oral pela manhã, logo após o café da manhã."
           }
         }
-      ]
+      ],
+      "reference": "GINA (2024), asma; GOLD (2024), DPOC — sem corticoide para prevenir reação bifásica"
     },
     {
       "id": "med-propofol",
@@ -4057,7 +4133,7 @@
       "regimens": [
         {
           "condition": "Sequência Rápida de Intubação — SRI (Paciente Normotenso)",
-          "dose": "1,5 mg/kg (0,15 mL/kg) IV em bolus.",
+          "dose": "1,5 a 2,5 mg/kg IV em bolus (reduzir em idosos/instáveis; evitar se hipotensão).",
           "protocolId": "prot-sri",
           "preset": {
             "presentation": "Ampola 200 mg/20 mL (10 mg/mL)",
@@ -4083,7 +4159,8 @@
             "instruction": "Infundir puro (10 mg/mL) em BIC."
           }
         }
-      ]
+      ],
+      "reference": "Bula ANVISA; SCCM, PADIS"
     },
     {
       "id": "med-quetamina",
@@ -4134,7 +4211,8 @@
             "instruction": "Administrar IV lento durante 60 segundos na Sequência Rápida de Intubação."
           }
         }
-      ]
+      ],
+      "reference": "Bula ANVISA; literatura de sequência rápida de intubação"
     },
     {
       "id": "med-rocuronio",
@@ -4184,7 +4262,8 @@
             "instruction": "Administrar puro IV em bolus imediatamente após o agente hipnótico."
           }
         }
-      ]
+      ],
+      "reference": "Bula ANVISA — dose de SRI 1–1,2 mg/kg"
     },
     {
       "id": "med-salbutamol-spray",
@@ -4234,8 +4313,13 @@
             "quantity": "01 FRASCO",
             "instruction": "Agitar o frasco, acoplar ao espaçador e aplicar os jatos inspirando profundamente."
           }
+        },
+        {
+          "condition": "Hipercalemia Grave (Adjuvante Inalatório)",
+          "dose": "10 a 20 mg via nebulização (solução 5 mg/mL) como adjuvante — nunca monoterapia na hipercalemia grave."
         }
-      ]
+      ],
+      "reference": "GINA (2024) — SABA de resgate associado a corticoide inalatório"
     },
     {
       "id": "med-sf09",
@@ -4311,7 +4395,8 @@
             "instruction": "Infundir via IV na 1ª hora e reavaliar hematócrito e diurese."
           }
         }
-      ]
+      ],
+      "reference": "Surviving Sepsis Campaign (2021), preferência por cristaloide balanceado; MS, manejo da dengue (2024)"
     },
     {
       "id": "med-succinilcolina",
@@ -4361,7 +4446,8 @@
             "instruction": "Reconstituir 100 mg em 10 mL de Água Destilada (10 mg/mL) e administrar IV em bolus rápido."
           }
         }
-      ]
+      ],
+      "reference": "Bula ANVISA — conferir contraindicações em fonte oficial antes de prescrever"
     },
     {
       "id": "med-sulfato-magnesio",
@@ -4405,7 +4491,7 @@
       "regimens": [
         {
           "condition": "Pré-Eclâmpsia Grave / Eclâmpsia — Esquema Zuspan (BIC IV)",
-          "dose": "Ataque: 4 g (8 mL 50%) + 100 mL SF 0,9% IV em 20 min. BIC: 12 g + 216 mL SF (50 mg/mL) a 20–40 mL/h (1–2 g/h) por 24h.",
+          "dose": "Ataque: 4 g (8 mL 50%) + 100 mL SF 0,9% IV em 15–20 min. Manutenção: 1 g/h IV em bomba por 24 h após parto/última crise (2 g/h em esquemas selecionados/recorrência). Vigiar reflexo patelar, FR ≥16 e diurese ≥25 mL/h.",
           "protocolId": "prot-pre-eclampsia-grave",
           "preset": {
             "presentation": "Ampola 50% — 10 mL (5 g)",
@@ -4431,7 +4517,8 @@
             "instruction": "Diluir 2 g (20 mL MgSO4 10%) em 100 mL SF 0,9% e infundir IV em 20 minutos."
           }
         }
-      ]
+      ],
+      "reference": "FEBRASGO, pré-eclâmpsia/eclâmpsia (Zuspan); MS, Gestação de Alto Risco (2022); GINA (2024), asma grave"
     },
     {
       "id": "med-tramadol",
@@ -4489,7 +4576,9 @@
             "instruction": "Diluir 100 mg em 100 mL SF 0,9% e infundir IV lento em 20 minutos (associar antiemético S/N)."
           }
         }
-      ]
+      ],
+      "pregnancyAlert": "evitar na gestação e na amamentação (risco neonatal).",
+      "reference": "Bula ANVISA — riscos de convulsão e síndrome serotoninérgica"
     },
     {
       "id": "med-vancomicina",
@@ -4530,7 +4619,7 @@
       "regimens": [
         {
           "condition": "Meningite Bacteriana / PAV / Sepse Grave MRSA",
-          "dose": "1 a 2 g IV de 12/12 horas (15–20 mg/kg/dose; ajustar conforme função renal).",
+          "dose": "15–20 mg/kg/dose IV de 12/12 horas (infundir ≤10 mg/min, no mínimo 60–90 min; ajustar por função renal/nível).",
           "protocolId": "prot-meningite",
           "preset": {
             "presentation": "Frasco-ampola 1 g",
@@ -4542,7 +4631,338 @@
             "instruction": "Diluir 1 g em 250 mL SF 0,9% e infundir IV lento em 60 a 90 minutos."
           }
         }
-      ]
+      ],
+      "reference": "ASHP/IDSA, monitorização por AUC (2020); IDSA, meningite/pneumonia hospitalar"
+    },
+    {
+      "id": "med-misoprostol",
+      "name": "Misoprostol",
+      "class": "Uterotônico / Prostaglandina",
+      "aliases": "hpp hemorragia pos-parto atonia",
+      "route": "USO SUBLINGUAL / RETAL / ORAL",
+      "presentation": "Comprimido 200 mcg",
+      "dilution": "Não usar na gestação fora de indicação obstétrica específica",
+      "regimens": [
+        {
+          "condition": "Hemorragia Pós-Parto (Adjuvante)",
+          "dose": "800 mcg via sublingual (ou retal) em dose única, associado à ocitocina/tranexâmico."
+        },
+        {
+          "condition": "Profilaxia de HPP sem Ocitocina",
+          "dose": "400 a 600 mcg VO em dose única após o parto."
+        }
+      ],
+      "pregnancyAlert": "contraindicado na gestação fora de indicação obstétrica (abortivo/teratogênico).",
+      "reference": "FEBRASGO, Protocolo de Hemorragia Pós-Parto; OMS, recomendações de HPP"
+    },
+    {
+      "id": "med-metilergometrina",
+      "name": "Metilergometrina (Methergin)",
+      "class": "Uterotônico",
+      "aliases": "ergometrina hpp atonia",
+      "route": "USO INTRAMUSCULAR",
+      "presentation": "Ampola 0,2 mg/mL",
+      "dilution": "CONTRAINDICADA em hipertensão/pré-eclâmpsia",
+      "regimens": [
+        {
+          "condition": "Hemorragia Pós-Parto por Atonia",
+          "dose": "0,2 mg IM; pode repetir em 20 min se necessário (máx. 1 mg/24 h). Conferir PA antes — contraindicada se hipertensa."
+        }
+      ],
+      "pregnancyAlert": "contraindicada em hipertensão e síndromes hipertensivas da gestação.",
+      "reference": "FEBRASGO/MS, manejo da hemorragia pós-parto"
+    },
+    {
+      "id": "med-penicilina-cristalina",
+      "name": "Penicilina G Cristalina",
+      "class": "Antibiótico Beta-Lactâmico",
+      "aliases": "gbs estreptococo grupo b intraparto",
+      "route": "USO INTRAVENOSO",
+      "presentation": "Frasco-ampola 5.000.000 UI",
+      "dilution": "Diluir em 100 mL SF 0,9% IV em 30 min",
+      "regimens": [
+        {
+          "condition": "Profilaxia GBS Intraparto",
+          "dose": "Ataque: 5.000.000 UI IV. Manutenção: 2.500.000 UI IV de 4/4h até o parto (ideal ≥4 h antes do parto)."
+        }
+      ],
+      "reference": "ACOG, Committee Opinion 797 (2019), GBS; MS/FEBRASGO, profilaxia intraparto"
+    },
+    {
+      "id": "med-nitrofurantoina",
+      "name": "Nitrofurantoína",
+      "class": "Antibiótico Urinário",
+      "aliases": "itu cistite bacteriuria gestante",
+      "route": "USO ORAL",
+      "presentation": "Cápsula 100 mg",
+      "dilution": "Uso oral com alimento; não trata pielonefrite",
+      "regimens": [
+        {
+          "condition": "Cistite / Bacteriúria Assintomática na Gestação",
+          "dose": "100 mg VO de 6/6 horas por 5 a 7 dias, conforme cultura. Evitar no termo (≥37 sem.), no trabalho de parto e se deficiência de G6PD."
+        }
+      ],
+      "pregnancyAlert": "evitar no termo/trabalho de parto e se deficiência de G6PD.",
+      "reference": "MS, Manual de Gestação de Alto Risco (2022); FEBRASGO, ITU na gestação; IDSA, bacteriúria assintomática (2019)"
+    },
+    {
+      "id": "med-fosfomicina",
+      "name": "Fosfomicina Trometamol",
+      "class": "Antibiótico Urinário",
+      "aliases": "itu cistite dose unica gestante",
+      "route": "USO ORAL",
+      "presentation": "Sachê 3 g",
+      "dilution": "Dissolver em água; dose única à noite, bexiga vazia",
+      "regimens": [
+        {
+          "condition": "Cistite Baixa / Bacteriúria na Gestação",
+          "dose": "3 g VO em dose única. Não usar em pielonefrite ou ITU complicada."
+        }
+      ],
+      "reference": "MS/FEBRASGO, ITU na gestação — urocultura de controle indispensável"
+    },
+    {
+      "id": "med-doxiciclina",
+      "name": "Doxiciclina",
+      "class": "Antibiótico Tetraciclina",
+      "aliases": "dip cervicite clamidia",
+      "route": "USO ORAL",
+      "presentation": "Comprimido 100 mg",
+      "dilution": "CONTRAINDICADA na gestação",
+      "regimens": [
+        {
+          "condition": "DIP / Cervicite por Clamídia (Não Gestante)",
+          "dose": "100 mg VO de 12/12 horas por 7 dias (cervicite) ou 14 dias (DIP, associada a ceftriaxona + metronidazol)."
+        }
+      ],
+      "pregnancyAlert": "contraindicada na gestação.",
+      "reference": "MS, PCDT de IST (2022); CDC, STI Treatment Guidelines (2021)"
+    },
+    {
+      "id": "med-gentamicina",
+      "name": "Gentamicina",
+      "class": "Antibiótico Aminoglicosídeo",
+      "aliases": "dip sepse gram negativo",
+      "route": "USO INTRAVENOSO",
+      "presentation": "Ampola 80 mg/2 mL",
+      "dilution": "Dose por peso; vigiar função renal/audição",
+      "regimens": [
+        {
+          "condition": "DIP Grave Internada (Associada à Clindamicina)",
+          "dose": "Dose de ataque 2 mg/kg IV + manutenção 1,5 mg/kg IV de 8/8h (ajustar por função renal)."
+        },
+        {
+          "condition": "Sepse / Infecção Grave por Gram-Negativo",
+          "dose": "5 a 7 mg/kg IV 1x/dia (dose única diária, ajustar por função renal)."
+        }
+      ],
+      "pregnancyAlert": "usar na gestação só com indicação clara (ototoxicidade fetal).",
+      "reference": "MS, PCDT de IST (2022), DIP grave; bula ANVISA/RENAME — ajustar por peso e função renal"
+    },
+    {
+      "id": "med-meropenem",
+      "name": "Meropenem",
+      "class": "Antibiótico Carbapenêmico",
+      "aliases": "sepse esbl neutropenia",
+      "route": "USO INTRAVENOSO",
+      "presentation": "Frasco-ampola 1 g",
+      "dilution": "1 g + 100 mL SF 0,9% IV em 30 min (ou infusão estendida)",
+      "regimens": [
+        {
+          "condition": "Sepse Grave / ESBL / Neutropenia Febril",
+          "dose": "1 g IV de 8/8 horas (2 g 8/8h em meningite/pseudomonas, conforme protocolo)."
+        }
+      ],
+      "reference": "Bula ANVISA/RENAME; IDSA, gram-negativos resistentes — dose por foco/MIC e infusão estendida"
+    },
+    {
+      "id": "med-levetiracetam",
+      "name": "Levetiracetam",
+      "class": "Anticonvulsivante (2ª Linha EME)",
+      "aliases": "convulsao estado mal epileptico",
+      "route": "USO INTRAVENOSO / ORAL",
+      "presentation": "Ampola 500 mg/5 mL | Comp. 500 mg",
+      "dilution": "Diluir em 100 mL SF 0,9% IV em 15 min",
+      "regimens": [
+        {
+          "condition": "Estado de Mal Epiléptico (2ª Linha)",
+          "dose": "60 mg/kg IV (máx. 4.500 mg) em 15 min, após benzodiazepínico em dose plena."
+        }
+      ],
+      "reference": "AES, estado de mal epiléptico (2016) — 60 mg/kg, máx. 4.500 mg"
+    },
+    {
+      "id": "med-heparina",
+      "name": "Heparina Não Fracionada",
+      "class": "Anticoagulante",
+      "aliases": "tep tvp sca bomba",
+      "route": "USO INTRAVENOSO / SUBCUTÂNEO",
+      "presentation": "Frasco 5.000 UI/mL",
+      "dilution": "BIC conforme protocolo/TTPa",
+      "regimens": [
+        {
+          "condition": "TEP/TVP com Instabilidade ou Alto Risco de Sangramento",
+          "dose": "Bolus 80 UI/kg IV + BIC 18 UI/kg/h, ajustando por TTPa (protocolo institucional)."
+        },
+        {
+          "condition": "Profilaxia de TEV (Internado)",
+          "dose": "5.000 UI SC de 8/8h ou 12/12h."
+        }
+      ],
+      "pregnancyAlert": "segura na gestação (não cruza a placenta).",
+      "reference": "CHEST, tromboembolismo venoso; bula ANVISA (ajuste por TTPa)"
+    },
+    {
+      "id": "med-metoprolol",
+      "name": "Metoprolol",
+      "class": "Betabloqueador",
+      "aliases": "fa taquicardia sca",
+      "route": "USO INTRAVENOSO / ORAL",
+      "presentation": "Ampola 5 mg/5 mL | Comp. 50/100 mg",
+      "dilution": "IV lento com monitorização",
+      "regimens": [
+        {
+          "condition": "Fibrilação Atrial com Alta Resposta (Estável)",
+          "dose": "2,5 a 5 mg IV lento a cada 5 min até 15 mg, se sem IC descompensada/broncoespasmo/hipotensão."
+        }
+      ],
+      "reference": "ESC, fibrilação atrial (2024); bula ANVISA"
+    },
+    {
+      "id": "med-digoxina",
+      "name": "Digoxina",
+      "class": "Digitálico",
+      "aliases": "fa insuficiencia cardiaca",
+      "route": "USO INTRAVENOSO / ORAL",
+      "presentation": "Ampola 0,5 mg/2 mL | Comp. 0,25 mg",
+      "dilution": "Vigiar K+, função renal e intoxicação digitálica",
+      "regimens": [
+        {
+          "condition": "FA com Alta Resposta e IC (Adjuvante)",
+          "dose": "0,25 a 0,5 mg IV lento; manutenção 0,125 a 0,25 mg/dia conforme função renal/idade."
+        }
+      ],
+      "reference": "ESC, fibrilação atrial (2024) e insuficiência cardíaca (2021); bula ANVISA — fracionar e reduzir em idosos/DRC"
+    },
+    {
+      "id": "med-vasopressina",
+      "name": "Vasopressina",
+      "class": "Vasopressor",
+      "aliases": "choque septico refratario",
+      "route": "USO INTRAVENOSO",
+      "presentation": "Ampola 20 UI/mL",
+      "dilution": "BIC em acesso central preferencial",
+      "regimens": [
+        {
+          "condition": "Choque Séptico Refratário (Associada à Noradrenalina)",
+          "dose": "0,01 a 0,03 UI/min IV em BIC."
+        }
+      ],
+      "reference": "Surviving Sepsis Campaign (2021) — dose usual 0,03 UI/min associada à noradrenalina"
+    },
+    {
+      "id": "med-glicose50",
+      "name": "Glicose 50%",
+      "class": "Eletrólito / Hipoglicemia",
+      "aliases": "hipoglicemia hipercalemia polarizante",
+      "route": "USO INTRAVENOSO",
+      "presentation": "Ampola 10 mL (5 g)",
+      "dilution": "IV lento em veia calibrosa (irritante)",
+      "regimens": [
+        {
+          "condition": "Hipoglicemia Grave",
+          "dose": "25 g (50 mL) IV; repetir conforme glicemia e investigar causa."
+        },
+        {
+          "condition": "Hipercalemia (com Insulina)",
+          "dose": "25 g (50 mL) IV com insulina regular 10 UI, com glicemia seriada."
+        }
+      ],
+      "reference": "ADA, Standards of Care (hipoglicemia); UK Kidney Association, hipercalemia aguda (2023)"
+    },
+    {
+      "id": "med-ringer-lactato",
+      "name": "Ringer com Lactato",
+      "class": "Cristaloide Balanceado",
+      "aliases": "expansao sepse choque volume",
+      "route": "USO INTRAVENOSO",
+      "presentation": "Bolsa 500 ou 1000 mL",
+      "dilution": "Infusão IV direta",
+      "regimens": [
+        {
+          "condition": "Expansão Volêmica (Sepse/Choque/Hemorragia)",
+          "dose": "Cristaloide balanceado preferido ao SF 0,9% em grandes volumes; volume conforme reavaliação hemodinâmica."
+        }
+      ],
+      "reference": "Surviving Sepsis Campaign (2021) — cristaloide balanceado preferido"
+    },
+    {
+      "id": "med-metoclopramida",
+      "name": "Metoclopramida",
+      "class": "Antiemético / Pró-cinético",
+      "aliases": "nausea vomito hiperemese gestante",
+      "route": "USO ORAL / INTRAVENOSO",
+      "presentation": "Comp. 10 mg | Ampola 10 mg/2 mL",
+      "dilution": "IV lento",
+      "regimens": [
+        {
+          "condition": "Náuseas e Vômitos na Gestação / Pós-Operatório",
+          "dose": "10 mg VO ou IV de 8/8 horas se náuseas ou vômitos (vigiar sintomas extrapiramidais)."
+        }
+      ],
+      "reference": "FEBRASGO, Hiperêmese Gravídica (2023); ACOG, náuseas e vômitos na gestação; bula ANVISA (limites de dose/duração)"
+    },
+    {
+      "id": "med-dimenidrinato",
+      "name": "Dimenidrinato + Piridoxina",
+      "class": "Antiemético (1ª Linha Gestação)",
+      "aliases": "dramin nausea gestante hiperemese",
+      "route": "USO ORAL",
+      "presentation": "Comprimido 50 mg + 10 mg",
+      "dilution": "Uso oral",
+      "regimens": [
+        {
+          "condition": "Náuseas e Vômitos na Gestação (1ª Linha)",
+          "dose": "01 comprimido VO de 6/6 ou 8/8 horas se náuseas ou vômitos."
+        }
+      ],
+      "reference": "FEBRASGO, Hiperêmese Gravídica (2023); ACOG, náuseas e vômitos na gestação"
+    },
+    {
+      "id": "med-progesterona",
+      "name": "Progesterona Micronizada",
+      "class": "Progestagênio",
+      "aliases": "colo curto parto prematuro",
+      "route": "USO VAGINAL",
+      "presentation": "Cápsula 200 mg",
+      "dilution": "Uso vaginal à noite",
+      "regimens": [
+        {
+          "condition": "Prevenção de Parto Prematuro (Colo Curto ≤25 mm)",
+          "dose": "200 mg via vaginal à noite, conforme protocolo obstétrico (em geral 16–24 até 36 semanas)."
+        }
+      ],
+      "reference": "FEBRASGO, prevenção do parto prematuro; ACOG/SMFM, colo curto"
+    },
+    {
+      "id": "med-sulfato-ferroso",
+      "name": "Sulfato Ferroso + Ácido Fólico",
+      "class": "Antianêmico / Suplemento",
+      "aliases": "anemia gestacao ferro folato",
+      "route": "USO ORAL",
+      "presentation": "Comp. sulfato ferroso 40 mg Fe elementar | Ácido fólico 0,4 mg (5 mg só alto risco)",
+      "dilution": "Tomar longe de cálcio/chá; fezes escuras são esperadas",
+      "regimens": [
+        {
+          "condition": "Profilaxia na Gestação",
+          "dose": "Sulfato ferroso 40 mg de ferro elementar VO 1x/dia + ácido fólico 0,4 mg VO 1x/dia (5 mg/dia só alto risco de defeito do tubo neural/deficiência comprovada)."
+        },
+        {
+          "condition": "Anemia Ferropriva na Gestação",
+          "dose": "Ferro elementar 60–200 mg/dia VO fracionado (OMS: 120 mg/dia) conforme hemograma/ferritina; ácido fólico conforme causa/risco. Reavaliar Hb e considerar ferro IV se intolerância/sem resposta."
+        }
+      ],
+      "reference": "MS, PCDT de Anemia por Deficiência de Ferro e Manual de Gestação de Alto Risco (2022); OMS, suplementação na gestação"
     }
   ],
   "protocols": [
@@ -4591,7 +5011,8 @@
         }
       ],
       "conduct": "• Calcular CURB-65! Se CURB-65 = 0 ou 1 (sem hipoxemia SpO2 < 92% e sem derrame pleural complicado): tratamento ambulatorial.\n• Previamente hígido sem fatores de risco: Amoxicilina 500 mg 8/8h (ou 875 mg 12/12h) por 5–7 dias.\n• Comorbidades (DPOC, IC, DM, hepatopatia, etilismo) ou uso de ATB nos últimos 90 dias: Amox-Clav + Azitromicina OU Levofloxacino 750 mg/dia.",
-      "orientations": "• Reavaliação médica obrigatória em 48 a 72 horas.\n• Retornar imediatamente ao PS se falta de ar, febre persistente > 72h, dor torácica ventilatório-dependente ou confusão mental."
+      "orientations": "• Reavaliação médica obrigatória em 48 a 72 horas.\n• Retornar imediatamente ao PS se falta de ar, febre persistente > 72h, dor torácica ventilatório-dependente ou confusão mental.",
+      "reference": "SBPT, Recomendações para o manejo da PAC (2018)"
     },
     {
       "id": "prot-pac-internado",
@@ -4623,8 +5044,9 @@
           "posology": "750 mg IV 1x/dia por 5 a 7 dias (não usar monoterapia se UTI)."
         }
       ],
-      "conduct": "• CURB-65 = 2: Internação em Enfermaria. CURB-65 ≥ 3, choque séptico ou VMI: UTI.\n• Coletar 2 hemoculturas + gasometria + lactato + PCR.",
-      "orientations": "• Critérios para switch IV -> VO: afebril > 24h, FC ≤ 100 bpm, FR ≤ 24 irpm, PAS ≥ 90 mmHg e SpO2 ≥ 90% em AA."
+      "conduct": "• CURB-65 = 2: Internação em Enfermaria. CURB-65 ≥ 3, choque séptico ou VMI: UTI.\n• Coletar 2 hemoculturas + gasometria + lactato + PCR.\n• PAC grave: considerar hidrocortisona 200 mg/dia precoce conforme protocolo (não na PAC não grave).",
+      "orientations": "• Critérios para switch IV -> VO: afebril > 24h, FC ≤ 100 bpm, FR ≤ 24 irpm, PAS ≥ 90 mmHg e SpO2 ≥ 90% em AA.",
+      "reference": "SBPT, PAC (2018); ATS/IDSA, PAC"
     },
     {
       "id": "prot-pav",
@@ -4650,7 +5072,8 @@
         }
       ],
       "conduct": "• Coletar aspirado traqueal quantitativo / LBA + 2 hemoculturas antes do início do ATB.\n• Descalonar em 48–72h conforme culturas.",
-      "orientations": "• Cabeceira elevada 30–45°, higiene oral com clorexidina, despertar diário."
+      "orientations": "• Cabeceira elevada 30–45°, higiene oral com clorexidina, despertar diário.",
+      "reference": "IDSA/ATS, pneumonia hospitalar/associada à ventilação (2016); ANVISA, prevenção de IRAS"
     },
     {
       "id": "prot-asma",
@@ -4697,7 +5120,8 @@
         }
       ],
       "conduct": "• O2 para SatO2 93–95% + Fenoterol + Ipratrópio 20/20 min na 1ªh + Corticoide precoce.\n• Refratária após 1ªh: Sulfato de Magnésio 2 g IV em 20 min.",
-      "orientations": "• Alta se Peak Flow > 60–70%, sem tiragem e SatO2 > 92% em AA. Prescrever Prednisona por 5–7 dias."
+      "orientations": "• Alta se Peak Flow > 60–70%, sem tiragem e SatO2 > 92% em AA. Prescrever Prednisona por 5–7 dias.",
+      "reference": "GINA, Global Strategy for Asthma (edição vigente); MS, PCDT de Asma"
     },
     {
       "id": "prot-dpoc",
@@ -4730,7 +5154,8 @@
         }
       ],
       "conduct": "• O2 baixo fluxo (1–3 L/min) com meta SatO2 88–92%.\n• VNI (BiPAP) precoce se acidose respiratória (pH < 7,35 e PaCO2 > 45 mmHg).",
-      "orientations": "• Alta com corticoide e ATB oral por 5 dias e cessação do tabagismo."
+      "orientations": "• Alta com corticoide e ATB oral por 5 dias e cessação do tabagismo.",
+      "reference": "GOLD, Global Strategy for COPD (edição vigente)"
     },
     {
       "id": "prot-anafilaxia",
@@ -4745,7 +5170,7 @@
           "role": "1ª Linha IM Absoluta",
           "route": "USO INTRAMUSCULAR",
           "name": "Adrenalina 1mg/mL (1:1000) — 01 AMPOLA",
-          "posology": "Aplicar 0,5 mL (0,5 mg) puro via IM no músculo vasto lateral da coxa. Repetir a cada 5 a 15 minutos S/N (até 2x)."
+          "posology": "Aplicar 0,5 mL (0,5 mg) puro via IM no vasto lateral da coxa. Repetir a cada 5–15 min se não houver melhora, sem teto de 2 doses; refratária pede infusão IV e UTI."
         },
         {
           "core": true,
@@ -4756,14 +5181,15 @@
         },
         {
           "core": false,
-          "role": "Alta Hospitalar",
+          "role": "NÃO Rotineiro",
           "route": "USO ORAL",
           "name": "Prednisona 20mg — 10 COMPRIMIDOS",
-          "posology": "Tomar 02 comprimidos (40 mg) VO 1x/dia por 5 dias na alta (prevenção de reação bifásica)."
+          "posology": "Corticoide NÃO é rotina nem previne reação bifásica; considerar só após estabilização, em asma/choque persistente."
         }
       ],
-      "conduct": "• Remoção imediata do alérgeno + decúbito dorsal com MMII elevados + O2 100%.\n• Adrenalina 0,5 mg IM no vasto lateral é a 1ª linha absoluta.",
-      "orientations": "• Observação mínima de 4 a 8h pelo risco de reação bifásica."
+      "conduct": "• Remoção imediata do alérgeno + decúbito dorsal com MMII elevados + O2 100%.\n• Adrenalina 0,5 mg IM no vasto lateral é a 1ª linha absoluta.\n• Anti-histamínico só para sintomas cutâneos; nunca atrasar a adrenalina IM.",
+      "orientations": "• Observação mínima de 4 a 8h pelo risco de reação bifásica.",
+      "reference": "WAO, Anaphylaxis Guidance (2020); ASBAI, guia prático de anafilaxia"
     },
     {
       "id": "prot-pcr-chocavel",
@@ -4789,7 +5215,8 @@
         }
       ],
       "conduct": "• Desfibrilação imediata (200J bifásico) + ciclos de 2 min de RCP de alta qualidade.\n• Pesquisar 5Hs e 5Ts.",
-      "orientations": "• Pós-RCE: manter SatO2 92–98%, PAS ≥ 90 / PAM ≥ 65 mmHg, ECG 12 derivações imediato."
+      "orientations": "• Pós-RCE: manter SatO2 92–98%, PAS ≥ 90 / PAM ≥ 65 mmHg, ECG 12 derivações imediato.",
+      "reference": "SBC, Diretrizes de RCP e Cuidados Cardiovasculares de Emergência (2019); AHA, RCP"
     },
     {
       "id": "prot-sca",
@@ -4811,7 +5238,7 @@
           "role": "1ª Linha Dupla Antiagregação",
           "route": "USO ORAL",
           "name": "Clopidogrel 75mg — 04 A 08 COMPRIMIDOS",
-          "posology": "300 mg (04 cp) VO se fibrinólise/conservador OU 600 mg (08 cp) VO se angioplastia primária."
+          "posology": "Angioplastia primária: 600 mg VO. Fibrinólise: 300 mg VO se ≤75 anos; se >75 anos, 75 mg sem dose de ataque. Manutenção: 75 mg/dia."
         },
         {
           "core": true,
@@ -4836,7 +5263,8 @@
         }
       ],
       "conduct": "• ECG em até 10 min + monitorização contínua + acesso venoso.\n• IAM com Supra de ST: acionar Vaga Zero para angioplastia primária (< 120 min) ou trombólise (< 30 min).",
-      "orientations": "• Transferência imediata para centro com hemodinâmica."
+      "orientations": "• Transferência imediata para centro com hemodinâmica.",
+      "reference": "SBC, SCA sem supra de ST (2021); ESC, Acute Coronary Syndromes (2023)"
     },
     {
       "id": "prot-eap-hipertensivo",
@@ -4862,7 +5290,8 @@
         }
       ],
       "conduct": "• Sentar paciente a 90° + VNI precoce (CPAP/BiPAP) + Nitroglicerina IV + Furosemida IV.",
-      "orientations": "• UTI / Sala Vermelha."
+      "orientations": "• UTI / Sala Vermelha.",
+      "reference": "SBC, Diretriz Brasileira de Insuficiência Cardíaca (2018); ESC, Heart Failure (2021)"
     },
     {
       "id": "prot-taquiarritmias",
@@ -4888,7 +5317,8 @@
         }
       ],
       "conduct": "• Avaliar os 5 Ds da instabilidade (Dor torácica, Dispneia, Diminuição da consciência, Desmaio/síncope, Diminuição da PA).\n• Se instável: Cardioversão Elétrica Sincronizada imediata (TSVP: 50–100J; FA: 120–200J).",
-      "orientations": "• Monitorização eletrocardiográfica contínua."
+      "orientations": "• Monitorização eletrocardiográfica contínua.",
+      "reference": "ESC, Fibrilação Atrial (2024); SBC, fibrilação atrial; AHA, ACLS (2020)"
     },
     {
       "id": "prot-bradiarritmias",
@@ -4914,7 +5344,8 @@
         }
       ],
       "conduct": "• BAVT ou Mobitz II instável: preparar Marcapasso Transcutâneo imediatamente enquanto realiza Atropina.",
-      "orientations": "• Avaliação cardiológica urgente para marcapasso definitivo."
+      "orientations": "• Avaliação cardiológica urgente para marcapasso definitivo.",
+      "reference": "ESC, Cardiac Pacing (2021); ACC/AHA/HRS, Bradycardia (2018)"
     },
     {
       "id": "prot-sepse",
@@ -4928,7 +5359,7 @@
           "core": true,
           "role": "1ª Hora Ressuscitação",
           "route": "USO INTRAVENOSO",
-          "name": "Soro Fisiológico 0,9% — 2000 mL",
+          "name": "Cristaloide Balanceado (Ringer Lactato) — 2000 mL",
           "posology": "30 mL/kg IV rápido nas primeiras 3 horas se hipotensão ou lactato ≥ 4 mmol/L."
         },
         {
@@ -4936,18 +5367,19 @@
           "role": "1ª Linha Vasopressor",
           "route": "USO INTRAVENOSO",
           "name": "Noradrenalina 4mg/4mL (BIC) — 04 AMPOLAS",
-          "posology": "4 amp (16 mg) + 234 mL SG 5% (64 mcg/mL). BIC 0,05 a 2 mcg/kg/min para PAM ≥ 65 mmHg."
+          "posology": "BIC 0,05 a 2 mcg/kg/min para PAM ≥ 65 mmHg. Pode iniciar em veia periférica calibrosa — não esperar acesso central. Associar vasopressina 0,03 UI/min se dose de noradrenalina em escalada (~0,25–0,5 mcg/kg/min) — SSC 2021."
         },
         {
           "core": false,
           "role": "Choque Refratário (Corticoide)",
           "route": "USO INTRAVENOSO",
           "name": "Hidrocortisona 100mg — 02 FRASCOS-AMPOLAS",
-          "posology": "50 mg IV de 6/6 horas."
+          "posology": "50 mg IV de 6/6 horas apenas no choque séptico com necessidade persistente de vasopressor."
         }
       ],
-      "conduct": "• Golden Hour: Lactato + 2 hemoculturas + ATB amplo espectro na 1ªh + 30 mL/kg cristaloide + Noradrenalina para PAM ≥ 65 mmHg.",
-      "orientations": "• UTI imediata."
+      "conduct": "• Lactato + hemoculturas + ATB amplo espectro na 1ªh + cristaloide balanceado 30 mL/kg nas primeiras 3 h na hipoperfusão, com reavaliação frequente (individualizar em IC/DRC/obesidade).\n• Noradrenalina precoce, inclusive periférica, para PAM ≥ 65 mmHg.",
+      "orientations": "• UTI imediata.",
+      "reference": "Surviving Sepsis Campaign (2021); ILAS, protocolo de sepse"
     },
     {
       "id": "prot-tvp-tep",
@@ -4966,7 +5398,8 @@
         }
       ],
       "conduct": "• Aplicar Escore de Wells. Se TEP maciço com choque: Alteplase 100 mg IV em 2h.",
-      "orientations": "• Iniciar anticoagulante oral (Rivaroxabana/Apixabana ou Varfarina) conforme plano."
+      "orientations": "• Iniciar anticoagulante oral (Rivaroxabana/Apixabana ou Varfarina) conforme plano.",
+      "reference": "SBC, Diretriz de TEP (2022); ESC, Pulmonary Embolism (2019)"
     },
     {
       "id": "prot-cad",
@@ -4988,25 +5421,26 @@
           "role": "Insulina BIC (Só se K+ ≥ 3,3)",
           "route": "USO INTRAVENOSO",
           "name": "Insulina Humana Regular 100 UI/mL — 01 FRASCO",
-          "posology": "Bolus 0,1 UI/kg IV + BIC 0,1 UI/kg/h (50 UI + 250 mL SF 0,9% = 0,2 UI/mL)."
+          "posology": "BIC 0,1 UI/kg/h (50 UI + 250 mL SF 0,9% = 0,2 UI/mL), sem bolus rotineiro. NÃO iniciar se K+ < 3,3 mEq/L (repor K+ antes)."
         },
         {
           "core": false,
           "role": "Reposição Potássio (Se K+ 3,3–5,2)",
           "route": "USO INTRAVENOSO",
           "name": "Cloreto de Potássio (KCl) 19,1% — 02 AMPOLAS",
-          "posology": "Adicionar 20 a 30 mEq de KCl por litro de soro infundido."
+          "posology": "Se K+ 3,3–5,2: adicionar 20–30 mEq/L ao soro junto à insulina. Se K+ < 3,3: repor 20–30 mEq/h e adiar insulina. Se K+ > 5,5: não repor e rechecar."
         },
         {
           "core": false,
           "role": "Acidose Extrema (Somente pH < 6,9)",
           "route": "USO INTRAVENOSO",
           "name": "Bicarbonato de Sódio 8,4% — 01 FRASCO 100 mL",
-          "posology": "100 mL + 400 mL Água Destilada IV em 2 horas."
+          "posology": "Somente se pH < 6,9: 100 mL de bicarbonato 8,4% + 400 mL AD IV em 2 horas. Não usar de rotina."
         }
       ],
       "conduct": "• Ordem VIP: Volume -> Íons (Potássio!) -> Insulina.\n• Quando HGT atingir 200–250 mg/dL: associar SG 5% e reduzir insulina BIC para 0,05 UI/kg/h até fechar ânion-gap.",
-      "orientations": "• HGT de 1/1h; gasometria e eletrólitos de 2/2h a 4/4h."
+      "orientations": "• HGT de 1/1h; gasometria e eletrólitos de 2/2h a 4/4h.",
+      "reference": "ADA/EASD, consenso de crises hiperglicêmicas; SBD, diretrizes de diabetes"
     },
     {
       "id": "prot-hipercalemia",
@@ -5021,21 +5455,21 @@
           "role": "1ª Medida (Estabilizar Membrana)",
           "route": "USO INTRAVENOSO",
           "name": "Gluconato de Cálcio 10% — 02 AMPOLAS",
-          "posology": "1 a 2 ampolas (10–20 mL) + 100 mL SF 0,9% IV em 5–10 min."
+          "posology": "Somente se alteração de ECG: 30 mL de gluconato de cálcio 10% IV em 10 min; repetir se ECG não melhorar em 5–10 min."
         },
         {
           "core": true,
           "role": "Shift Intracelular (Polarizante)",
           "route": "USO INTRAVENOSO",
-          "name": "Insulina Regular 10 UI + Glicose 50% 100 mL + AD 100 mL",
-          "posology": "Infundir IV em 30 a 60 minutos."
+          "name": "Insulina Regular 10 UI + Glicose 50% 50 mL (25 g)",
+          "posology": "Infundir IV em 15–30 min, com glicemia seriada por até 6 h."
         },
         {
           "core": true,
           "role": "Shift Beta-2 Inalatório",
           "route": "USO INALATÓRIO",
-          "name": "Fenoterol 5mg/mL — 01 FRASCO",
-          "posology": "15 a 20 gotas + 4 mL SF 0,9% via inalatória."
+          "name": "Salbutamol 5mg/mL — Nebulização",
+          "posology": "10 a 20 mg via nebulização como adjuvante (nunca monoterapia na hipercalemia grave)."
         },
         {
           "core": false,
@@ -5046,7 +5480,8 @@
         }
       ],
       "conduct": "• ECG imediato (onda T apiculada, alargamento QRS). Se refratário / anúrico: hemodiálise de urgência.",
-      "orientations": "• Monitorar HGT após solução polarizante."
+      "orientations": "• Monitorar HGT após solução polarizante.",
+      "reference": "UK Kidney Association, Treatment of Acute Hyperkalaemia in Adults (2023)"
     },
     {
       "id": "prot-dengue",
@@ -5075,7 +5510,7 @@
           "role": "Grupo C (Sinais de Alarme — IV)",
           "route": "USO INTRAVENOSO",
           "name": "Soro Fisiológico 0,9% — 2000 mL",
-          "posology": "10 mL/kg IV na 1ª hora (repetir até 3x)."
+          "posology": "Grupo C: 10 mL/kg IV na 1ª hora + 10 mL/kg na 2ª hora, com reavaliação horária e hematócrito em 2 h."
         },
         {
           "core": false,
@@ -5085,8 +5520,9 @@
           "posology": "20 mL/kg IV em até 20 minutos (repetir até 3x)."
         }
       ],
-      "conduct": "• PROIBIDO usar AINEs (Ibuprofeno, Cetoprofeno, Diclofenaco) e AAS!\n• Prova do Laço obrigatória se ausência de sangramento espontâneo.",
-      "orientations": "• Notificação compulsória. Retornar imediatamente se dor abdominal intensa, vômitos persistentes ou sangramento."
+      "conduct": "• PROIBIDO AINEs e AAS. Na gestante, paracetamol é a 1ª escolha; dipirona só com orientação médica.\n• Prova do laço não decide conduta isoladamente.",
+      "orientations": "• Notificação compulsória. Retornar imediatamente se dor abdominal intensa, vômitos persistentes ou sangramento.",
+      "reference": "MS, Dengue: diagnóstico e manejo clínico (6ª ed., 2024)"
     },
     {
       "id": "prot-meningite",
@@ -5108,25 +5544,26 @@
           "role": "Corticoide (Pneumococo)",
           "route": "USO INTRAVENOSO",
           "name": "Dexametasona 4mg/mL — 10 AMPOLAS",
-          "posology": "10 mg IV de 6/6 horas por 4 dias (antes ou junto da 1ª dose do ATB)."
+          "posology": "0,15 mg/kg (≈10 mg) IV de 6/6 horas por 4 dias, antes ou junto da 1ª dose do ATB; suspender se patógeno não for pneumococo/H. influenzae."
         },
         {
           "core": false,
           "role": "Se > 50 anos / Gestante (Listeria)",
           "route": "USO INTRAVENOSO",
           "name": "Ampicilina 1g — 40 FRASCOS",
-          "posology": "Associar 2 g IV de 4/4 horas por 21 dias."
+          "posology": "Associar 2 g IV de 4/4 horas se risco de Listeria (>50 anos, gestante, imunossuprimido, etilista)."
         },
         {
           "core": false,
           "role": "Se Pós-TCE / Neurocx",
           "route": "USO INTRAVENOSO",
           "name": "Vancomicina 1g — 14 FRASCOS",
-          "posology": "Associar 1 a 2 g IV de 12/12 horas."
+          "posology": "Associar 15–20 mg/kg IV de 12/12 horas conforme resistência pneumocócica local/protocolo institucional (não é automática para todos)."
         }
       ],
-      "conduct": "• Coletar 2 hemoculturas + punção lombar. Isolamento de gotículas nas primeiras 24h.",
-      "orientations": "• Quimioprofilaxia com Rifampicina para contatos íntimos (Meningococo / Haemophilus)."
+      "conduct": "• ATB em até 1 h — não atrasar por TC/punção lombar. Hemoculturas antes, se não atrasar o ATB.\n• Isolamento de gotículas nas primeiras 24h.",
+      "orientations": "• Quimioprofilaxia com Rifampicina para contatos íntimos (Meningococo / Haemophilus).",
+      "reference": "MS, Guia de Vigilância em Saúde; ESCMID, meningite bacteriana (2016); OMS (2025)"
     },
     {
       "id": "prot-sri",
@@ -5173,7 +5610,8 @@
         }
       ],
       "conduct": "• Preparar material + pré-oxigenação 3–5 min O2 100% + Hipnótico + Bloqueador neuromuscular.",
-      "orientations": "• Confirmar tubo com capnografia, ausculta 5 pontos e RX de tórax."
+      "orientations": "• Confirmar tubo com capnografia, ausculta 5 pontos e RX de tórax.",
+      "reference": "ASA, Difficult Airway (2022); SBA/AMIB, via aérea"
     },
     {
       "id": "prot-convulsao",
@@ -5203,10 +5641,18 @@
           "route": "USO INTRAVENOSO",
           "name": "Fenitoína 250mg/5mL — 06 AMPOLAS",
           "posology": "15 a 20 mg/kg diluídos EXCLUSIVAMENTE em 250 mL SF 0,9%, vel máx 50 mg/min."
+        },
+        {
+          "core": false,
+          "role": "2ª Linha Alternativa",
+          "route": "USO INTRAVENOSO",
+          "name": "Levetiracetam 500mg/5mL — AMPOLAS",
+          "posology": "60 mg/kg IV (máx. 4.500 mg) em 15 min, como alternativa à fenitoína na 2ª linha."
         }
       ],
-      "conduct": "• HGT imediato + via aérea + O2. 0–10 min: Benzodiazepínico. 10–20 min: Fenitoína IV.",
-      "orientations": "• Investigar hipoglicemia, eletrólitos, neuroinfecção e TC crânio."
+      "conduct": "• Tratar a partir de 5 min de crise. Benzodiazepínico em dose plena (não fracionar). 2ª linha: fenitoína ou levetiracetam em dose de ataque plena.\n• HGT imediato + via aérea + O2.",
+      "orientations": "• Investigar hipoglicemia, eletrólitos, neuroinfecção e TC crânio.",
+      "reference": "AES, estado de mal epiléptico (2016); MS, PCDT de Epilepsia — eclâmpsia é MgSO4, não benzodiazepínico"
     },
     {
       "id": "prot-pre-eclampsia-grave",
@@ -5221,7 +5667,7 @@
           "role": "Prevenção/Tratamento Convulsão",
           "route": "USO INTRAVENOSO",
           "name": "Sulfato de Magnésio 50% (Esquema Zuspan)",
-          "posology": "Ataque: 4 g (8 mL 50%) + 100 mL SF 0,9% IV em 20 min. BIC: 12 g + 216 mL SF (50 mg/mL) a 20–40 mL/h (1–2 g/h) por 24h."
+          "posology": "Ataque: 4 g (8 mL 50%) + 100 mL SF 0,9% IV em 15–20 min. Manutenção: 1 g/h IV em bomba (12 g + 216 mL SF a 20 mL/h) por 24 h após parto/última crise."
         },
         {
           "core": true,
@@ -5245,8 +5691,9 @@
           "posology": "1 g (10 mL) IV lento em 3 min se abolição de reflexo patelar ou FR < 12 irpm."
         }
       ],
-      "conduct": "• Vigiar de 1/1h: Reflexo Patelar, FR ≥ 16 irpm e Diurese ≥ 25 mL/h.\n• Solicitar rotina DHEG (Hemograma, plaquetas, TGO, TGP, LDH, Bilirrubinas, Cr, Ácido Úrico).",
-      "orientations": "• Manter Sulfato de Magnésio por 24h após parto ou última crise."
+      "conduct": "• Vigiar de 1/1h: Reflexo Patelar, FR ≥ 16 irpm e Diurese ≥ 25 mL/h.\n• Solicitar rotina DHEG (Hemograma, plaquetas, TGO, TGP, LDH, Bilirrubinas, Cr, Ácido Úrico).\n• Meta aguda: PAS 140–150 e PAD 90–100 mmHg; não reduzir a PA de forma abrupta. Nifedipina nunca sublingual.",
+      "orientations": "• Manter Sulfato de Magnésio por 24h após parto ou última crise.",
+      "reference": "MS, Manual de Gestação de Alto Risco (2022); FEBRASGO, pré-eclâmpsia; ACOG, hipertensão na gestação/pré-eclâmpsia"
     },
     {
       "id": "prot-tpp",
@@ -5268,11 +5715,19 @@
           "role": "Tocólise 1ª Linha",
           "route": "USO ORAL",
           "name": "Nifedipina 10mg — 01 CAIXA",
-          "posology": "Ataque: 20 mg VO a cada 20–30 min (até 3 doses). Manutenção: 20 mg VO de 6/6h por 48h."
+          "posology": "10 mg VO, repetir 10 mg a cada 20 min até 2x na 1ª hora; depois 20 mg VO de 8/8 horas por 48h. Nunca sublingual."
+        },
+        {
+          "core": false,
+          "role": "Neuroproteção Fetal (<32 sem.)",
+          "route": "USO INTRAVENOSO",
+          "name": "Sulfato de Magnésio 50% — Neuroproteção",
+          "posology": "4 g IV em 20–30 min + 1 g/h IV por até 24 h ou até o parto, conforme protocolo, se <32 semanas e parto iminente."
         }
       ],
       "conduct": "• Pesquisar infecção (EAS, urocultura, cultura GBS) e avaliar vitalidade fetal.\n• Se < 32 semanas em parto iminente: associar Sulfato de Magnésio para neuroproteção fetal.",
-      "orientations": "• Contraindicações à tocólise: corioamnionite, sofrimento fetal agudo, DPP, pré-eclâmpsia grave."
+      "orientations": "• Contraindicações à tocólise: corioamnionite, sofrimento fetal agudo, DPP, pré-eclâmpsia grave.",
+      "reference": "FEBRASGO, parto prematuro; MS, Gestação de Alto Risco (2022); ACOG, preterm labor"
     },
     {
       "id": "prot-hpp",
@@ -5294,11 +5749,26 @@
           "role": "Antifibrinolítico (< 3h)",
           "route": "USO INTRAVENOSO",
           "name": "Ácido Tranexâmico 250mg/5mL — 04 AMPOLAS",
-          "posology": "1 g (4 ampolas) + 100 mL SF 0,9% IV em 10 min."
+          "posology": "1 g (4 ampolas) + 100 mL SF 0,9% IV em 10 min, o mais cedo possível e em até 3 h do parto. Repetir 1 g se sangramento persistir após 30 min ou reiniciar em 24 h."
+        },
+        {
+          "core": false,
+          "role": "Uterotônico 2ª Linha",
+          "route": "USO INTRAMUSCULAR",
+          "name": "Metilergometrina 0,2mg/mL — 01 AMPOLA",
+          "posology": "0,2 mg IM se atonia persistir. CONTRAINDICADA se hipertensão/pré-eclâmpsia — conferir PA antes."
+        },
+        {
+          "core": false,
+          "role": "Uterotônico Adjuvante",
+          "route": "USO SUBLINGUAL / RETAL",
+          "name": "Misoprostol 200mcg — 04 COMPRIMIDOS",
+          "posology": "800 mcg via sublingual ou retal em dose única, associado às medidas anteriores."
         }
       ],
       "conduct": "• Chamar ajuda + 2 acessos calibrosos + massagem uterina bimanual + revisar 4 Ts (Tônus, Trauma, Tecido, Trombina).",
-      "orientations": "• Acionar PTM se Índice de Choque ≥ 1,0."
+      "orientations": "• Acionar PTM se Índice de Choque ≥ 1,0.",
+      "reference": "FEBRASGO, Protocolo de Hemorragia Pós-Parto; OMS, HPP; MS/OPAS, Estratégia Zero Morte Materna"
     },
     {
       "id": "prot-itu-gestacao",
@@ -5314,10 +5784,32 @@
           "route": "USO ORAL",
           "name": "Cefalexina 500mg — 28 COMPRIMIDOS",
           "posology": "Tomar 01 comprimido (500 mg) VO de 6/6 horas por 7 dias."
+        },
+        {
+          "core": false,
+          "role": "Alternativa (Cultura)",
+          "route": "USO ORAL",
+          "name": "Nitrofurantoína 100mg — 28 CÁPSULAS",
+          "posology": "Tomar 01 cápsula VO de 6/6 horas por 5 a 7 dias. Evitar no termo/trabalho de parto e se deficiência de G6PD."
+        },
+        {
+          "core": false,
+          "role": "Alternativa Dose Única",
+          "route": "USO ORAL",
+          "name": "Fosfomicina 3g — 01 SACHÊ",
+          "posology": "Dissolver 01 sachê em água e tomar VO em dose única à noite. Não usar em pielonefrite."
+        },
+        {
+          "core": false,
+          "role": "Alternativa (Cultura)",
+          "route": "USO ORAL",
+          "name": "Amoxicilina 500mg — 21 CÁPSULAS",
+          "posology": "Tomar 01 cápsula VO de 8/8 horas por 7 dias, se sensível na cultura."
         }
       ],
-      "conduct": "• Solicitar urocultura de controle 7 dias após término.",
-      "orientations": "• Retornar se febre, calafrios ou dor lombar."
+      "conduct": "• Tratar bacteriúria assintomática e cistite na gestação conforme urocultura; cefalexina/nitrofurantoína/fosfomicina/amoxicilina são opções. Evitar fluoroquinolonas e sulfametoxazol-trimetoprima de rotina.\n• Solicitar urocultura de controle 7 dias após término.",
+      "orientations": "• Retornar se febre, calafrios ou dor lombar.",
+      "reference": "MS, Gestação de Alto Risco (2022); FEBRASGO, ITU na gestação"
     },
     {
       "id": "prot-pielonefrite-go",
@@ -5337,13 +5829,14 @@
         {
           "core": true,
           "role": "Analgésico / Antitérmico",
-          "route": "USO INTRAVENOSO",
-          "name": "Dipirona 1g/2mL — 04 AMPOLAS",
-          "posology": "1 g IV de 6/6 horas se dor ou febre."
+          "route": "USO ORAL",
+          "name": "Paracetamol 750mg — 01 CAIXA",
+          "posology": "Tomar 01 comprimido VO de 6/6 horas se dor ou febre (máx. 3 g/dia na gestante)."
         }
       ],
-      "conduct": "• Internação hospitalar obrigatória na gestante pelo risco de sepse e trabalho de parto prematuro.\n• Coletar urocultura + hemoculturas + hemograma + função renal + USG vias urinárias.",
-      "orientations": "• Após 48h afebril, avaliar transição para Cefalexina VO até completar 10–14 dias."
+      "conduct": "• Internação hospitalar obrigatória na gestante pelo risco de sepse e trabalho de parto prematuro.\n• Coletar urocultura + hemoculturas + hemograma + função renal + USG vias urinárias.\n• Analgesia/antitérmico na gestante: paracetamol é a 1ª escolha. Evitar dipirona de rotina (sobretudo 1º/3º trimestres) e AINEs.",
+      "orientations": "• Após 48h afebril, avaliar transição para Cefalexina VO até completar 10–14 dias.",
+      "reference": "MS, Gestação de Alto Risco (2022); FEBRASGO, ITU na gestação"
     },
     {
       "id": "prot-sifilis",
@@ -5362,7 +5855,8 @@
         }
       ],
       "conduct": "• Única droga eficaz para prevenir sífilis congênita. Notificar e tratar parceiro(a).",
-      "orientations": "• Seguimento mensal com VDRL na gestação."
+      "orientations": "• Seguimento mensal com VDRL na gestação.",
+      "reference": "MS, PCDT de IST (2022) e Nota Técnica 14/2023 (intervalo entre doses na gestante)"
     },
     {
       "id": "prot-vaginose",
@@ -5388,7 +5882,8 @@
         }
       ],
       "conduct": "• Na tricomoníase, tratar parceria sexual obrigatoriamente.\n• Abstinência alcoólica durante uso de Metronidazol (efeito antabuse).",
-      "orientations": "• Evitar duchas vaginais e roupas íntimas sintéticas apertadas."
+      "orientations": "• Evitar duchas vaginais e roupas íntimas sintéticas apertadas.",
+      "reference": "MS, PCDT de IST (2022); CDC, STI Treatment Guidelines (2021)"
     },
     {
       "id": "prot-alta-cesarea",
@@ -5402,26 +5897,20 @@
           "core": true,
           "role": "Anti-Inflamatório",
           "route": "USO ORAL",
-          "name": "Ibuprofeno 600mg — 01 CAIXA",
-          "posology": "Tomar 01 comprimido VO de 8/8 horas por 5 dias."
+          "name": "Ibuprofeno 400mg — 01 CAIXA",
+          "posology": "Tomar 01 comprimido VO de 6/6 a 8/8 horas se dor, com alimento, por até 3 a 5 dias. Evitar se PA elevada/pré-eclâmpsia, oligúria, sangramento ou dor epigástrica."
         },
         {
           "core": true,
           "role": "Analgésico",
           "route": "USO ORAL",
-          "name": "Dipirona Monoidratada 500mg — 01 CAIXA",
-          "posology": "Tomar 02 comprimidos VO de 6/6 horas se dor."
-        },
-        {
-          "core": true,
-          "role": "Antiespasmódico",
-          "route": "USO ORAL",
-          "name": "Escopolamina 10mg — 01 CAIXA",
-          "posology": "Tomar 01 comprimido VO de 6/6 horas se cólica."
+          "name": "Paracetamol 750mg — 01 CAIXA",
+          "posology": "Tomar 01 comprimido VO de 6/6 horas se dor (máx. 3 g/dia se amamentando/preferir menor dose; não associar outro produto com paracetamol)."
         }
       ],
-      "conduct": "• Analgesia multimodal compatível com amamentação.",
-      "orientations": "• Retirar pontos na UBS em 15 dias; abstinência sexual e esforço físico por 40 dias; retornar se febre ou secreção na FO."
+      "conduct": "• Analgesia multimodal compatível com amamentação: paracetamol + ibuprofeno no pós-parto. Evitar dipirona e escopolamina composta de rotina na amamentação conforme bula.",
+      "orientations": "• Retirar pontos na UBS em 15 dias; abstinência sexual e esforço físico por 40 dias; retornar se febre ou secreção na FO.",
+      "reference": "FEBRASGO, puerpério; MS, atenção puerperal; bulas ANVISA (paracetamol/ibuprofeno na lactação)"
     }
   ],
   "evolutions": [
@@ -5430,56 +5919,64 @@
       "category": "Emergência / UTI",
       "title": "Evolução Sala Vermelha — Atendimento Inicial (ABCDE)",
       "tags": "sala vermelha emergencia abcde admissao grave",
-      "content": "ATENDIMENTO DE EMERGÊNCIA — SALA VERMELHA\n\nIDENTIFICAÇÃO: [Nome completo], [idade] anos, sexo [M/F], trazido(a) por [SAMU / Meios próprios] às [hh:mm].\nQUEIXA PRINCIPAL / HDA: [Descrever sintoma principal, início e evolução].\nCOMORBIDADES / ALERGIAS: [HAS / DM2 / Nega alergias].\n\nAVALIAÇÃO PRIMÁRIA (ABCDE):\n- A (Via Aérea): [Pérvia / Protegida por IOT nº X,x].\n- B (Respiração): FR [xx] irpm | SpO2 [xx]% em [AA / Máscara 15 L/min / VNI]. MV [presente bilateralmente].\n- C (Circulação): PA [xxx/xx] mmHg (PAM [xx] mmHg) | FC [xx] bpm | TEC [< 3s].\n- D (Neurológico): Glasgow [15], pupilas [isocóricas e fotorreagentes]. HGT: [xxx] mg/dL.\n- E (Exposição): Tax [xx,x] °C.\n\nHIPÓTESE DIAGNÓSTICA:\n1. [Hipótese Principal]\n\nCONDUTA IMEDIATA:\n1. Monitorização multiparamétrica contínua + Oximetria + 2 acessos venosos calibrosos;\n2. Solicito ECG 12 derivações, exames laboratoriais e exame de imagem;\n3. Prescrição de emergência iniciada;\n4. Reavaliação clínica seriada."
+      "content": "ATENDIMENTO DE EMERGÊNCIA — SALA VERMELHA\n\nIDENTIFICAÇÃO: [Nome completo], [idade] anos, sexo [M/F], trazido(a) por [SAMU / Meios próprios] às [hh:mm].\nQUEIXA PRINCIPAL / HDA: [Descrever sintoma principal, início e evolução].\nCOMORBIDADES / ALERGIAS: [HAS / DM2 / Nega alergias].\n\nAVALIAÇÃO PRIMÁRIA (ABCDE):\n- A (Via Aérea): [Pérvia / Protegida por IOT nº X,x].\n- B (Respiração): FR [xx] irpm | SpO2 [xx]% em [AA / Máscara 15 L/min / VNI]. MV [presente bilateralmente].\n- C (Circulação): PA [xxx/xx] mmHg (PAM [xx] mmHg) | FC [xx] bpm | TEC [< 3s].\n- D (Neurológico): Glasgow [15], pupilas [isocóricas e fotorreagentes]. HGT: [xxx] mg/dL.\n- E (Exposição): Tax [xx,x] °C.\n\nHIPÓTESE DIAGNÓSTICA:\n1. [Hipótese Principal]\n\nCONDUTA IMEDIATA:\n1. Monitorização multiparamétrica contínua + Oximetria + 2 acessos venosos calibrosos;\n2. Solicito ECG 12 derivações, exames laboratoriais e exame de imagem;\n3. Prescrição de emergência iniciada;\n4. Reavaliação clínica seriada.",
+      "reference": "ACS, ATLS (10ª ed., 2018), ABCDE; CFM, Resolução 1.638/2002 (prontuário)"
     },
     {
       "id": "evo-ps-porta",
       "category": "Emergência / UTI",
       "title": "Atendimento Pronto-Socorro / UPA (Ficha Rápida)",
       "tags": "pronto socorro upa consulta rapida atendimento",
-      "content": "ATENDIMENTO DE PRONTO-SOCORRO\n\nQP / HDA: Paciente procura atendimento com queixa de [sintomas] há [tempo]. Nega [sinais de alarme].\nCOMORBIDADES / MUC / ALERGIAS: [Nega comorbidades / Nega alergias medicamentosas].\n\nEXAME FÍSICO:\nPA: [xxx/xx] mmHg | FC: [xx] bpm | FR: [xx] irpm | Tax: [xx,x] °C | SpO2: [xx]% AA.\n- Geral: BEG, LOTE, corado, hidratado, acianótico, anictérico, eupneico.\n- ACV: RCR 2T, BNF, sem sopros, TEC < 3s.\n- AR: MV presente bilateralmente, sem ruídos adventícios.\n- Abdome: Plano, flácido, indolor à palpação, sem visceromegalias, RHA+.\n- Oroscopia / Otoscopia: [Sem alterações].\n\nHIPÓTESE DIAGNÓSTICA: [Diagnóstico / CID]\n\nCONDUTA:\n1. Medicação sintomática na unidade / Receita para domicílio;\n2. Oriento sinais de alarme e retorno imediato se piora clínica."
+      "content": "ATENDIMENTO DE PRONTO-SOCORRO\n\nQP / HDA: Paciente procura atendimento com queixa de [sintomas] há [tempo]. Nega [sinais de alarme].\nCOMORBIDADES / MUC / ALERGIAS: [Nega comorbidades / Nega alergias medicamentosas].\n\nEXAME FÍSICO:\nPA: [xxx/xx] mmHg | FC: [xx] bpm | FR: [xx] irpm | Tax: [xx,x] °C | SpO2: [xx]% AA.\n- Geral: BEG, LOTE, corado, hidratado, acianótico, anictérico, eupneico.\n- ACV: RCR 2T, BNF, sem sopros, TEC < 3s.\n- AR: MV presente bilateralmente, sem ruídos adventícios.\n- Abdome: Plano, flácido, indolor à palpação, sem visceromegalias, RHA+.\n- Oroscopia / Otoscopia: [Sem alterações].\n\nHIPÓTESE DIAGNÓSTICA: [Diagnóstico / CID]\n\nCONDUTA:\n1. Medicação sintomática na unidade / Receita para domicílio;\n2. Oriento sinais de alarme e retorno imediato se piora clínica.",
+      "reference": "CFM, Resolução 1.638/2002; MS, acolhimento com classificação de risco"
     },
     {
       "id": "evo-uti-sistemas",
       "category": "Emergência / UTI",
       "title": "Evolução Diária UTI — Por Sistemas",
       "tags": "uti terapia intensiva sistemas vm drogas vasoativas",
-      "content": "EVOLUÇÃO MÉDICA — UNIDADE DE TERAPIA INTENSIVA (UTI)\n\nPaciente: [Nome], [idade] anos | Leito: [xx] | DIH: [xx] | DI-UTI: [xx]\nDiagnósticos: 1) [Diagnóstico 1]  2) [Diagnóstico 2]\n\n1. NEUROLÓGICO: RASS [0 / -2] | Glasgow [xx] | Pupilas [isocóricas e fotorreagentes].\n2. CARDIOVASCULAR: PA [xxx/xx] mmHg (PAM [xx] mmHg) | FC [xx] bpm | DVA: [Sem DVA / Noradrenalina xx mL/h].\n3. RESPIRATÓRIO: [Ventilação espontânea AA / VMI modo PCV/VCV: FiO2 xx%, PEEP x cmH2O, SpO2 xx%].\n4. RENAL / METABÓLICO: Diurese 24h [xxxx] mL | BH 24h [+/- xxxx] mL | Cr [x,x] | Na [xxx] | K [x,x].\n5. GASTRO / NUTRICIONAL: Dieta [Oral / Enteral via SNE a xx mL/h]. Abdome flácido, RHA+.\n6. INFECCIOSO: [Afebril 24h] | ATB: [ATB 1 — D(x)/7] | Profilaxias TEV e úlcera de estresse ativas.\n\nCONDUTA DO DIA:\n1. [Ajustes terapêuticos e ventilatórios];\n2. Manter vigilância intensiva."
+      "content": "EVOLUÇÃO MÉDICA — UNIDADE DE TERAPIA INTENSIVA (UTI)\n\nPaciente: [Nome], [idade] anos | Leito: [xx] | DIH: [xx] | DI-UTI: [xx]\nDiagnósticos: 1) [Diagnóstico 1]  2) [Diagnóstico 2]\n\n1. NEUROLÓGICO: RASS [0 / -2] | Glasgow [xx] | Pupilas [isocóricas e fotorreagentes].\n2. CARDIOVASCULAR: PA [xxx/xx] mmHg (PAM [xx] mmHg) | FC [xx] bpm | DVA: [Sem DVA / Noradrenalina xx mL/h].\n3. RESPIRATÓRIO: [Ventilação espontânea AA / VMI modo PCV/VCV: FiO2 xx%, PEEP x cmH2O, SpO2 xx%].\n4. RENAL / METABÓLICO: Diurese 24h [xxxx] mL | BH 24h [+/- xxxx] mL | Cr [x,x] | Na [xxx] | K [x,x].\n5. GASTRO / NUTRICIONAL: Dieta [Oral / Enteral via SNE a xx mL/h]. Abdome flácido, RHA+.\n6. INFECCIOSO: [Afebril 24h] | ATB: [ATB 1 — D(x)/7] | Profilaxias TEV e úlcera de estresse ativas.\n\nCONDUTA DO DIA:\n1. [Ajustes terapêuticos e ventilatórios];\n2. Manter vigilância intensiva.",
+      "reference": "AMIB, diretrizes de terapia intensiva; CFM, Resolução 1.638/2002"
     },
     {
       "id": "evo-enfermaria-soap",
       "category": "Enfermaria",
       "title": "Evolução Médica — Enfermaria (SOAP)",
       "tags": "evolucao diaria soap enfermaria clinica medica exame fisico",
-      "content": "EVOLUÇÃO MÉDICA - ENFERMARIA\n\nIDENTIFICAÇÃO: [Nome completo], [idade] anos, leito [número], DIH [dias] por [diagnóstico principal].\n\nSUBJETIVO:\nPaciente refere [melhora / estabilidade], sem queixas álgicas agudas, aceitando dieta via oral, diurese e evacuações presentes.\n\nOBJETIVO:\nPA: [xxx/xx] mmHg | FC: [xx] bpm | FR: [xx] irpm | Tax: [xx,x] °C | SpO2: [xx]% AA | HGT: [xxx] mg/dL.\n- Geral: BEG, LOTE, corado, hidratado, acianótico, anictérico, afebril.\n- ACV: RCR 2T, BNF, sem sopros, TEC < 3s.\n- AR: MV presente bilateralmente, sem ruídos adventícios.\n- Abdome: Flácido, indolor, RHA+.\n- MMII: Sem edemas, panturrilhas livres.\n\nAVALIAÇÃO:\n1. [Diagnóstico Principal] — [Estável / Em melhora clínica]\n\nCONDUTA:\n1. Mantenho internação hospitalar e cuidados de enfermagem;\n2. Prescrição médica atualizada;\n3. Vigilância de sinais vitais."
+      "content": "EVOLUÇÃO MÉDICA - ENFERMARIA\n\nIDENTIFICAÇÃO: [Nome completo], [idade] anos, leito [número], DIH [dias] por [diagnóstico principal].\n\nSUBJETIVO:\nPaciente refere [melhora / estabilidade], sem queixas álgicas agudas, aceitando dieta via oral, diurese e evacuações presentes.\n\nOBJETIVO:\nPA: [xxx/xx] mmHg | FC: [xx] bpm | FR: [xx] irpm | Tax: [xx,x] °C | SpO2: [xx]% AA | HGT: [xxx] mg/dL.\n- Geral: BEG, LOTE, corado, hidratado, acianótico, anictérico, afebril.\n- ACV: RCR 2T, BNF, sem sopros, TEC < 3s.\n- AR: MV presente bilateralmente, sem ruídos adventícios.\n- Abdome: Flácido, indolor, RHA+.\n- MMII: Sem edemas, panturrilhas livres.\n\nAVALIAÇÃO:\n1. [Diagnóstico Principal] — [Estável / Em melhora clínica]\n\nCONDUTA:\n1. Mantenho internação hospitalar e cuidados de enfermagem;\n2. Prescrição médica atualizada;\n3. Vigilância de sinais vitais.",
+      "reference": "Método SOAP (prontuário orientado por problemas); CFM, Resolução 1.638/2002"
     },
     {
       "id": "evo-alta-hospitalar",
       "category": "Enfermaria",
       "title": "Resumo de Alta Hospitalar",
       "tags": "alta hospitalar resumo sumario alta",
-      "content": "RESUMO DE ALTA HOSPITALAR\n\nPACIENTE: [Nome completo], [idade] anos.\nPERÍODO DE INTERNAÇÃO: [dd/mm/2026] a [dd/mm/2026].\nDIAGNÓSTICO DE ALTA: [Diagnóstico Principal] (CID: [XXX]).\n\nRESUMO CLÍNICO E EVOLUÇÃO:\nPaciente admitido(a) por quadro de [motivo da internação]. Durante internação, realizou [exames principais] e recebeu tratamento com [antibióticos/medicações principais], evoluindo com melhora clínica e laboratorial sustentada, afebril > 24h, estável hemodinamicamente e com boa aceitação alimentar.\n\nCONDIÇÕES DE ALTA: Bom estado geral, lúcido e orientado, eupneico em ar ambiente.\n\nPLANO PÓS-ALTA:\n1. Receita domiciliar entregue e explicada;\n2. Retorno ambulatorial / UBS em [7] dias;\n3. Orientado a retornar imediatamente ao pronto-socorro em caso de febre, falta de ar ou piora clínica."
+      "content": "RESUMO DE ALTA HOSPITALAR\n\nPACIENTE: [Nome completo], [idade] anos.\nPERÍODO DE INTERNAÇÃO: [dd/mm/2026] a [dd/mm/2026].\nDIAGNÓSTICO DE ALTA: [Diagnóstico Principal] (CID: [XXX]).\n\nRESUMO CLÍNICO E EVOLUÇÃO:\nPaciente admitido(a) por quadro de [motivo da internação]. Durante internação, realizou [exames principais] e recebeu tratamento com [antibióticos/medicações principais], evoluindo com melhora clínica e laboratorial sustentada, afebril > 24h, estável hemodinamicamente e com boa aceitação alimentar.\n\nCONDIÇÕES DE ALTA: Bom estado geral, lúcido e orientado, eupneico em ar ambiente.\n\nPLANO PÓS-ALTA:\n1. Receita domiciliar entregue e explicada;\n2. Retorno ambulatorial / UBS em [7] dias;\n3. Orientado a retornar imediatamente ao pronto-socorro em caso de febre, falta de ar ou piora clínica.",
+      "reference": "CFM, Resolução 1.638/2002; MS, Política Nacional de Atenção Hospitalar (Portaria 3.390/2013)"
     },
     {
       "id": "evo-admissao-go",
       "category": "Obstetrícia / GO",
       "title": "Admissão Obstétrica — Pronto-Atendimento GO",
       "tags": "admissao obstetrica gestante parto trabalho de parto go",
-      "content": "ADMISSÃO OBSTÉTRICA — PRONTO-ATENDIMENTO GO\n\nIDENTIFICAÇÃO: [Nome], [idade] anos | G[X] P[X] C[X] A[X] | IG: [XX] semanas e [X] dias (por [DUM / 1º USG]).\nQUEIXA PRINCIPAL: [Dor em baixo ventre / Perda líquida / Sangramento / Avaliação de vitalidade].\nPRÉ-NATAL: [XX] consultas | Tipagem: [O+] | Sorologias: [HIV, VDRL, HBsAg, Toxo não reagentes].\n\nEXAME FÍSICO OBSTÉTRICO:\nPA: [xxx/xx] mmHg | FC: [xx] bpm | Tax: [xx,x] °C | Edema MMII: [Ausente / +/4+].\n- Dinâmica Uterina (DU): [Ausente / X contrações de XX seg em 10 min].\n- Altura Uterina (AU): [XX] cm | Apresentação: [Cefálica] | BCF: [140] bpm rítmico | Movimentação Fetal: [Presente].\n- Toque Vaginal: Colo [posterior/medianizado/centralizado], [grosso/esvaecido XX%], dilatação [X,0] cm, bolsa [íntegra / rota com líquido claro], apresentação [De Lee -X].\n\nHIPÓTESE DIAGNÓSTICA: Gestação de [XX]s[X]d — [Trabalho de parto fase ativa / Pródromos / Vitalidade preservada].\n\nCONDUTA: [Internação obstétrica / Alta com orientações de sinais de alarme]."
+      "content": "ADMISSÃO OBSTÉTRICA — PRONTO-ATENDIMENTO GO\n\nIDENTIFICAÇÃO: [Nome], [idade] anos | G[X] P[X] C[X] A[X] | IG: [XX] semanas e [X] dias (por [DUM / 1º USG]).\nQUEIXA PRINCIPAL: [Dor em baixo ventre / Perda líquida / Sangramento / Avaliação de vitalidade].\nPRÉ-NATAL: [XX] consultas | Tipagem: [O+] | Sorologias: [HIV, VDRL, HBsAg, Toxo não reagentes].\n\nEXAME FÍSICO OBSTÉTRICO:\nPA: [xxx/xx] mmHg | FC: [xx] bpm | Tax: [xx,x] °C | Edema MMII: [Ausente / +/4+].\n- Dinâmica Uterina (DU): [Ausente / X contrações de XX seg em 10 min].\n- Altura Uterina (AU): [XX] cm | Apresentação: [Cefálica] | BCF: [140] bpm rítmico | Movimentação Fetal: [Presente].\n- Toque Vaginal: Colo [posterior/medianizado/centralizado], [grosso/esvaecido XX%], dilatação [X,0] cm, bolsa [íntegra / rota com líquido claro], apresentação [De Lee -X].\n\nHIPÓTESE DIAGNÓSTICA: Gestação de [XX]s[X]d — [Trabalho de parto fase ativa / Pródromos / Vitalidade preservada].\n\nCONDUTA: [Internação obstétrica / Alta com orientações de sinais de alarme].",
+      "reference": "MS, Diretriz Nacional de Assistência ao Parto Normal (2017); FEBRASGO/MS, admissão obstétrica"
     },
     {
       "id": "evo-d1-cesarea",
       "category": "Obstetrícia / GO",
       "title": "Evolução D1 Pós-Parto Cesáreo (MIH)",
       "tags": "cesarea d1 puerperio obstetrícia mih",
-      "content": "EVOLUÇÃO MÉDICA - ENFERMARIA OBSTÉTRICA (D1 PÓS-CESÁREA)\n\nG[X] P[X] C[X] A[X] | IG: [XX] semanas e [X] dias.\nD1 de parto cesáreo realizado em [dd/mm/aaaa] às [hh:mm] por [indicação]. RN vivo, sexo [M/F], Apgar [x/x].\n\nSUBJETIVO: Puérpera bem, deambulando, aceitando dieta, amamentando em livre demanda, diurese espontânea presente.\n\nOBJETIVO: PA [xxx/xx] mmHg | FC [xx] bpm | Tax [xx,x] °C | SpO2 [xx]% AA.\n- Mamas: Túrgidas, mamilos íntegros, colostro presente.\n- Abdome: Flácido, útero contraído em cicatriz umbilical (Globo de Segurança de Pinard presente).\n- Ferida Operatória: Limpa, seca, bordas coaptadas, sem secreções.\n- Lóquios: Fisiológicos em quantidade normal, sem odor fétido.\n\nCONDUTA:\n1. Dieta livre + estimular ingesta hídrica e deambulação;\n2. Manter ferida operatória limpa e seca;\n3. Analgesia e sintomáticos conforme prescrição."
+      "content": "EVOLUÇÃO MÉDICA - ENFERMARIA OBSTÉTRICA (D1 PÓS-CESÁREA)\n\nG[X] P[X] C[X] A[X] | IG: [XX] semanas e [X] dias.\nD1 de parto cesáreo realizado em [dd/mm/aaaa] às [hh:mm] por [indicação]. RN vivo, sexo [M/F], Apgar [x/x].\n\nSUBJETIVO: Puérpera bem, deambulando, aceitando dieta, amamentando em livre demanda, diurese espontânea presente.\n\nOBJETIVO: PA [xxx/xx] mmHg | FC [xx] bpm | Tax [xx,x] °C | SpO2 [xx]% AA.\n- Mamas: Túrgidas, mamilos íntegros, colostro presente.\n- Abdome: Flácido, útero contraído em cicatriz umbilical (Globo de Segurança de Pinard presente).\n- Ferida Operatória: Limpa, seca, bordas coaptadas, sem secreções.\n- Lóquios: Fisiológicos em quantidade normal, sem odor fétido.\n\nCONDUTA:\n1. Dieta livre + estimular ingesta hídrica e deambulação;\n2. Manter ferida operatória limpa e seca;\n3. Analgesia e sintomáticos conforme prescrição.",
+      "reference": "FEBRASGO/MS, assistência puerperal"
     },
     {
       "id": "doc-atestado-comparecimento",
       "category": "Atestados",
       "title": "Atestado Médico — Afastamento / Dias",
       "tags": "atestado medico internacao alta afastamento cid dias",
-      "content": "ATESTADO MÉDICO\n\nAtesto para os devidos fins que o(a) Sr(a). [Nome do Paciente], inscrito(a) no CPF/RG nº [Documento], esteve sob meus cuidados médicos nesta data ([dd/mm/2026]), necessitando permanecer afastado(a) de suas atividades laborais/escolares por [XX] dia(s), a contar desta data, para repouso e recuperação clínica.\n\nCID-10: [CID] (Autorizado pelo paciente: [ ] Sim  [ ] Não)\n\nLocal e Data: [Cidade], [dd/mm/2026].\n\n_____________________________________________________\nCarimbo e Assinatura do Médico (CRM)"
+      "content": "ATESTADO MÉDICO\n\nAtesto para os devidos fins que o(a) Sr(a). [Nome do Paciente] esteve sob meus cuidados médicos nesta data ([dd/mm/2026]), necessitando permanecer afastado(a) de suas atividades laborais/escolares por [XX] dia(s), a contar desta data, para repouso e recuperação clínica.\n\nCID-10: [CID] (Autorizado pelo paciente: [ ] Sim  [ ] Não)\n\nLocal e Data: [Cidade], [dd/mm/2026].\n\n_____________________________________________________\nCarimbo e Assinatura do Médico (CRM)\n\n[Conferir requisitos da Resolução CFM 2.381/2024 antes de emitir; CID somente com autorização do paciente.]",
+      "reference": "CFM, Resolução 2.381/2024 (atestados); Código de Ética Médica, art. 73 (CID só com autorização) — conferir requisitos vigentes antes de emitir"
     }
   ]
 }

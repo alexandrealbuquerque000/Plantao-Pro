@@ -1,6 +1,7 @@
 import React from 'react';
 import { ChevronRight, Copy, Plus } from 'lucide-react';
 import type { Protocol } from '../types/clinical';
+import { getSafetyBadges } from '../utils/clinicalLogic';
 
 interface ProtocolCardProps {
   protocol: Protocol;
@@ -16,6 +17,11 @@ export const ProtocolCard: React.FC<ProtocolCardProps> = ({
   onQuickCopy,
 }) => {
   const coreItems = protocol.items.filter((i) => i.core);
+  // Selo de segurança: avisa no card se algum item deve ser evitado na gestação.
+  const badges = getSafetyBadges(
+    protocol.items.map((i) => i.name).join(' '),
+    null
+  ).filter((b) => b.label === 'Evitar Gestação');
   const areaLabel =
     protocol.area === 'go' ? 'Ginecologia & Obstetrícia' : protocol.subarea;
 
@@ -48,6 +54,16 @@ export const ProtocolCard: React.FC<ProtocolCardProps> = ({
           {protocol.setting}
         </p>
 
+        {protocol.reference && (
+          <p className="mt-1 text-[10px] leading-snug text-slate-400 dark:text-slate-500">
+            Ref.: {protocol.reference}
+          </p>
+        )}
+        {badges.map((b) => (
+          <p key={b.label} className="mt-1.5 text-[11px] font-bold text-rose-700 dark:text-rose-300">
+            ⚠ {b.label} — conferir item a item
+          </p>
+        ))}
         <div className="mt-2.5 text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
           {coreItems.slice(0, 3).map((item, idx) => (
             <React.Fragment key={`${item.name}-${idx}`}>

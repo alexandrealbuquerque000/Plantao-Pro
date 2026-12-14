@@ -1,11 +1,14 @@
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { CalculatorsModal } from './components/CalculatorsModal';
 import { EditorModal } from './components/EditorModal';
 import { EvolutionCard } from './components/EvolutionCard';
 import { FloatingRecipeBar } from './components/FloatingRecipeBar';
 import { HeaderBar } from './components/HeaderBar';
 import { ImportDatabaseModal } from './components/ImportDatabaseModal';
-import { LabTranscriberView } from './components/LabTranscriberView';
+// Aba Exames sob demanda: OCR/PDF (tesseract/pdfjs) não pesam no carregamento inicial.
+const LabTranscriberView = lazy(() =>
+  import('./components/LabTranscriberView').then((m) => ({ default: m.LabTranscriberView }))
+);
 import { MedicationCard } from './components/MedicationCard';
 import { PranchetaDrawer } from './components/PranchetaDrawer';
 import { PrescriberModal } from './components/PrescriberModal';
@@ -40,6 +43,7 @@ import {
   filterMedications,
   filterProtocols,
   formatProtocolText,
+  applyBundledBaseline,
   mergeClinicalDatabases,
 } from './utils/clinicalLogic';
 
@@ -98,7 +102,9 @@ function loadInitialDatabase(): ClinicalDatabase {
             localStorage.setItem(SEEN_EXPANSIONS_KEY, JSON.stringify(nextSeen));
           }
         }
-        return baseDb;
+        // Base oficial sempre por cima da salva: correções e medicações novas
+        // do site aparecem mesmo para quem já tinha base antiga no navegador.
+        return applyBundledBaseline(baseDb, INITIAL_CLINICAL_DATABASE);
       }
     }
   } catch {
@@ -487,8 +493,11 @@ export default function App() {
   }, []);
 
   const handleClearPad = useCallback(() => {
+    // Limpar tudo: itens, paciente e unidade (computador compartilhado).
     setActivePad([]);
-    showToast('Receita limpa', 'Todos os itens foram removidos da prancheta.');
+    setPatientName('');
+    setUnitName('');
+    showToast('Prancheta limpa', 'Itens, paciente e unidade removidos.');
   }, [showToast]);
 
   const handleCopyFullPrancheta = useCallback(() => {
@@ -676,11 +685,13 @@ export default function App() {
 
         <main className="flex-1 max-w-6xl w-full mx-auto px-4 pt-6 pb-28">
           {activeTab === 'labs' ? (
-            <LabTranscriberView
-              onNotify={(title, subtitle, copiedText) =>
-                showToast(title, subtitle, copiedText || '')
-              }
-            />
+            <Suspense fallback={<p className="text-sm text-slate-500">Carregando Exames…</p>}>
+              <LabTranscriberView
+                onNotify={(title, subtitle, copiedText) =>
+                  showToast(title, subtitle, copiedText || '')
+                }
+              />
+            </Suspense>
           ) : (
             <>
               <SearchAndFilters

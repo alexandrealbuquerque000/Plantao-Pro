@@ -382,7 +382,15 @@ export const LabTranscriberView: React.FC<LabTranscriberViewProps> = ({
           separator,
         }),
       });
-      const data = (await resp.json()) as { formatted?: string; error?: string };
+      // No GitHub Pages (site estático) não existe /api: a resposta não é JSON.
+      const data = (await resp.json().catch(() => null)) as
+        | { formatted?: string; error?: string }
+        | null;
+      if (!data) {
+        throw new Error(
+          'IA Avançada indisponível nesta versão do site (sem servidor). A transcrição local continua funcionando normalmente.'
+        );
+      }
       if (!resp.ok || !data.formatted) {
         throw new Error(data.error || 'Falha na transcrição via IA.');
       }
@@ -596,6 +604,14 @@ export const LabTranscriberView: React.FC<LabTranscriberViewProps> = ({
               {aiError}
             </div>
           )}
+
+          {/* Privacidade: só a IA Avançada envia o exame para fora (API do Gemini). */}
+          <p className="text-[11px] leading-snug text-slate-500 dark:text-slate-400">
+            Privacidade: a transcrição comum roda só neste navegador. Apenas o
+            botão <strong>IA Avançada</strong> envia o texto/imagem do exame
+            para a API do Gemini (Google) — evite incluir nome ou documento do
+            paciente e confira o resultado antes de colar no prontuário.
+          </p>
 
           {/* Input Action Bar */}
           <div className="flex flex-wrap items-center justify-between gap-2 pt-1">

@@ -20,16 +20,26 @@ import {
   filterProtocols,
   formatProtocolText,
   getSafetyBadges,
+  applyBundledBaseline,
   mergeClinicalDatabases,
   normalizeStr,
   parseClinicalImportPayload,
 } from './clinicalLogic';
 import { INITIAL_CLINICAL_DATABASE } from '../data/clinicalDatabase';
 
-test('database loads all 71 medications, 27 protocols, and 8 evolutions', () => {
-  assert.equal(INITIAL_CLINICAL_DATABASE.medications.length, 71);
+test('database loads all 90 medications, 27 protocols, and 8 evolutions', () => {
+  assert.equal(INITIAL_CLINICAL_DATABASE.medications.length, 90);
   assert.equal(INITIAL_CLINICAL_DATABASE.protocols.length, 27);
   assert.equal(INITIAL_CLINICAL_DATABASE.evolutions.length, 8);
+});
+
+test('every bundled item carries a clinical reference (sem dose sem lastro)', () => {
+  const semRef = [
+    ...INITIAL_CLINICAL_DATABASE.medications,
+    ...INITIAL_CLINICAL_DATABASE.protocols,
+    ...INITIAL_CLINICAL_DATABASE.evolutions,
+  ].filter((item) => !item.reference || item.reference.trim().length < 10);
+  assert.deepEqual(semRef.map((i) => i.id), []);
 });
 
 test('normalizeStr strips diacritics and lowercases', () => {
@@ -214,8 +224,8 @@ test('mergeClinicalDatabases adds new records and updates duplicates cleanly', (
           regimens: [{ condition: 'Atualizado', dose: '2 g IV 24/24h' }],
         },
         {
-          id: 'med-meropenem',
-          name: 'Meropenem',
+          id: 'med-teste-nova',
+          name: 'Medicação Teste Nova',
           route: 'USO INTRAVENOSO',
           presentation: 'Frasco-ampola 1 g',
           regimens: [{ condition: 'Sepse Grave', dose: '1 g IV 8/8h' }],
@@ -251,3 +261,28 @@ test('mergeClinicalDatabases adds new records and updates duplicates cleanly', (
   assert.equal(nextDb.protocols.length, INITIAL_CLINICAL_DATABASE.protocols.length + 1);
 });
 
+
+test('base oficial atualiza a salva sem apagar itens do usuário', () => {
+  const saved = {
+    medications: [
+      { id: 'med-dipirona', name: 'Dipirona antiga', route: 'USO ORAL', presentation: 'x', regimens: [] },
+      { id: 'med-minha', name: 'Minha medicação', route: 'USO ORAL', presentation: 'x', regimens: [] },
+    ],
+    protocols: [],
+    evolutions: [],
+  };
+  const merged = applyBundledBaseline(saved, INITIAL_CLINICAL_DATABASE);
+  assert.equal(merged.medications.length, 91);
+  assert.ok(merged.medications.some((m) => m.id === 'med-minha'));
+  assert.ok(!merged.medications.some((m) => m.name === 'Dipirona antiga'));
+});
+
+test('protocolos de gestação não usam dipirona de rotina', () => {
+  const go = INITIAL_CLINICAL_DATABASE.protocols.filter((p) => p.area === 'go');
+  for (const prot of go) {
+    assert.ok(
+      !prot.items.some((i) => /dipirona/i.test(i.name)),
+      `${prot.title} não deve prescrever dipirona de rotina`
+    );
+  }
+});

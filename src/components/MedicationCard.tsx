@@ -19,7 +19,7 @@ export const MedicationCard: React.FC<MedicationCardProps> = ({
   onQuickCopy,
 }) => {
   const badges = getSafetyBadges(
-    `${medication.name} ${medication.dilution || ''}`,
+    `${medication.name} ${medication.dilution || ''} ${medication.pregnancyAlert || ''}`,
     currentClCr
   );
   const regCount = (medication.regimens || []).length;
@@ -46,6 +46,16 @@ export const MedicationCard: React.FC<MedicationCardProps> = ({
         <p className="text-xs font-medium text-slate-500 dark:text-slate-400 mt-1">
           {medication.presentation}
         </p>
+        {medication.reference && (
+          <p className="mt-1 text-[10px] leading-snug text-slate-400 dark:text-slate-500">
+            Ref.: {medication.reference}
+          </p>
+        )}
+        {medication.pregnancyAlert && (
+          <p className="mt-1.5 text-[11px] font-bold text-rose-700 dark:text-rose-300">
+            Gestação: {medication.pregnancyAlert}
+          </p>
+        )}
 
         <div className="flex items-center flex-wrap gap-x-2 gap-y-1 mt-2.5 text-xs">
           <span className="font-semibold text-brand-700 dark:text-brand-400 tabular-nums">
