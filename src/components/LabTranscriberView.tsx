@@ -60,15 +60,18 @@ export const LabTranscriberView: React.FC<LabTranscriberViewProps> = ({
   const fileInputRef = useRef<HTMLInputElement | null>(null);
   const bookmarkletRef = useRef<HTMLAnchorElement | null>(null);
 
-  // Auto-focus smart input when entering Exames tab
+  // Foco inicial só em telas com mouse/teclado: no celular, abrir o teclado
+  // de imediato esconde o restante da tela e atrapalha a leitura.
   useEffect(() => {
     const id = window.setTimeout(() => {
-      rawTextareaRef.current?.focus();
+      if (window.matchMedia('(pointer: fine)').matches) {
+        rawTextareaRef.current?.focus();
+      }
     }, 40);
     return () => window.clearTimeout(id);
   }, []);
 
-  // Configure draggable bookmarklet href safely outside JSX URL validation
+  // O favorito arrastável recebe o endereço fora do JSX, sem validação de URL.
   useEffect(() => {
     if (!bookmarkletRef.current || typeof window === 'undefined') return;
     const baseUrl = `${window.location.origin}${window.location.pathname}`;
@@ -86,7 +89,7 @@ export const LabTranscriberView: React.FC<LabTranscriberViewProps> = ({
     [rawInput, mode, showDifferential, separator, overrideDate]
   );
 
-  // Keep editable box synced to deterministic parser output unless manually overridden
+  // A saída acompanha o formatador até o usuário editar à mão.
   const displayOutput = editedOutput !== null ? editedOutput : parsedResult.formatted;
 
   const triggerAutoCopy = useCallback(
@@ -104,7 +107,7 @@ export const LabTranscriberView: React.FC<LabTranscriberViewProps> = ({
     [onNotify]
   );
 
-  // Support #lab_import=... hash payload sent by the 1-Click Bookmarklet
+  // Recebe o exame enviado pelo favorito de 1 clique (#lab_import=...).
   useEffect(() => {
     const consumeHashImport = () => {
       if (typeof window === 'undefined') return;
@@ -127,7 +130,7 @@ export const LabTranscriberView: React.FC<LabTranscriberViewProps> = ({
           }
         }
       } catch {
-        // ignore malformed URI payload
+        // Conteúdo inválido no endereço: ignora sem quebrar a tela.
       } finally {
         window.history.replaceState(
           null,
@@ -250,6 +253,28 @@ export const LabTranscriberView: React.FC<LabTranscriberViewProps> = ({
   const handleSmartFile = useCallback(
     async (file: File | undefined) => {
       if (!file) return;
+      // Validação simples antes de processar: tipo aceito e tamanho razoável.
+      const nome = file.name.toLowerCase();
+      const tipoAceito =
+        file.type === 'application/pdf' ||
+        file.type.startsWith('image/') ||
+        file.type.startsWith('text/') ||
+        nome.endsWith('.pdf') ||
+        nome.endsWith('.txt');
+      if (!tipoAceito) {
+        onNotify(
+          'Arquivo não aceito',
+          'Envie um PDF, uma imagem (print) ou um arquivo de texto do exame.'
+        );
+        return;
+      }
+      if (file.size > 25 * 1024 * 1024) {
+        onNotify(
+          'Arquivo muito grande',
+          'O limite é 25 MB. Tente um PDF menor ou um print da página do exame.'
+        );
+        return;
+      }
       if (
         file.type === 'application/pdf' ||
         file.name.toLowerCase().endsWith('.pdf')
@@ -275,6 +300,7 @@ export const LabTranscriberView: React.FC<LabTranscriberViewProps> = ({
       handleImageFile,
       handlePdfBuffer,
       mode,
+      onNotify,
       overrideDate,
       separator,
       showDifferential,
@@ -315,7 +341,7 @@ export const LabTranscriberView: React.FC<LabTranscriberViewProps> = ({
       const pastedText = e.clipboardData?.getData('text/plain') || '';
       if (!pastedText.trim()) return;
 
-      // Detect direct PDF/Portal URL
+      // Link direto de PDF/portal colado: tenta baixar.
       if (/^https?:\/\/\S+$/i.test(pastedText.trim())) {
         e.preventDefault();
         setRawInput(pastedText.trim());
@@ -323,7 +349,7 @@ export const LabTranscriberView: React.FC<LabTranscriberViewProps> = ({
         return;
       }
 
-      // Immediate zero-latency format & auto-copy on paste
+      // Colou, formatou e copiou: sem clique extra.
       e.preventDefault();
       setRawInput(pastedText);
       setEditedOutput(null);
@@ -346,6 +372,7 @@ export const LabTranscriberView: React.FC<LabTranscriberViewProps> = ({
       handleImageFile,
       handleSmartFile,
       mode,
+      onNotify,
       overrideDate,
       separator,
       showDifferential,
@@ -437,7 +464,9 @@ export const LabTranscriberView: React.FC<LabTranscriberViewProps> = ({
     setLastImageBlob(null);
     setAiError(null);
     setOcrState({ active: false, progress: 0, label: '' });
-    rawTextareaRef.current?.focus();
+    if (window.matchMedia('(pointer: fine)').matches) {
+        rawTextareaRef.current?.focus();
+      }
   }, []);
 
   const handleControlChange = useCallback(
@@ -454,7 +483,7 @@ export const LabTranscriberView: React.FC<LabTranscriberViewProps> = ({
       aria-label="Transcrição Rápida de Exames Laboratoriais e de Imagem"
       className="space-y-4 animate-reveal"
     >
-      {/* Compact Header Metadata Line (Zero-Pill Rule) */}
+      {/* Cabeçalho compacto, no mesmo padrão das outras abas */}
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-1 border-b border-clinical-border dark:border-clinical-darkBorder">
         <div>
           <h1 className="text-lg font-extrabold text-slate-900 dark:text-white tracking-tight flex items-center gap-2">
@@ -462,7 +491,7 @@ export const LabTranscriberView: React.FC<LabTranscriberViewProps> = ({
             <span>Transcrição de Exames para Prontuário</span>
           </h1>
           <p className="text-xs text-slate-500 dark:text-slate-400 mt-0.5">
-            Processamento local em memória RAM (LGPD) · Cola e copia automaticamente em CAIXA ALTA para MV, Tasy, G2i e SoulMV
+            Cole o exame e copie em CAIXA ALTA para MV, G2i, Tasy ou SoulMV · processamento local, sem sair do navegador
           </p>
         </div>
 
@@ -492,14 +521,14 @@ export const LabTranscriberView: React.FC<LabTranscriberViewProps> = ({
             onClick={handleLoadSample}
             className="h-8 px-3 rounded-xl bg-white dark:bg-clinical-darkSurface border border-clinical-border dark:border-clinical-darkBorder hover:border-brand-600 text-[11px] font-extrabold text-brand-700 dark:text-brand-400 transition whitespace-nowrap"
           >
-            Carregar Exemplo de Teste
+            Ver exemplo
           </button>
         </div>
       </div>
 
-      {/* Two-Column Split Workspace */}
+      {/* Duas colunas no computador; empilhado no celular */}
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-4 items-stretch">
-        {/* LEFT: OMNICHANNEL INPUT ZONE */}
+        {/* Passo 1: entrada do exame */}
         <div
           onDragOver={(e) => {
             e.preventDefault();
@@ -532,10 +561,10 @@ export const LabTranscriberView: React.FC<LabTranscriberViewProps> = ({
               className="text-xs font-extrabold text-slate-900 dark:text-white flex items-center gap-1.5"
             >
               <Upload className="w-4 h-4 text-brand-600 dark:text-brand-400 shrink-0" />
-              <span>Central Omnichannel de Entrada</span>
+              <span>1 · Cole ou envie o exame</span>
             </label>
             <span className="text-[11px] text-slate-500 dark:text-slate-400">
-              Ctrl+V texto · PDF · URL · Print (Win+Shift+S)
+              Texto, PDF, link ou print da tela
             </span>
           </div>
 
@@ -554,7 +583,7 @@ export const LabTranscriberView: React.FC<LabTranscriberViewProps> = ({
             className="w-full flex-1 min-h-[260px] p-3.5 rounded-xl bg-clinical-subtle/60 dark:bg-clinical-darkBg border border-clinical-border dark:border-clinical-darkBorder text-xs font-mono text-slate-800 dark:text-slate-100 placeholder-slate-400 leading-relaxed focus:outline-none focus:border-brand-600 focus:ring-2 focus:ring-brand-600/10 resize-y"
           />
 
-          {/* CORS / Hospital Portal Session Helper Banner */}
+          {/* Aviso quando o portal do hospital bloqueia o download direto */}
           {corsNoticeUrl && (
             <div
               id="lab-cors-banner"
@@ -572,7 +601,7 @@ export const LabTranscriberView: React.FC<LabTranscriberViewProps> = ({
             </div>
           )}
 
-          {/* PDF / OCR Progress Status */}
+          {/* Andamento da leitura de PDF/imagem */}
           {(isProcessingPdf || ocrState.active) && (
             <div className="p-3 rounded-xl bg-brand-50 dark:bg-brand-950/30 border border-brand-200 dark:border-brand-800/60 space-y-1.5">
               <div className="flex items-center justify-between text-xs font-bold text-brand-800 dark:text-brand-200">
@@ -580,7 +609,7 @@ export const LabTranscriberView: React.FC<LabTranscriberViewProps> = ({
                   <Loader2 className="w-3.5 h-3.5 animate-spin" />
                   <span>
                     {isProcessingPdf
-                      ? 'Extraindo texto espacial do PDF...'
+                      ? 'Lendo o texto do PDF...'
                       : ocrState.label}
                   </span>
                 </span>
@@ -613,16 +642,19 @@ export const LabTranscriberView: React.FC<LabTranscriberViewProps> = ({
             paciente e confira o resultado antes de colar no prontuário.
           </p>
 
-          {/* Input Action Bar */}
+          {/* Ações da entrada */}
           <div className="flex flex-wrap items-center justify-between gap-2 pt-1">
             <div className="flex flex-wrap items-center gap-2">
               <input
                 ref={fileInputRef}
                 id="lab-file-input"
                 type="file"
-                accept=".pdf,application/pdf,image/*"
+                accept=".pdf,.txt,application/pdf,image/*,text/plain"
                 className="hidden"
-                onChange={(e) => handleSmartFile(e.target.files?.[0])}
+                onChange={(e) => {
+                  void handleSmartFile(e.target.files?.[0]);
+                  e.target.value = '';
+                }}
               />
               <button
                 type="button"
@@ -652,7 +684,7 @@ export const LabTranscriberView: React.FC<LabTranscriberViewProps> = ({
               </button>
             </div>
 
-            {rawInput && (
+            {(rawInput || lastImageBlob) && (
               <button
                 type="button"
                 id="lab-btn-clear"
@@ -660,22 +692,32 @@ export const LabTranscriberView: React.FC<LabTranscriberViewProps> = ({
                 className="h-9 px-3 rounded-xl text-xs font-bold text-slate-500 hover:text-rose-600 dark:text-slate-400 inline-flex items-center gap-1 transition whitespace-nowrap"
               >
                 <Eraser className="w-3.5 h-3.5" />
-                <span>Limpar Tudo</span>
+                <span>Limpar</span>
               </button>
             )}
           </div>
         </div>
 
-        {/* RIGHT: FORMATTED PRONTUÁRIO OUTPUT */}
+        {/* Passo 2: texto pronto para o prontuário */}
         <div className="lg:col-span-6 flex flex-col rounded-2xl bg-white dark:bg-clinical-darkSurface border border-clinical-border dark:border-clinical-darkBorder p-4 sm:p-5 space-y-3">
-          {/* 1-Click Mode & Format Controls */}
+          {/* Formato da saída */}
           <div className="space-y-2">
             <div className="flex flex-wrap items-center justify-between gap-2">
               <span className="text-xs font-extrabold text-slate-900 dark:text-white flex items-center gap-1.5">
                 <ClipboardCheck className="w-4 h-4 text-brand-600 dark:text-brand-400 shrink-0" />
-                <span>Saída Prontuário (Editável)</span>
+                <span>2 · Texto para o prontuário</span>
               </span>
 
+              {editedOutput !== null && (
+                <button
+                  type="button"
+                  onClick={() => setEditedOutput(null)}
+                  className="min-h-9 px-2.5 rounded-xl text-[11px] font-bold text-brand-700 dark:text-brand-400 hover:bg-brand-50 dark:hover:bg-brand-950/30 transition whitespace-nowrap"
+                  title="Descarta sua edição manual e volta ao texto formatado automaticamente"
+                >
+                  Editado à mão · restaurar automático
+                </button>
+              )}
               <span
                 id="lab-char-count"
                 className="text-[11px] font-mono font-bold text-slate-500 dark:text-slate-400 tabular-nums"
@@ -685,7 +727,7 @@ export const LabTranscriberView: React.FC<LabTranscriberViewProps> = ({
             </div>
 
             <div className="flex flex-wrap items-center gap-1.5">
-              {/* Display Mode */}
+              {/* Modo de exibição */}
               <div
                 className="inline-flex items-center p-0.5 rounded-xl bg-clinical-subtle dark:bg-clinical-darkBg border border-clinical-border dark:border-clinical-darkBorder"
                 role="group"
@@ -693,17 +735,18 @@ export const LabTranscriberView: React.FC<LabTranscriberViewProps> = ({
               >
                 {(
                   [
-                    { id: 'lean', label: 'Padrão Enxuto' },
+                    { id: 'lean', label: 'Enxuto' },
                     { id: 'complete', label: 'Completo' },
-                    { id: 'abnormal', label: 'Somente Alterados' },
+                    { id: 'abnormal', label: 'Só alterados' },
                   ] as const
                 ).map((item) => (
                   <button
                     key={item.id}
                     type="button"
                     id={`lab-mode-${item.id}`}
+                    aria-pressed={mode === item.id}
                     onClick={() => handleControlChange(() => setMode(item.id))}
-                    className={`px-2.5 py-1 rounded-lg text-[11px] transition whitespace-nowrap ${
+                    className={`min-h-9 px-2.5 py-1 rounded-lg text-[11px] transition whitespace-nowrap ${
                       mode === item.id
                         ? 'font-extrabold bg-white dark:bg-clinical-darkSurface text-brand-700 dark:text-brand-400 shadow-xs'
                         : 'font-bold text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'
@@ -714,23 +757,23 @@ export const LabTranscriberView: React.FC<LabTranscriberViewProps> = ({
                 ))}
               </div>
 
-              {/* Differential % Toggle */}
+              {/* Percentuais do leucograma */}
               <button
                 type="button"
                 id="lab-toggle-diff"
                 onClick={() =>
                   handleControlChange(() => setShowDifferential((prev) => !prev))
                 }
-                className={`px-2.5 py-1.5 rounded-xl text-[11px] font-bold border transition whitespace-nowrap ${
+                className={`min-h-9 px-2.5 py-1.5 rounded-xl text-[11px] font-bold border transition whitespace-nowrap ${
                   showDifferential
                     ? 'bg-brand-50 dark:bg-brand-950/30 border-brand-600/40 text-brand-700 dark:text-brand-300'
                     : 'bg-clinical-subtle dark:bg-clinical-darkBg border-clinical-border dark:border-clinical-darkBorder text-slate-600 dark:text-slate-400'
                 }`}
               >
-                {showDifferential ? 'Mostrar % Leuco' : 'Ocultar % Leuco'}
+                {showDifferential ? '% leucograma: sim' : '% leucograma: não'}
               </button>
 
-              {/* Separator Toggle */}
+              {/* Separador entre itens */}
               <div
                 className="inline-flex items-center p-0.5 rounded-xl bg-clinical-subtle dark:bg-clinical-darkBg border border-clinical-border dark:border-clinical-darkBorder"
                 role="group"
@@ -747,8 +790,9 @@ export const LabTranscriberView: React.FC<LabTranscriberViewProps> = ({
                     key={s.id}
                     type="button"
                     id={`lab-sep-${s.id}`}
+                    aria-pressed={separator === s.sep}
                     onClick={() => handleControlChange(() => setSeparator(s.sep))}
-                    className={`w-7 py-1 rounded-lg font-mono text-[11px] transition ${
+                    className={`min-h-9 w-9 py-1 rounded-lg font-mono text-[11px] transition ${
                       separator === s.sep
                         ? 'font-extrabold bg-white dark:bg-clinical-darkSurface text-brand-700 dark:text-brand-400 shadow-xs'
                         : 'font-bold text-slate-600 dark:text-slate-400'
@@ -760,7 +804,7 @@ export const LabTranscriberView: React.FC<LabTranscriberViewProps> = ({
                 ))}
               </div>
 
-              {/* 1-Click Today Date Fill when --/-- appears */}
+              {/* Data de hoje quando o laudo vem sem data */}
               {parsedResult.hasMissingDate && (
                 <button
                   type="button"
@@ -768,7 +812,7 @@ export const LabTranscriberView: React.FC<LabTranscriberViewProps> = ({
                   onClick={() =>
                     handleControlChange(() => setOverrideDate(getTodayDayMonth()))
                   }
-                  className="px-2.5 py-1.5 rounded-xl bg-amber-50 dark:bg-amber-950/30 border border-amber-300 dark:border-amber-700 text-[11px] font-extrabold text-amber-800 dark:text-amber-200 inline-flex items-center gap-1 transition whitespace-nowrap"
+                  className="min-h-9 px-2.5 py-1.5 rounded-xl bg-amber-50 dark:bg-amber-950/30 border border-amber-300 dark:border-amber-700 text-[11px] font-extrabold text-amber-800 dark:text-amber-200 inline-flex items-center gap-1 transition whitespace-nowrap"
                 >
                   <Calendar className="w-3.5 h-3.5" />
                   <span>Usar Data de Hoje</span>
@@ -782,18 +826,18 @@ export const LabTranscriberView: React.FC<LabTranscriberViewProps> = ({
             value={displayOutput}
             onChange={(e) => setEditedOutput(e.target.value)}
             rows={13}
-            placeholder="O texto formatado em CAIXA ALTA aparecerá aqui instantaneamente após colar ou enviar um exame..."
+            placeholder="O texto em CAIXA ALTA aparece aqui assim que você colar ou enviar o exame. Você pode editar antes de copiar."
             className="w-full flex-1 min-h-[260px] p-3.5 rounded-xl bg-slate-900 dark:bg-clinical-darkBg border border-slate-800 dark:border-clinical-darkBorder font-mono text-xs text-emerald-300 dark:text-brand-300 placeholder-slate-500 leading-relaxed focus:outline-none focus:border-brand-500 resize-y"
           />
 
-          {/* Output Primary Action */}
+          {/* Ação principal: copiar */}
           <div className="flex items-center justify-between gap-2 pt-1">
             <span className="text-[11px] text-slate-500 dark:text-slate-400">
               {parsedResult.kind === 'imaging'
                 ? 'Laudo de imagem condensado'
                 : parsedResult.detectedDates.length > 0
                 ? `Datas detectadas: ${parsedResult.detectedDates.join(', ')}`
-                : 'Pronto para transcrição imediata'}
+                : 'Cole um exame ao lado para começar'}
             </span>
 
             <button
@@ -813,7 +857,7 @@ export const LabTranscriberView: React.FC<LabTranscriberViewProps> = ({
               ) : (
                 <>
                   <Copy className="w-4 h-4" />
-                  <span>COPIAR NOVAMENTE</span>
+                  <span>COPIAR TEXTO</span>
                 </>
               )}
             </button>

@@ -2,6 +2,12 @@
 
 Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/); versionamento semântico.
 
+## [1.3.1] - 2026-12-14
+
+### Melhorado
+- **Exames**: revisão de interface no padrão visual do site — textos claros em português (sem jargão), passos numerados (1 colar/enviar, 2 copiar), botões com alvo de toque maior no celular, foco inicial sem abrir o teclado no celular e indicador de edição manual com restauração do texto automático.
+- **Exames**: validação de arquivo enviado (PDF, imagem ou texto, até 25 MB) com aviso claro; botão Limpar também aparece quando só há imagem carregada; mesmo arquivo pode ser reenviado.
+
 ## [1.3.0] - 2026-12-14
 
 ### Adicionado
