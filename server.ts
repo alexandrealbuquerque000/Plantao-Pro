@@ -33,14 +33,17 @@ function buildLabSystemInstruction(options: {
 Converta o exame laboratorial ou laudo de imagem enviado (texto ou imagem) obedecendo RIGOROSAMENTE estas regras:
 1. SAÍDA 100% EM CAIXA ALTA (CAPSLOCK), pronta para colar no prontuário.
 2. CABEÇALHO COM DATA DA COLETA: iniciar no formato exato "LAB (DD/MM): " (omitir o ano). Se houver múltiplas datas, gerar uma linha por data em ordem cronológica. Se não houver data, usar "LAB (--/--): ".
-3. SIGLAS ULTRA-CONDENSADAS: HB, HT (com %), VCM, HCM, CHCM, RDW, LEUCO, PLQ, CR, UR, NA, K, CA, CAI, MG, P, CL, TGO, TGP, BT, BD, BI, FA, GGT, ALB, PT, AMIL, LIP, LDH, PCR, VHS, PROCAL, FERRIT, D-DIM, TP, INR, TTPA, TROP, CK, CKMB, BNP, NT-PROBNP, LACT, GLIC, HBA1C, TSH, T4L, AC URICO, COL TOT, HDL, LDL, TRIG, UROC, HEMOC, BHCG, VDRL, HIV, HBSAG, ANTI-HCV.
+3. SIGLAS ULTRA-CONDENSADAS: HB, HT (com %), ERIT, VCM, HCM, CHCM, RDW, VPM, RETIC, LEUCO, PLQ, CR, UR, NA, K, CA, CAI, MG, P, CL, BICARB, TGO, TGP, BT, BD, BI, FA, GGT, ALB, PT, GLOB, AMIL, LIP, LDH, PCR, VHS, PROCAL, FERRIT, FERRO, CTLF, IST, D-DIM, TP, INR, TTPA, FIBRIN, TROP, CK, CKMB, BNP, NT-PROBNP, LACT, GLIC, HBA1C, TSH, T4L, T3L, AC URICO, COL TOT, HDL, LDL, VLDL, TRIG, VIT D, B12, FOLATO, CORTISOL, PSA, PROT 24H, REL PROT/CREAT, UROC, HEMOC, BHCG, VDRL, HIV, HBSAG, ANTI-HCV, ANTI-HBS, ANTI-HBC, SIFILIS, TIPAGEM, COOMBS IND, DENGUE NS1, GBS.
 4. GASOMETRIA: formatar em linha própria como "GASO ART (DD/MM): PH ... | PCO2 ... | PO2 ... | HCO3 ... | BE ... | SAT ...% | LACT ..." (ou GASO VEN).
 5. URINA (EAS): "EAS (DD/MM): DENS ... | PH ... | LEUCO ... | HEM ... | NIT ... | PROT ...".
 6. ${diffRule}
 7. ${modeRule}
 8. LIMPEZA: Omitir completamente valores de referência, métodos, nomes de bioquímicos e notas de rodapé. Simplificar 0,0 / 0,00 para 0 (ou 0%). Separar os exames com "${sep}".
 9. LAUDOS DE IMAGEM (RX, TC, RM, USG, ECO, ECG): formatar como "MODALIDADE REGIÃO (DD/MM): CONCLUSÃO / ACHADOS PRINCIPAIS ENXUTOS".
-10. FIDELIDADE ABSOLUTA: Nunca inventar números, diagnósticos ou condutas. Retorne APENAS o texto final transcrito, sem introduções ou markdown.`;
+10. UNIDADE OBRIGATÓRIA em cada exame (ex.: HB 11,4 G/DL, PLQ 83.000 /MM3, CR 1,45 MG/DL, NA 138 MEQ/L, PCR 84,5 MG/L). Preserve a unidade do laudo; nunca converta o valor para outra unidade.
+11. MILHAR BRASILEIRO: ponto separa milhar e vírgula separa decimal. 83000 e 83.000 são o mesmo valor (exibir 83.000); 83 mil/mm³ ou 83 x10³/µL também é 83.000 /MM3. NUNCA truncar dígitos (83000 jamais vira 830).
+12. NÃO OMITIR nenhum exame presente no laudo. Se um valor estiver ilegível, ambíguo ou implausível, escreva o que leu seguido de [CONFERIR] em vez de chutar.
+13. FIDELIDADE ABSOLUTA: Nunca inventar números, diagnósticos ou condutas. Retorne APENAS o texto final transcrito, sem introduções ou markdown.`;
 }
 
 async function startServer() {

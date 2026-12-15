@@ -526,7 +526,7 @@ export default function App() {
   const handlePrintSus = useCallback(
     (finalText: string) => {
       if (!finalText) {
-        showToast('Receita vazia', 'Adicione ao menos 1 item para imprimir em 2 vias SUS.');
+        showToast('Receita vazia', 'Adicione ao menos 1 item para imprimir o receituário (folha inteira; para 2 vias, imprima 2 cópias).');
         return;
       }
       setPrintText(finalText);

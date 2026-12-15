@@ -24,11 +24,16 @@ export async function extractTextFromPdfBuffer(buffer: ArrayBuffer): Promise<str
         );
       })
       .map((item) => {
-        const textItem = item as { str: string; transform: number[] };
+        const textItem = item as {
+          str: string;
+          transform: number[];
+          width?: number;
+        };
         return {
           str: textItem.str,
           x: textItem.transform[4] ?? 0,
           y: textItem.transform[5] ?? 0,
+          width: textItem.width ?? 0,
         };
       });
 
@@ -71,10 +76,12 @@ export async function preprocessImageForOcr(blob: Blob): Promise<string> {
       el.src = objectUrl;
     });
 
-    const minTargetWidth = 1400;
+    // Alvo de largura p/ o OCR enxergar dígito e separador de milhar:
+    // amplia print pequeno e reduz foto gigante (lenta e ruidosa).
+    const targetWidth = 2000;
     const scale =
-      img.naturalWidth > 0 && img.naturalWidth < minTargetWidth
-        ? Math.min(2.5, minTargetWidth / img.naturalWidth)
+      img.naturalWidth > 0
+        ? Math.min(3, Math.max(0.6, targetWidth / img.naturalWidth))
         : 1;
 
     const width = Math.max(1, Math.round(img.naturalWidth * scale));
@@ -130,6 +137,12 @@ export async function runLocalOcr(
   });
 
   try {
+    // Bloco uniforme de texto (tabela de exame) preservando espaços entre
+    // colunas: ajuda a não colar resultado com faixa de referência.
+    await worker.setParameters({
+      tessedit_pageseg_mode: '6' as never,
+      preserve_interword_spaces: '1',
+    });
     const result = await worker.recognize(processedDataUrl);
     onProgress(100, 'Leitura OCR concluída');
     return result.data.text || '';

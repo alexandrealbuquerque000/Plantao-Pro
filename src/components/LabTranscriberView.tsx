@@ -52,6 +52,31 @@ export const LabTranscriberView: React.FC<LabTranscriberViewProps> = ({
   const [corsNoticeUrl, setCorsNoticeUrl] = useState<string | null>(null);
   const [lastImageBlob, setLastImageBlob] = useState<Blob | null>(null);
   const [aiLoading, setAiLoading] = useState<boolean>(false);
+  // null = ainda verificando; false = site estático sem servidor (GitHub
+  // Pages): o botão some em vez de prometer o que não pode entregar.
+  const [aiAvailable, setAiAvailable] = useState<boolean | null>(null);
+
+  useEffect(() => {
+    let cancelado = false;
+    const ctrl = new AbortController();
+    const timer = window.setTimeout(() => ctrl.abort(), 3000);
+    fetch('/api/labs/ai-status', { signal: ctrl.signal })
+      .then(async (resp) => {
+        const data = (await resp.json().catch(() => null)) as
+          | { available?: boolean }
+          | null;
+        if (!cancelado) setAiAvailable(Boolean(resp.ok && data?.available));
+      })
+      .catch(() => {
+        if (!cancelado) setAiAvailable(false);
+      })
+      .finally(() => window.clearTimeout(timer));
+    return () => {
+      cancelado = true;
+      ctrl.abort();
+      window.clearTimeout(timer);
+    };
+  }, []);
   const [aiError, setAiError] = useState<string | null>(null);
   const [justCopied, setJustCopied] = useState<boolean>(false);
 
@@ -106,6 +131,24 @@ export const LabTranscriberView: React.FC<LabTranscriberViewProps> = ({
     [onNotify]
   );
 
+  // Segurança (medicina, erro zero): com valor duvidoso ou item não
+  // reconhecido, NÃO copia sozinho — o usuário confere na tela primeiro.
+  const copiarSeSeguro = useCallback(
+    (result: ReturnType<typeof transcribeExamText>) => {
+      if (!result.formatted) return;
+      const pontos = result.warnings.length + result.unrecognized.length;
+      if (pontos > 0) {
+        onNotify(
+          'Confira antes de copiar',
+          `${pontos} ponto(s) para conferir no quadro de avisos. Não copiei automaticamente.`
+        );
+        return;
+      }
+      triggerAutoCopy(result.formatted);
+    },
+    [onNotify, triggerAutoCopy]
+  );
+
   // Recebe o exame enviado pelo favorito de 1 clique (#lab_import=...).
   useEffect(() => {
     const consumeHashImport = () => {
@@ -125,7 +168,7 @@ export const LabTranscriberView: React.FC<LabTranscriberViewProps> = ({
             overrideDate: overrideDate || undefined,
           });
           if (instant.formatted) {
-            triggerAutoCopy(instant.formatted);
+            copiarSeSeguro(instant);
           }
         }
       } catch {
@@ -154,7 +197,7 @@ export const LabTranscriberView: React.FC<LabTranscriberViewProps> = ({
         if (!extracted.trim()) {
           onNotify(
             'PDF sem texto selecionável',
-            `${sourceName} parece ser digitalizado; tire um print ou use IA avançada.`
+            `${sourceName} parece ser digitalizado; tire um print da página e cole aqui para o OCR local ler.`
           );
           return;
         }
@@ -167,11 +210,11 @@ export const LabTranscriberView: React.FC<LabTranscriberViewProps> = ({
           overrideDate: overrideDate || undefined,
         });
         if (instant.formatted) {
-          triggerAutoCopy(instant.formatted);
+          copiarSeSeguro(instant);
         } else {
           onNotify(
             'Texto extraído do PDF',
-            'Revise o conteúdo ou clique em IA avançada para laudos fora do padrão.'
+            'Revise o conteúdo extraído e confira os avisos na tela.'
           );
         }
       } catch (err) {
@@ -197,7 +240,7 @@ export const LabTranscriberView: React.FC<LabTranscriberViewProps> = ({
         if (!recognized.trim()) {
           onNotify(
             'Imagem sem texto legível no OCR local',
-            'Tente um recorte mais próximo ou clique em IA avançada.'
+            'Tente um recorte mais próximo e com boa luz.'
           );
           return;
         }
@@ -210,17 +253,17 @@ export const LabTranscriberView: React.FC<LabTranscriberViewProps> = ({
           overrideDate: overrideDate || undefined,
         });
         if (instant.formatted) {
-          triggerAutoCopy(instant.formatted);
+          copiarSeSeguro(instant);
         } else {
           onNotify(
             'OCR concluído',
-            'Texto extraído. Clique em IA avançada se a tabela estiver distorcida.'
+            'Texto extraído. Confira os avisos e ajuste o texto se a tabela estiver distorcida.'
           );
         }
       } catch {
         onNotify(
           'Falha no OCR local',
-          'Você pode usar o botão IA avançada para ler diretamente a imagem.'
+          'Tente colar o texto do exame ou um print mais nítido.'
         );
       } finally {
         setOcrState({ active: false, progress: 0, label: '' });
@@ -292,7 +335,7 @@ export const LabTranscriberView: React.FC<LabTranscriberViewProps> = ({
           separator,
           overrideDate: overrideDate || undefined,
         });
-        if (instant.formatted) triggerAutoCopy(instant.formatted);
+        if (instant.formatted) copiarSeSeguro(instant);
       }
     },
     [
@@ -363,7 +406,7 @@ export const LabTranscriberView: React.FC<LabTranscriberViewProps> = ({
         overrideDate: overrideDate || undefined,
       });
       if (instant.formatted) {
-        triggerAutoCopy(instant.formatted);
+        copiarSeSeguro(instant);
       }
     },
     [
@@ -451,7 +494,7 @@ export const LabTranscriberView: React.FC<LabTranscriberViewProps> = ({
       overrideDate: overrideDate || undefined,
     });
     if (res.formatted) {
-      triggerAutoCopy(res.formatted);
+      copiarSeSeguro(res);
     }
   }, [mode, overrideDate, separator, showDifferential, triggerAutoCopy]);
 
@@ -699,6 +742,32 @@ export const LabTranscriberView: React.FC<LabTranscriberViewProps> = ({
         </div>
       )}
 
+      {(parsedResult.warnings.length > 0 || parsedResult.unrecognized.length > 0) &&
+        rawInput.trim() && (
+          <div
+            id="lab-warnings-banner"
+            className="p-3 rounded-xl bg-amber-50 dark:bg-amber-950/30 border border-amber-300 dark:border-amber-700 text-xs text-amber-900 dark:text-amber-200 space-y-1"
+            role="alert"
+          >
+            <div className="font-extrabold flex items-center gap-1.5">
+              <AlertTriangle className="w-4 h-4 shrink-0" />
+              <span>Confira antes de colar no prontuário</span>
+            </div>
+            <ul className="list-disc pl-5 space-y-0.5">
+              {parsedResult.warnings.map((w) => (
+                <li key={w}>{w}</li>
+              ))}
+              {parsedResult.unrecognized.length > 0 && (
+                <li>
+                  Não reconheci estes itens do laudo (não entraram no texto):{' '}
+                  <strong>{parsedResult.unrecognized.join(', ')}</strong>. Confira
+                  se precisam ser incluídos à mão.
+                </li>
+              )}
+            </ul>
+          </div>
+        )}
+
       {aiError && (
         <div className="p-3 rounded-xl bg-rose-50 dark:bg-rose-950/30 border border-rose-200 dark:border-rose-800/60 text-xs font-semibold text-rose-700 dark:text-rose-300">
           {aiError}
@@ -788,13 +857,14 @@ export const LabTranscriberView: React.FC<LabTranscriberViewProps> = ({
                 <span>Enviar PDF ou print</span>
               </button>
 
+              {aiAvailable === true && (
               <button
                 type="button"
                 id="lab-btn-ai"
                 disabled={aiLoading}
                 onClick={handleRunAiFallback}
-                title="Opcional: processa fotos ilegíveis ou laudos complexos via Gemini"
-                className="h-10 px-3 rounded-xl bg-clinical-subtle hover:bg-slate-200/70 dark:bg-clinical-darkBg dark:hover:bg-clinical-darkElevated border border-clinical-border dark:border-clinical-darkBorder text-xs font-bold text-slate-700 dark:text-slate-200 inline-flex items-center gap-1.5 transition whitespace-nowrap disabled:opacity-50"
+                title="Opcional (só nesta versão com servidor): processa fotos ilegíveis ou laudos complexos via Gemini"
+                className={`h-10 px-3 rounded-xl ${parsedResult.warnings.length > 0 || parsedResult.unrecognized.length > 0 ? 'ring-2 ring-amber-400 ' : ''}bg-clinical-subtle hover:bg-slate-200/70 dark:bg-clinical-darkBg dark:hover:bg-clinical-darkElevated border border-clinical-border dark:border-clinical-darkBorder text-xs font-bold text-slate-700 dark:text-slate-200 inline-flex items-center gap-1.5 transition whitespace-nowrap disabled:opacity-50`}
               >
                 {aiLoading ? (
                   <Loader2 className="w-3.5 h-3.5 animate-spin text-brand-600 dark:text-brand-400" />
@@ -803,6 +873,7 @@ export const LabTranscriberView: React.FC<LabTranscriberViewProps> = ({
                 )}
                 <span>{aiLoading ? 'Transcrevendo...' : 'IA avançada'}</span>
               </button>
+              )}
             </div>
 
             {(rawInput || lastImageBlob) && (
@@ -887,12 +958,28 @@ export const LabTranscriberView: React.FC<LabTranscriberViewProps> = ({
         </div>
       </div>
 
-      {/* Privacidade: só a IA avançada envia o exame para fora (API do Gemini). */}
+      {/* Privacidade e limites, claros na tela: no site estático não há
+          servidor nem chave de IA (embutir chave vazaria para qualquer
+          visitante); a leitura é local com conferência automática. */}
       <p className="text-[11px] leading-snug text-slate-500 dark:text-slate-400">
-        Privacidade: a transcrição comum roda só neste navegador. Apenas o botão{' '}
-        <strong>IA avançada</strong> envia o texto ou a imagem do exame para a
-        API do Gemini (Google) — evite incluir nome ou documento do paciente e
-        confira o resultado antes de colar no prontuário.
+        Privacidade: a transcrição roda só neste navegador (texto, PDF e OCR
+        local), com unidade de cada exame e aviso quando um valor é duvidoso
+        ou um item não é reconhecido.{' '}
+        {aiAvailable === true ? (
+          <>
+            Apenas o botão <strong>IA avançada</strong> envia o texto ou a
+            imagem do exame para a API do Gemini (Google) — evite incluir nome
+            ou documento do paciente e confira o resultado antes de colar no
+            prontuário.
+          </>
+        ) : (
+          <>
+            A <strong>IA avançada</strong> só existe na versão com servidor
+            (AI Studio); nesta versão pública ela fica desligada para nenhuma
+            chave ficar exposta no site.
+          </>
+        )}{' '}
+        Confira sempre o texto antes de colar no prontuário.
       </p>
     </section>
   );

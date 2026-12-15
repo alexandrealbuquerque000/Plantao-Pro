@@ -5,7 +5,7 @@
 ![Versão](https://img.shields.io/badge/vers%C3%A3o-1.0.0-blue)
 ![Licença](https://img.shields.io/badge/licen%C3%A7a-MIT-green)
 
-Site rápido de apoio ao plantão, para abrir em **qualquer computador do hospital, sem login e sem instalar nada**: guia de medicamentos com dose por peso e BIC, protocolos, modelos de evolução, calculadoras clínicas, prancheta de prescrição e receituário SUS em 2 vias — com texto pronto para copiar e colar no MV/G2i.
+Site rápido de apoio ao plantão, para abrir em **qualquer computador do hospital, sem login e sem instalar nada**: guia de medicamentos com dose por peso e BIC, protocolos, modelos de evolução, calculadoras clínicas, prancheta de prescrição e receituário SUS em folha inteira (2 vias = 2 cópias) — com texto pronto para copiar e colar no MV/G2i.
 
 **▶ Abrir o site:** https://alexandrealbuquerque000.github.io/Plantao-Pro/
 

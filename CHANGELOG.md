@@ -2,6 +2,18 @@
 
 Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/); versionamento semântico.
 
+## [1.4.0] - 2026-12-15
+
+### Corrigido
+- **Exames — plaquetas/leucócitos truncados**: o leitor parava em 3 dígitos e transformava 83000 em 830 e 14200 em 142. Agora o número é lido inteiro em qualquer formato brasileiro (83.000, 83000, 83 mil/mm³, 83 x10³/µL → PLQ 83.000 /MM3), com testes de regressão cobrindo exatamente o erro relatado.
+- **Exames — unidade de medida**: cada exame sai com unidade (HB 11,4 G/DL, CR 1,45 MG/DL, NA 138 MEQ/L, PCR 84,5 MG/L). A unidade do laudo é preservada (PCR em mg/dL continua mg/dL, troponina em ng/mL continua ng/mL); sem unidade no laudo entra a canônica. Unidade fora do padrão gera aviso, nunca conversão chutada.
+- **Exames — itens omitidos**: entraram eritrócitos, VPM, reticulócitos, fibrinogênio, bicarbonato, ferro/CTLF/IST, vitamina D, B12, folato, cortisol, PSA, T3 livre, globulina, VLDL, proteinúria 24h, relação proteína/creatinina, tipagem sanguínea, Coombs indireto, anti-HBs, anti-HBc, sífilis, dengue NS1 e GBS; EAS ganhou glicose, bilirrubina, urobilinogênio, bactérias, células epiteliais, cilindros, cristais e proteína em cruzes (++); gasometria ganhou unidades e eletrólitos/glicose/Hb da própria gaso. Item que o leitor não reconhece não some em silêncio: aparece no quadro "Confira antes de colar no prontuário".
+- **Exames — incerteza sinalizada**: valor ambíguo ou implausível (ex.: plaquetas "83" sem dizer se é mil) sai com [CONFERIR] e aviso na tela, sem chutar 83.000; com qualquer ponto de conferência, a cópia automática é suspensa até o usuário revisar. Também corrigidos: hemoglobina que sumia quando havia HbA1c no laudo, linfócitos atípicos trocados com linfócitos, rótulo com sigla/unidade entre parênteses, faixa de referência antes do resultado, VDRL 1:64 virando "1", decimal com ponto (1.45 → 1,45) e confusões de OCR (83.OOO → 83.000). OCR local com bloco de tabela e espaços entre colunas; PDF separa colunas.
+- **Impressão — folha inteira**: o receituário agora imprime uma via só em A4 retrato, ocupando a folha inteira em tamanho normal (antes: duas vias espremidas em paisagem, proporção errada). Para duas vias, imprimir duas cópias. Receita longa quebra para a página seguinte sem cortar, com assinatura no fim. Conferido em PDF renderizado (A4, 1 página na receita comum).
+
+### Alterado
+- **Botão "IA avançada"**: some no site público (GitHub Pages), onde não há servidor e embutir chave de IA a exporia a qualquer visitante; a tela explica isso e a leitura local (texto/PDF/OCR) com conferência automática é o caminho. Na versão com servidor (AI Studio) o botão continua, destacado quando há ponto para conferir, e o prompt da IA ganhou as mesmas regras de unidade, milhar, não omitir e [CONFERIR].
+
 ## [1.3.2] - 2026-12-14
 
 ### Corrigido

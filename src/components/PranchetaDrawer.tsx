@@ -74,7 +74,7 @@ export const PranchetaDrawer: React.FC<PranchetaDrawerProps> = ({
               Receita &amp; Prescrição Ativa
             </h2>
             <p className="text-[11px] text-slate-500 dark:text-slate-400">
-              Edite qualquer item, adicione medicações avulsas, copie ou imprima em 2 vias SUS
+              Edite qualquer item, adicione medicações avulsas, copie ou imprima em folha inteira (2 vias = 2 cópias)
             </p>
           </div>
           <div className="flex items-center gap-1.5 shrink-0">
@@ -278,7 +278,7 @@ export const PranchetaDrawer: React.FC<PranchetaDrawerProps> = ({
             className="h-10 px-4 rounded-xl bg-clinical-subtle hover:bg-slate-200/70 dark:bg-clinical-darkElevated border border-clinical-border dark:border-clinical-darkBorder text-xs font-extrabold text-slate-800 dark:text-slate-100 flex items-center gap-2 transition whitespace-nowrap"
           >
             <Printer className="w-4 h-4 text-slate-600 dark:text-slate-300" />
-            <span>Imprimir Guia (2 Vias SUS)</span>
+            <span>Imprimir receituário (folha inteira)</span>
           </button>
           <button
             type="button"
