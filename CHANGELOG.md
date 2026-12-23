@@ -2,6 +2,16 @@
 
 Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/); versionamento semântico.
 
+## [1.7.4] - 2026-12-23
+
+### Adicionado
+- **Gasometria arterial nas Calculadoras**: análise completa a partir de pH, PaCO2 e HCO3, com Na/Cl, albumina, lactato, PaO2/FiO2 e idade opcionais — distúrbio primário, compensação esperada (Winter; aguda × crônica respiratória), ânion gap corrigido pela albumina, delta ratio/delta-delta, distúrbios mistos, oxigenação (P/F e gradiente A–a), interpretação passo a passo, conduta resumida e texto copiável em CAIXA ALTA, com fonte visível (Berend et al. NEJM 2014; Adrogué & Madias; Berlim 2012).
+
+## [1.7.3] - 2026-12-23
+
+### Removido
+- **Temporizador de PCR**: aba e componente removidos a pedido — não será usado por enquanto. Todo o resto (Escores, Calculadoras, base 313/83/36) continua igual.
+
 ## [1.7.2] - 2026-12-23
 
 ### Removido

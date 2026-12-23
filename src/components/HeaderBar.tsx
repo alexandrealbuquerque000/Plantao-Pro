@@ -111,10 +111,10 @@ export const HeaderBar: React.FC<HeaderBarProps> = ({
           >
             Exames
           </button>
-          {(['pcr', 'scores', 'calculators'] as const).map((tab) => (
+          {(['scores', 'calculators'] as const).map((tab) => (
             <button key={tab} type="button" id={`nav-tab-${tab}`} onClick={() => onSwitchTab(tab)}
               className={`px-2 py-1.5 rounded-xl text-[11px] xl:text-xs transition-all whitespace-nowrap shrink-0 ${activeTab === tab ? 'font-extrabold bg-brand-600 text-white shadow-sm' : 'font-bold text-slate-600 dark:text-slate-400 hover:bg-clinical-subtle dark:hover:bg-clinical-darkBg'}`}>
-              {tab === 'pcr' ? 'PCR' : tab === 'scores' ? 'Escores' : 'Calculadoras'}
+              {tab === 'scores' ? 'Escores' : 'Calculadoras'}
             </button>
           ))}
           {/* Peso do paciente */}
@@ -242,10 +242,10 @@ export const HeaderBar: React.FC<HeaderBarProps> = ({
         >
           Exames
         </button>
-        {(['pcr', 'scores', 'calculators'] as const).map((tab) => (
+        {(['scores', 'calculators'] as const).map((tab) => (
           <button key={tab} type="button" id={`mob-tab-${tab}`} onClick={() => onSwitchTab(tab)}
             className={`flex-1 py-1.5 px-1.5 rounded-xl text-[11px] sm:text-xs text-center transition whitespace-nowrap ${activeTab === tab ? 'font-extrabold bg-brand-600 text-white' : 'font-bold bg-clinical-subtle dark:bg-clinical-darkBg text-slate-600 dark:text-slate-400'}`}>
-            {tab === 'pcr' ? 'PCR' : tab === 'scores' ? 'Escores' : 'Calculadoras'}
+            {tab === 'scores' ? 'Escores' : 'Calculadoras'}
           </button>
         ))}
       </div>

@@ -14,8 +14,7 @@ import { ProtocolModal } from './components/ProtocolModal';
 import { SearchAndFilters } from './components/SearchAndFilters';
 import { SmartToast } from './components/SmartToast';
 import { useFavorites, type FavoriteKind } from './utils/favorites';
-// Áreas novas sob demanda (PCR, escores e calculadoras ampliadas).
-const PcrTimerView = lazy(() => import('./components/PcrTimerView').then((m) => ({ default: m.PcrTimerView })));
+// Áreas sob demanda (escores e calculadoras ampliadas).
 const ScoresView = lazy(() => import('./components/ScoresView').then((m) => ({ default: m.ScoresView })));
 const CalculatorsView = lazy(() => import('./components/CalculatorsView').then((m) => ({ default: m.CalculatorsView })));
 import { SusPrintSheet } from './components/SusPrintSheet';
@@ -504,9 +503,9 @@ export default function App() {
         />
 
         <main className="flex-1 max-w-6xl w-full mx-auto px-4 pt-6 pb-28">
-          {activeTab === 'pcr' || activeTab === 'scores' || activeTab === 'calculators' ? (
+          {activeTab === 'scores' || activeTab === 'calculators' ? (
             <Suspense fallback={<p className="text-sm text-slate-500">Carregando…</p>}>
-              {activeTab === 'pcr' ? <PcrTimerView /> : activeTab === 'scores' ? <ScoresView /> : <CalculatorsView patientWeight={patientWeight} onUpdateClCr={setCurrentClCr} initialTab={calcInitialTab} />}
+              {activeTab === 'scores' ? <ScoresView /> : <CalculatorsView patientWeight={patientWeight} onUpdateClCr={setCurrentClCr} initialTab={calcInitialTab} />}
             </Suspense>
           ) : activeTab === 'labs' ? (
             <Suspense fallback={<p className="text-sm text-slate-500">Carregando Exames…</p>}>

@@ -25,6 +25,7 @@ import {
   type InfusionDoseUnit,
 } from '../utils/calculators';
 import { calcCockcroftGault, calcHollidayAndDengue } from '../utils/clinicalLogic';
+import { analisarGasometria, GASOMETRIA_FONTE } from '../utils/gasometria';
 
 // ============================================================================
 // Calculadoras clínicas — tela única (aba principal, ao lado dos Escores).
@@ -708,6 +709,115 @@ const BodySection: React.FC = () => {
 };
 
 // ---------------------------------------------------------------------------
+// Gasometria arterial: distúrbio, compensação, ânion gap/delta, oxigenação
+// ---------------------------------------------------------------------------
+const GasometriaSection: React.FC = () => {
+  const [ph, setPh] = useState(7.32);
+  const [paco2, setPaco2] = useState(32);
+  const [hco3, setHco3] = useState(16);
+  const [sodio, setSodio] = useState(138);
+  const [cloro, setCloro] = useState(104);
+  const [albumina, setAlbumina] = useState(NaN);
+  const [lactato, setLactato] = useState(NaN);
+  const [pao2, setPao2] = useState(NaN);
+  const [fio2, setFio2] = useState(NaN);
+  const [idade, setIdade] = useState(NaN);
+  const r = useMemo(
+    () =>
+      analisarGasometria({
+        ph, paco2, hco3,
+        sodio: Number.isFinite(sodio) ? sodio : undefined,
+        cloro: Number.isFinite(cloro) ? cloro : undefined,
+        albumina: Number.isFinite(albumina) ? albumina : undefined,
+        lactato: Number.isFinite(lactato) ? lactato : undefined,
+        pao2: Number.isFinite(pao2) ? pao2 : undefined,
+        fio2: Number.isFinite(fio2) ? fio2 : undefined,
+        idade: Number.isFinite(idade) ? idade : undefined,
+      }),
+    [ph, paco2, hco3, sodio, cloro, albumina, lactato, pao2, fio2, idade]
+  );
+
+  return (
+    <Card
+      title="Gasometria arterial — análise completa"
+      subtitle="pH, PaCO2 e HCO3 obrigatórios; Na/Cl liberam ânion gap e delta, albumina corrige o gap, PaO2/FiO2 liberam P/F e gradiente A–a. Interpretação passo a passo, distúrbios mistos e conduta resumida."
+      source={GASOMETRIA_FONTE}
+    >
+      <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
+        <NumField label="pH" value={ph} onChange={setPh} step={0.01} />
+        <NumField label="PaCO2" value={paco2} onChange={setPaco2} unit="mmHg" />
+        <NumField label="HCO3" value={hco3} onChange={setHco3} unit="mEq/L" step={0.5} />
+        <NumField label="Sódio" value={sodio} onChange={setSodio} unit="mEq/L" />
+        <NumField label="Cloro" value={cloro} onChange={setCloro} unit="mEq/L" />
+        <NumField label="Albumina (opcional)" value={albumina} onChange={setAlbumina} unit="g/dL" step={0.1} />
+        <NumField label="Lactato (opcional)" value={lactato} onChange={setLactato} unit="mmol/L" step={0.1} />
+        <NumField label="PaO2 (opcional)" value={pao2} onChange={setPao2} unit="mmHg" />
+        <NumField label="FiO2 (opcional)" value={fio2} onChange={setFio2} unit="%" step={1} />
+        <NumField label="Idade (opcional)" value={idade} onChange={setIdade} unit="anos" />
+      </div>
+
+      {r.valido ? (
+        <>
+          <div className="mt-4 rounded-2xl bg-brand-50 p-4 dark:bg-clinical-darkBg">
+            <span className="text-lg font-extrabold text-slate-900 dark:text-white">
+              {r.disturbioPrimario}
+            </span>
+            {r.compensacao && (
+              <span className="mt-1 block text-sm text-slate-600 dark:text-slate-300">
+                {r.compensacao}{' '}
+                <strong className={r.compensacaoAdequada ? 'text-emerald-600 dark:text-emerald-400' : 'text-amber-600 dark:text-amber-400'}>
+                  {r.compensacaoAdequada ? 'Compensação adequada.' : 'Fora do esperado — distúrbio misto.'}
+                </strong>
+              </span>
+            )}
+            <span className="mt-2 flex flex-wrap gap-x-4 gap-y-1 text-sm font-bold text-slate-700 dark:text-slate-200">
+              {r.anionGapCorrigido !== null && <span>Ânion gap {fmt(r.anionGapCorrigido, 0)} mEq/L</span>}
+              {r.deltaRatio !== null && <span>Delta ratio {fmt(r.deltaRatio, 1)}</span>}
+              {r.relacaoPF !== null && <span>P/F {fmt(r.relacaoPF, 0)}</span>}
+              {r.gradienteAa !== null && <span>Gradiente A–a {fmt(r.gradienteAa, 0)} mmHg</span>}
+            </span>
+          </div>
+
+          <ol className="mt-4 space-y-1.5 text-sm text-slate-700 dark:text-slate-200">
+            {r.passos.map((passo) => (
+              <li key={passo} className="whitespace-pre-wrap">{passo}</li>
+            ))}
+          </ol>
+
+          {r.disturbiosMistos.length > 0 && (
+            <ul className="mt-3 space-y-1.5">
+              {r.disturbiosMistos.map((m) => (
+                <li key={m} className="flex gap-2 text-xs font-semibold text-amber-700 dark:text-amber-400">
+                  <AlertTriangle className="mt-0.5 h-3.5 w-3.5 shrink-0" />
+                  {m}
+                </li>
+              ))}
+            </ul>
+          )}
+
+          <div className="mt-4">
+            <h3 className="text-[11px] font-extrabold uppercase tracking-wide text-slate-500 dark:text-slate-400">
+              Conduta sugerida (resumida — ajustar ao caso)
+            </h3>
+            <ul className="mt-1.5 list-disc space-y-1 pl-5 text-sm text-slate-700 dark:text-slate-200">
+              {r.conduta.map((c) => (
+                <li key={c}>{c}</li>
+              ))}
+            </ul>
+          </div>
+
+          <ResultBox copyText={r.textoCopiavel}>
+            <pre className="whitespace-pre-wrap font-mono text-xs leading-relaxed">{r.textoCopiavel}</pre>
+          </ResultBox>
+        </>
+      ) : (
+        <ResultBox>{r.disturbioPrimario}</ResultBox>
+      )}
+    </Card>
+  );
+};
+
+// ---------------------------------------------------------------------------
 // Tela com abas
 // ---------------------------------------------------------------------------
 const TABS = [
@@ -715,6 +825,7 @@ const TABS = [
   { id: 'holliday', label: 'Holliday-Segar' },
   { id: 'pediatria', label: 'Dose pediátrica e gotejamento' },
   { id: 'eletrolitos', label: 'Eletrólitos e ácido-base' },
+  { id: 'gasometria', label: 'Gasometria arterial' },
   { id: 'obstetricia', label: 'IG e DPP' },
   { id: 'renal', label: 'ClCr renal' },
   { id: 'corpo', label: 'IMC, superfície corporal e PAM' },
@@ -771,6 +882,7 @@ export const CalculatorsView: React.FC<{
           </>
         )}
         {tab === 'eletrolitos' && <ElectrolytesSection />}
+        {tab === 'gasometria' && <GasometriaSection />}
         {tab === 'obstetricia' && <ObstetricsSection />}
         {tab === 'renal' && <RenalSection patientWeight={patientWeight} onUpdateClCr={onUpdateClCr} />}
         {tab === 'corpo' && <BodySection />}

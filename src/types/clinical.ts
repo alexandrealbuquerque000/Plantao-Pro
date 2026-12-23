@@ -88,7 +88,7 @@ export interface PadItem {
   orientations?: string;
 }
 
-export type AppTab = 'medications' | 'protocols' | 'evolutions' | 'labs' | 'pcr' | 'scores' | 'calculators';
+export type AppTab = 'medications' | 'protocols' | 'evolutions' | 'labs' | 'scores' | 'calculators';
 
 
 
