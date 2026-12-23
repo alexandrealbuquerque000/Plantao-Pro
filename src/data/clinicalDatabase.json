@@ -334,7 +334,7 @@
       "regimens": [
         {
           "condition": "Anafilaxia (1ª Linha Absoluta — IM)",
-          "dose": "Adultos: 0,5 mL (0,5 mg) puro via IM no músculo vasto lateral da coxa (repetir 5–15 min até 2x). Crianças: 0,01 mg/kg (máx 0,3 mg) IM.",
+          "dose": "Adultos: 0,5 mL (0,5 mg) puro via IM no músculo vasto lateral da coxa (repetir a cada 5–15 min conforme resposta, sem teto de doses; refratária: infusão IV + UTI). Crianças: 0,01 mg/kg (máx 0,3 mg) IM.",
           "protocolId": "prot-anafilaxia",
           "preset": {
             "presentation": "Ampola 1 mg/mL (1:1000) com 1 mL",
@@ -3030,7 +3030,7 @@
           "USO SUBCUTÂNEO"
         ],
         "doses": [
-          "Bolus 0,1 UI/kg + BIC 0,1 UI/kg/h (CAD)",
+          "BIC 0,1 UI/kg/h (CAD, sem bolus rotineiro)",
           "10 UI + Glicose 50% 100 mL + AD 100 mL (Polarizante)",
           "Esquema conforme HGT"
         ],
@@ -3054,12 +3054,12 @@
       "regimens": [
         {
           "condition": "Cetoacidose Diabética (CAD) — BIC (Somente se K+ ≥ 3,3)",
-          "dose": "BIC 0,1 UI/kg/h (sem bolus rotineiro; bolus só se atraso da infusão). Não iniciar se K+ < 3,3 (repor K+ e só então insulina); entre 3,3–5,2 repor K+ junto mEq/L — repor potássio antes.",
+          "dose": "BIC 0,1 UI/kg/h (sem bolus rotineiro; bolus só se atraso da infusão). Não iniciar se K+ < 3,3 (repor K+ e só então insulina); entre 3,3–5,2 adicionar 20–30 mEq de KCl por litro de soro junto à insulina.",
           "protocolId": "prot-cad",
           "preset": {
             "presentation": "Frasco-ampola 100 UI/mL",
             "route": "USO INTRAVENOSO",
-            "dose": "Bolus 0,1 UI/kg + BIC 0,1 UI/kg/h (CAD)",
+            "dose": "BIC 0,1 UI/kg/h (CAD, sem bolus rotineiro)",
             "frequency": "Infusão Contínua (BIC — HGT 1/1h)",
             "duration": "Até resolução da CAD",
             "quantity": "01 FRASCO",
@@ -3819,14 +3819,14 @@
           "08 AMPOLAS"
         ],
         "instructions": [
-          "Aplicar 10 UI (02 amp) IM no vasto lateral da coxa após desprendimento fetal.",
+          "Aplicar 10 UI (02 amp) IM no vasto lateral da coxa logo após o nascimento.",
           "Diluir 20 a 40 UI em 500 mL SF 0,9% e infundir IV a 125–250 mL/h."
         ]
       },
       "regimens": [
         {
           "condition": "Profilaxia de Hemorragia Pós-Parto (Manejo Ativo 3º Período)",
-          "dose": "10 UI (02 ampolas) IM no músculo vasto lateral da coxa imediatamente após desprendimento.",
+          "dose": "10 UI (02 ampolas) IM no músculo vasto lateral da coxa imediatamente após o nascimento.",
           "protocolId": "prot-alta-parto-normal",
           "preset": {
             "presentation": "Ampola 5 UI/mL (1 mL)",
@@ -3835,7 +3835,7 @@
             "frequency": "Dose única IM imediata",
             "duration": "Dose única",
             "quantity": "02 AMPOLAS",
-            "instruction": "Aplicar 10 UI (02 amp) IM no vasto lateral da coxa após desprendimento fetal."
+            "instruction": "Aplicar 10 UI (02 amp) IM no vasto lateral da coxa logo após o nascimento."
           }
         },
         {
@@ -5264,7 +5264,7 @@
           "dose": "2 g IV 8/8–12/12h conforme foco e função renal, guiado por cultura/antibiograma local."
         }
       ],
-      "reference": "IDSA, febrile neutropenia; antibiograma local [CONFERIR]"
+      "reference": "IDSA, febrile neutropenia; antibiograma local"
     },
     {
       "id": "med-claritromicina",
@@ -5530,13 +5530,6 @@
           "route": "USO ORAL",
           "name": "Amoxicilina + Clavulanato 875/125mg — 14 COMPRIMIDOS",
           "posology": "Tomar 01 comprimido VO de 12/12 horas por 5 a 7 dias (associar ao Macrolídeo abaixo)."
-        },
-        {
-          "core": true,
-          "role": "Comorbidades (Associar Macrolídeo)",
-          "route": "USO ORAL",
-          "name": "Azitromicina 500mg — 05 COMPRIMIDOS",
-          "posology": "Tomar 01 comprimido (500 mg) VO 1x/dia por 5 dias."
         },
         {
           "core": false,
@@ -6045,14 +6038,14 @@
           "core": false,
           "role": "Grupo C (Sinais de Alarme — IV)",
           "route": "USO INTRAVENOSO",
-          "name": "Soro Fisiológico 0,9% — 2000 mL",
+          "name": "Soro Fisiológico 0,9% — Grupo C (sinais de alarme)",
           "posology": "Grupo C: 10 mL/kg IV na 1ª hora + 10 mL/kg na 2ª hora, com reavaliação horária e hematócrito em 2 h."
         },
         {
           "core": false,
           "role": "Grupo D (Choque — IV Rápido)",
           "route": "USO INTRAVENOSO",
-          "name": "Soro Fisiológico 0,9% — 2000 mL",
+          "name": "Soro Fisiológico 0,9% — Grupo D (choque)",
           "posology": "20 mL/kg IV em até 20 minutos (repetir até 3x)."
         }
       ],

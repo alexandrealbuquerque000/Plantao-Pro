@@ -1,7 +1,7 @@
 {
   "name": "plantao-pro",
   "private": true,
-  "version": "1.5.0",
+  "version": "1.5.1",
   "type": "module",
   "scripts": {
     "dev": "tsx server.ts",
@@ -35,7 +35,7 @@
     "typescript": "^7.0.2",
     "@types/express": "^4.17.21"
   },
-  "description": "Guia clínico e receituário rápido para plantão, sem login e com dados locais no navegador.",
+  "description": "Guia cl\u00ednico e receitu\u00e1rio r\u00e1pido para plant\u00e3o, sem login e com dados locais no navegador.",
   "homepage": "https://alexandrealbuquerque000.github.io/Plantao-Pro/",
   "license": "MIT"
 }

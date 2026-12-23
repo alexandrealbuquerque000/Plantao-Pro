@@ -2,6 +2,12 @@
 
 Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/); versionamento semântico.
 
+## [1.5.1] - 2026-12-22
+
+### Corrigido
+- **Guia Master reorganizado**: sumário clicável, tabelas de acesso rápido por área, protocolos em formato de prescrição pronta para copiar, tabela de medicações com alerta de gestação e modelos em bloco copiável; lista de erros e marcações de pendência removidas do texto de uso.
+- **Base clínica**: item duplicado de azitromicina na PAC ambulatorial removido; itens de hidratação da dengue nomeados por grupo (C/D); adrenalina IM na anafilaxia sem teto de doses; ocitocina profilática logo após o nascimento; reposição de potássio na CAD com dose explícita; insulina da CAD sem bolus rotineiro.
+
 ## [1.5.0] - 2026-12-22
 
 ### Adicionado
