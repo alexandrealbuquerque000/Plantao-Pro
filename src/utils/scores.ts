@@ -480,6 +480,41 @@ const wellsTvp: ScoreDefinition = {
   },
 };
 
+
+// ---------------------------------------------------------------------------
+// 5b. Wells para TEP (migrado do modal antigo de calculadoras)
+// ---------------------------------------------------------------------------
+const wellsTepFields: ScoreField[] = [
+  chk('sinaisTvp', 'Sinais clínicos de TVP', 3),
+  chk('tepProvavel', 'TEP é o diagnóstico mais provável', 3),
+  chk('fc', 'Frequência cardíaca > 100 bpm', 1.5),
+  chk('imobilizacao', 'Imobilização ≥ 3 dias ou cirurgia nas últimas 4 semanas', 1.5),
+  chk('previo', 'TVP ou TEP prévio', 1.5),
+  chk('hemoptise', 'Hemoptise', 1),
+  chk('cancer', 'Neoplasia ativa', 1),
+];
+
+const wellsTep: ScoreDefinition = {
+  id: 'wells-tep',
+  name: 'Wells — probabilidade de TEP',
+  category: 'Tromboembolismo',
+  description: 'Probabilidade pré-teste de tromboembolismo pulmonar (modelo de dois níveis).',
+  source: 'Wells PS et al. Thromb Haemost. 2000;83:416-420.',
+  fields: wellsTepFields,
+  compute: (v) => {
+    const total = sumFields(wellsTepFields, v);
+    return {
+      score: total,
+      scoreLabel: `${fmtPt(total, total % 1 ? 1 : 0)} pontos`,
+      interpretation:
+        total > 4
+          ? 'TEP provável (> 4) — angiotomografia de tórax'
+          : 'TEP improvável (≤ 4) — D-dímero pode ajudar a excluir',
+      detail: 'Modelo de três níveis: < 2 baixa, 2–6 intermediária, > 6 alta probabilidade.',
+    };
+  },
+};
+
 // ---------------------------------------------------------------------------
 // 6. Genebra revisado (TEP)
 // ---------------------------------------------------------------------------
@@ -1216,6 +1251,7 @@ export const SCORE_DEFINITIONS: ScoreDefinition[] = [
   sofa,
   curb65,
   wellsTvp,
+  wellsTep,
   genebra,
   cha2ds2vasc,
   hasBled,

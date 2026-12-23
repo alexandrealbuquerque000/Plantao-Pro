@@ -23,8 +23,8 @@ function compute(id: string, overrides: ScoreValues = {}) {
   return d.compute({ ...defaultScoreValues(d), ...overrides });
 }
 
-test('catálogo tem os 21 escores pedidos, todos com fonte', () => {
-  assert.equal(SCORE_DEFINITIONS.length, 21);
+test('catálogo tem os 22 escores (21 + Wells TEP migrado do modal), todos com fonte', () => {
+  assert.equal(SCORE_DEFINITIONS.length, 22);
   for (const d of SCORE_DEFINITIONS) {
     assert.ok(d.source.length > 10, `${d.id} sem fonte`);
     assert.ok(d.fields.length > 0, `${d.id} sem componentes`);
@@ -34,7 +34,7 @@ test('catálogo tem os 21 escores pedidos, todos com fonte', () => {
 test('busca encontra escore sem acento e por categoria', () => {
   assert.ok(searchScores('glasgow').some((d) => d.id === 'glasgow'));
   assert.ok(searchScores('geriatria').length >= 3);
-  assert.equal(searchScores('').length, 21);
+  assert.equal(searchScores('').length, 22);
 });
 
 test('Glasgow: padrão 15 e grave ≤ 8', () => {
@@ -152,4 +152,11 @@ test('texto copiável traz componentes, resultado e interpretação', () => {
   assert.match(texto, /CURB-65/);
   assert.match(texto, /Confusão mental nova \(\+1\)/);
   assert.match(texto, /Interpretação:/);
+});
+
+test('Wells TEP: > 4 provável, ≤ 4 improvável', () => {
+  assert.equal(compute('wells-tep').score, 0);
+  const provavel = compute('wells-tep', { sinaisTvp: true, tepProvavel: true });
+  assert.equal(provavel.score, 6);
+  assert.match(provavel.interpretation, /provável/);
 });

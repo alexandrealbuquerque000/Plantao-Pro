@@ -1,5 +1,4 @@
 import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { CalculatorsModal } from './components/CalculatorsModal';
 import { EvolutionCard } from './components/EvolutionCard';
 import { FloatingRecipeBar } from './components/FloatingRecipeBar';
 import { HeaderBar } from './components/HeaderBar';
@@ -15,7 +14,6 @@ import { ProtocolModal } from './components/ProtocolModal';
 import { SearchAndFilters } from './components/SearchAndFilters';
 import { SmartToast } from './components/SmartToast';
 import { CopyPreviewModal } from './components/CopyPreviewModal';
-import { QuickCalculatorsFab } from './components/QuickCalculatorsFab';
 import { useFavorites, useSelection, type FavoriteKind } from './utils/favorites';
 // Áreas novas sob demanda (PCR, escores e calculadoras ampliadas).
 const PcrTimerView = lazy(() => import('./components/PcrTimerView').then((m) => ({ default: m.PcrTimerView })));
@@ -27,7 +25,6 @@ import { SusPrintSheet } from './components/SusPrintSheet';
 import { INITIAL_CLINICAL_DATABASE } from './data/clinicalDatabase';
 import type {
   AppTab,
-  CalculatorTab,
   Medication,
   PadItem,
   Protocol,
@@ -99,8 +96,8 @@ export default function App() {
   const [prescriberMedId, setPrescriberMedId] = useState<string | null>(null);
   const [protocolModalId, setProtocolModalId] = useState<string | null>(null);
   const [isPranchetaOpen, setIsPranchetaOpen] = useState<boolean>(false);
-  const [isCalcOpen, setIsCalcOpen] = useState<boolean>(false);
-  const [calcInitialTab, setCalcInitialTab] = useState<CalculatorTab>('ob');
+  // Aba inicial da tela de Calculadoras (atalho renal abre direto no ClCr).
+  const [calcInitialTab, setCalcInitialTab] = useState<'infusao' | 'renal'>('infusao');
 
   const [printText, setPrintText] = useState<string>('');
   const [onlyFavorites, setOnlyFavorites] = useState<boolean>(false);
@@ -169,8 +166,6 @@ export default function App() {
           setPrescriberMedId(null);
         } else if (protocolModalId) {
           setProtocolModalId(null);
-        } else if (isCalcOpen) {
-          setIsCalcOpen(false);
         } else if (isPranchetaOpen) {
           setIsPranchetaOpen(false);
         }
@@ -179,7 +174,7 @@ export default function App() {
 
     window.addEventListener('keydown', handleKeyDown);
     return () => window.removeEventListener('keydown', handleKeyDown);
-  }, [prescriberMedId, protocolModalId, isCalcOpen, isPranchetaOpen]);
+  }, [prescriberMedId, protocolModalId, isPranchetaOpen]);
 
   const showToast = useCallback(
     (title: string, subtitle: string, copiedText = '', techNote = '') => {
@@ -529,10 +524,6 @@ export default function App() {
           }}
           patientWeight={patientWeight}
           onWeightChange={setPatientWeight}
-          onOpenCalculators={() => {
-            setCalcInitialTab('ob');
-            setIsCalcOpen(true);
-          }}
           padCount={activePad.length}
           onOpenPrancheta={() => setIsPranchetaOpen(true)}
           onCopyPrancheta={handleCopyFullPrancheta}
@@ -543,7 +534,7 @@ export default function App() {
         <main className="flex-1 max-w-6xl w-full mx-auto px-4 pt-6 pb-28">
           {activeTab === 'pcr' || activeTab === 'scores' || activeTab === 'calculators' ? (
             <Suspense fallback={<p className="text-sm text-slate-500">Carregando…</p>}>
-              {activeTab === 'pcr' ? <PcrTimerView /> : activeTab === 'scores' ? <ScoresView /> : <CalculatorsView />}
+              {activeTab === 'pcr' ? <PcrTimerView /> : activeTab === 'scores' ? <ScoresView /> : <CalculatorsView patientWeight={patientWeight} onUpdateClCr={setCurrentClCr} initialTab={calcInitialTab} />}
             </Suspense>
           ) : activeTab === 'labs' ? (
             <Suspense fallback={<p className="text-sm text-slate-500">Carregando Exames…</p>}>
@@ -568,7 +559,7 @@ export default function App() {
                 currentClCr={currentClCr}
                 onOpenRenalCalc={() => {
                   setCalcInitialTab('renal');
-                  setIsCalcOpen(true);
+                  setActiveTab('calculators');
                 }}
                 searchInputRef={searchInputRef}
               />
@@ -728,26 +719,7 @@ export default function App() {
           onPrintSus={handlePrintSus}
         />
 
-        <CalculatorsModal
-          isOpen={isCalcOpen}
-          initialTab={calcInitialTab}
-          patientWeight={patientWeight}
-          onClose={() => setIsCalcOpen(false)}
-          onUpdateClCr={setCurrentClCr}
-          onOpenProtocol={(protId) => {
-            setIsCalcOpen(false);
-            setProtocolModalId(protId);
-          }}
-          onCopyObText={(text) => {
-            copyTextToClipboard(text);
-            showToast('IG & DPP copiados!', 'Dados obstétricos prontos para evolução', text);
-          }}
-        />
 
-        <QuickCalculatorsFab
-          className={activePad.length ? 'fixed bottom-24 right-4 sm:right-6 z-40 no-print' : undefined}
-          onOpenCalculator={() => setActiveTab('calculators')}
-        />
         <CopyPreviewModal
           open={!!copyPreview}
           title={copyPreview?.title || ''}

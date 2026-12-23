@@ -90,15 +90,7 @@ export interface PadItem {
 
 export type AppTab = 'medications' | 'protocols' | 'evolutions' | 'labs' | 'pcr' | 'scores' | 'calculators';
 
-export type CalculatorTab =
-  | 'ob'
-  | 'renal'
-  | 'curb'
-  | 'chad'
-  | 'wells'
-  | 'neuro'
-  | 'sodium'
-  | 'ped';
+
 
 export interface SafetyBadge {
   label: string;

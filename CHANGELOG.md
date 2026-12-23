@@ -2,6 +2,14 @@
 
 Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/); versionamento semântico.
 
+## [1.7.1] - 2026-12-23
+
+### Removido
+- **Calculadoras duplicadas**: saíram o botão flutuante de calculadoras rápidas e o botão ao lado do peso que abria o modal antigo. Calculadora agora é só a aba principal, ao lado dos Escores.
+
+### Alterado
+- **Tudo consolidado na aba Calculadoras/Escores**: o que só existia no modal antigo foi migrado — ClCr (Cockcroft-Gault) sincronizado com os alertas renais virou aba própria nas Calculadoras (atalho renal dos filtros abre direto nela), hidratação da dengue entrou junto ao Holliday-Segar e Wells para TEP entrou nos Escores (22 no total). Nenhuma calculadora foi perdida.
+
 ## [1.7.0] - 2026-12-23
 
 ### Adicionado

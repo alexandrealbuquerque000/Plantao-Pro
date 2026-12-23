@@ -1,6 +1,5 @@
 import React from 'react';
 import {
-  Calculator,
   ClipboardList,
   Copy,
   Moon,
@@ -16,7 +15,6 @@ interface HeaderBarProps {
   counts: { meds: number; prots: number; evos: number };
   patientWeight: number;
   onWeightChange: (weight: number) => void;
-  onOpenCalculators: () => void;
   padCount: number;
   onOpenPrancheta: () => void;
   onCopyPrancheta: () => void;
@@ -31,7 +29,6 @@ export const HeaderBar: React.FC<HeaderBarProps> = ({
   counts,
   patientWeight,
   onWeightChange,
-  onOpenCalculators,
   padCount,
   onOpenPrancheta,
   onCopyPrancheta,
@@ -153,19 +150,6 @@ export const HeaderBar: React.FC<HeaderBarProps> = ({
               kg
             </span>
           </div>
-
-          {/* Calculadoras */}
-          <button
-            type="button"
-            id="btn-calc-tools"
-            onClick={onOpenCalculators}
-            className="w-7 sm:w-auto h-8 sm:h-9 sm:px-2.5 rounded-xl bg-clinical-subtle hover:bg-slate-200/70 dark:bg-clinical-darkBg dark:hover:bg-clinical-darkElevated border border-clinical-border dark:border-clinical-darkBorder flex items-center justify-center gap-1.5 text-xs font-bold text-slate-700 dark:text-slate-200 transition whitespace-nowrap shrink-0"
-            title="Calculadoras Clínicas (IG/DPP DUM e 1º USG, ClCr, CURB-65, CHA2DS2-VASc, Wells, PAM, Sódio, Holliday)"
-            aria-label="Calculadoras Clínicas"
-          >
-            <Calculator className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-brand-600 dark:text-brand-400 shrink-0" />
-            <span className="hidden lg:inline">Calculadoras</span>
-          </button>
 
           {/* Receita / prancheta */}
           <div className="inline-flex items-center h-8 sm:h-9 rounded-xl bg-brand-600 text-white shadow-xs shrink-0">

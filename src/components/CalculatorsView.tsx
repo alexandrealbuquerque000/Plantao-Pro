@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import { AlertTriangle, Check, ClipboardCopy } from 'lucide-react';
 import { copyTextToClipboard } from '../utils/clipboard';
 import {
@@ -24,10 +24,13 @@ import {
   mlPerHourToDose,
   type InfusionDoseUnit,
 } from '../utils/calculators';
+import { calcCockcroftGault, calcHollidayAndDengue } from '../utils/clinicalLogic';
 
 // ============================================================================
-// Calculadoras clínicas ampliadas (nova tela; o CalculatorsModal segue como
-// está). Cálculos puros em src/utils/calculators.ts, com fontes visíveis.
+// Calculadoras clínicas — tela única (aba principal, ao lado dos Escores).
+// Absorveu o modal antigo e o botão flutuante: ClCr sincronizado com os
+// alertas renais e hidratação da dengue vieram de lá. Cálculos puros em
+// src/utils/calculators.ts e clinicalLogic.ts, com fontes visíveis.
 // ============================================================================
 
 const inputCls =
@@ -359,6 +362,71 @@ const HollidaySection: React.FC = () => {
   );
 };
 
+
+// Hidratação da dengue (migrada do modal antigo), pelo peso do cabeçalho.
+const DengueSection: React.FC<{ patientWeight: number }> = ({ patientWeight }) => {
+  const [peso, setPeso] = useState(patientWeight || 70);
+  useEffect(() => { if (patientWeight > 0) setPeso(patientWeight); }, [patientWeight]);
+  const r = calcHollidayAndDengue(peso || 0);
+  return (
+    <Card
+      title="Hidratação na dengue"
+      subtitle="Volumes por grupo, a partir do peso (sincronizado com o peso do cabeçalho)."
+      source="Ministério da Saúde. Dengue: diagnóstico e manejo clínico — adulto e criança (protocolo vigente)."
+    >
+      <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+        <NumField label="Peso" value={peso} onChange={setPeso} unit="kg" step={0.5} />
+      </div>
+      <ResultBox
+        copyText={`Dengue (${fmt(peso, 0)} kg): Grupos A/B 60 mL/kg/dia = ${fmt(r.dengueABTotal, 0)} mL/dia (${fmt(r.dengueABSro, 0)} mL SRO + ${fmt(r.dengueABLiquids, 0)} mL líquidos); Grupo C 10 mL/kg na 1ª h = ${fmt(r.dengueC, 0)} mL IV; Grupo D 20 mL/kg em 20 min = ${fmt(r.dengueD, 0)} mL IV.`}
+      >
+        <span className="block">Grupos A/B (60 mL/kg/dia): <strong className="text-slate-900 dark:text-white">{fmt(r.dengueABTotal, 0)} mL/dia</strong> ({fmt(r.dengueABSro, 0)} mL SRO + {fmt(r.dengueABLiquids, 0)} mL líquidos)</span>
+        <span className="block">Grupo C (10 mL/kg na 1ª hora): <strong className="text-slate-900 dark:text-white">{fmt(r.dengueC, 0)} mL IV</strong></span>
+        <span className="block">Grupo D (20 mL/kg em 20 min): <strong className="text-slate-900 dark:text-white">{fmt(r.dengueD, 0)} mL IV</strong></span>
+      </ResultBox>
+    </Card>
+  );
+};
+
+// Clearance de creatinina (migrado do modal antigo): sincroniza o ClCr com
+// os alertas de ajuste renal das medicações e da prancheta.
+const RenalSection: React.FC<{
+  patientWeight: number;
+  onUpdateClCr: (clcr: number) => void;
+}> = ({ patientWeight, onUpdateClCr }) => {
+  const [idade, setIdade] = useState(60);
+  const [peso, setPeso] = useState(patientWeight || 70);
+  const [creatinina, setCreatinina] = useState(1.2);
+  const [sexo, setSexo] = useState(1);
+  useEffect(() => { if (patientWeight > 0) setPeso(patientWeight); }, [patientWeight]);
+  const r = calcCockcroftGault(idade, peso, creatinina, sexo);
+  useEffect(() => { onUpdateClCr(r.clcr); }, [r.clcr, onUpdateClCr]);
+  return (
+    <Card
+      title="Clearance de creatinina (Cockcroft-Gault)"
+      subtitle="O resultado alimenta os alertas de ajuste renal das medicações e da prancheta."
+      source="Cockcroft DW, Gault MH. Nephron. 1976;16:31-41."
+    >
+      <div className="grid grid-cols-2 gap-3 lg:grid-cols-4">
+        <NumField label="Idade" value={idade} onChange={setIdade} unit="anos" />
+        <NumField label="Peso" value={peso} onChange={setPeso} unit="kg" step={0.5} />
+        <NumField label="Creatinina" value={creatinina} onChange={setCreatinina} unit="mg/dL" step={0.1} />
+        <label className="block">
+          <span className="mb-1 block text-[11px] font-extrabold uppercase tracking-wide text-slate-500 dark:text-slate-400">Sexo</span>
+          <select className={inputCls} value={sexo} onChange={(e) => setSexo(Number(e.target.value))}>
+            <option value={1}>Masculino</option>
+            <option value={0.85}>Feminino (×0,85)</option>
+          </select>
+        </label>
+      </div>
+      <ResultBox copyText={`ClCr estimado (Cockcroft-Gault): ${fmt(r.clcr, 0)} mL/min ${r.statusLabel}`}>
+        <span className="text-xl font-extrabold text-slate-900 dark:text-white">{fmt(r.clcr, 0)} mL/min</span>{' '}
+        {r.statusLabel}
+      </ResultBox>
+    </Card>
+  );
+};
+
 // ---------------------------------------------------------------------------
 // Eletrólitos e ácido-base
 // ---------------------------------------------------------------------------
@@ -648,13 +716,22 @@ const TABS = [
   { id: 'pediatria', label: 'Dose pediátrica e gotejamento' },
   { id: 'eletrolitos', label: 'Eletrólitos e ácido-base' },
   { id: 'obstetricia', label: 'IG e DPP' },
+  { id: 'renal', label: 'ClCr renal' },
   { id: 'corpo', label: 'IMC, superfície corporal e PAM' },
 ] as const;
 
 type TabId = (typeof TABS)[number]['id'];
 
-export const CalculatorsView: React.FC = () => {
-  const [tab, setTab] = useState<TabId>('infusao');
+export type CalculatorsTabId = TabId;
+
+export const CalculatorsView: React.FC<{
+  patientWeight: number;
+  onUpdateClCr: (clcr: number) => void;
+  /** Aba inicial (ex.: atalho renal dos filtros abre direto no ClCr). */
+  initialTab?: TabId;
+}> = ({ patientWeight, onUpdateClCr, initialTab = 'infusao' }) => {
+  const [tab, setTab] = useState<TabId>(initialTab);
+  useEffect(() => { setTab(initialTab); }, [initialTab]);
   return (
     <div className="mx-auto w-full max-w-6xl px-4 py-6">
       <header>
@@ -662,7 +739,7 @@ export const CalculatorsView: React.FC = () => {
           Calculadoras clínicas
         </h1>
         <p className="mt-1 text-[13px] text-slate-500 dark:text-slate-400">
-          Infusão, manutenção pediátrica com solução montada, eletrólitos e mais — resultado em
+          Infusão, manutenção pediátrica com solução montada, dengue, ClCr renal, eletrólitos e mais — resultado em
           tempo real, com fonte e texto copiável.
         </p>
       </header>
@@ -686,7 +763,7 @@ export const CalculatorsView: React.FC = () => {
 
       <div className="mt-5 space-y-5">
         {tab === 'infusao' && <InfusionSection />}
-        {tab === 'holliday' && <HollidaySection />}
+        {tab === 'holliday' && (<><HollidaySection /><DengueSection patientWeight={patientWeight} /></>)}
         {tab === 'pediatria' && (
           <>
             <PediatricDoseSection />
@@ -695,6 +772,7 @@ export const CalculatorsView: React.FC = () => {
         )}
         {tab === 'eletrolitos' && <ElectrolytesSection />}
         {tab === 'obstetricia' && <ObstetricsSection />}
+        {tab === 'renal' && <RenalSection patientWeight={patientWeight} onUpdateClCr={onUpdateClCr} />}
         {tab === 'corpo' && <BodySection />}
       </div>
     </div>
