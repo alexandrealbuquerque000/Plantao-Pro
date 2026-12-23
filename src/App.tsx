@@ -13,8 +13,7 @@ import { ProtocolCard } from './components/ProtocolCard';
 import { ProtocolModal } from './components/ProtocolModal';
 import { SearchAndFilters } from './components/SearchAndFilters';
 import { SmartToast } from './components/SmartToast';
-import { CopyPreviewModal } from './components/CopyPreviewModal';
-import { useFavorites, useSelection, type FavoriteKind } from './utils/favorites';
+import { useFavorites, type FavoriteKind } from './utils/favorites';
 // Áreas novas sob demanda (PCR, escores e calculadoras ampliadas).
 const PcrTimerView = lazy(() => import('./components/PcrTimerView').then((m) => ({ default: m.PcrTimerView })));
 const ScoresView = lazy(() => import('./components/ScoresView').then((m) => ({ default: m.ScoresView })));
@@ -101,9 +100,7 @@ export default function App() {
 
   const [printText, setPrintText] = useState<string>('');
   const [onlyFavorites, setOnlyFavorites] = useState<boolean>(false);
-  const [copyPreview, setCopyPreview] = useState<{ title: string; text: string } | null>(null);
   const favorites = useFavorites();
-  const selection = useSelection();
   const [toast, setToast] = useState<ToastData | null>(null);
 
   const searchInputRef = useRef<HTMLInputElement | null>(null);
@@ -466,7 +463,7 @@ export default function App() {
     [showToast]
   );
 
-  // Favorito (estrela) e seleção múltipla sobrepostos ao card, sem editar a base.
+  // Favorito (estrela) sobreposto ao card, sem editar a base.
   const cardActions = (kind: FavoriteKind, id: string) => (
     <div className="absolute top-14 right-2 z-10 flex gap-1 no-print">
       <button type="button" aria-label={favorites.isFavorite(kind, id) ? 'Desfavoritar' : 'Favoritar'}
@@ -475,33 +472,8 @@ export default function App() {
         className={`w-8 h-8 rounded-full border text-sm leading-none shadow-sm ${favorites.isFavorite(kind, id) ? 'bg-amber-400 border-amber-500 text-white' : 'bg-white/90 dark:bg-clinical-darkSurface border-clinical-border dark:border-clinical-darkBorder text-slate-400'}`}>
         ★
       </button>
-      <button type="button" aria-label={selection.isSelected(kind, id) ? 'Desmarcar' : 'Selecionar para copiar em lote'}
-        title="Selecionar para copiar em lote"
-        onClick={(e) => { e.stopPropagation(); selection.toggleSelected(kind, id); }}
-        className={`w-8 h-8 rounded-full border text-xs font-extrabold shadow-sm ${selection.isSelected(kind, id) ? 'bg-brand-600 border-brand-700 text-white' : 'bg-white/90 dark:bg-clinical-darkSurface border-clinical-border dark:border-clinical-darkBorder text-slate-400'}`}>
-        {selection.isSelected(kind, id) ? '✓' : '+'}
-      </button>
     </div>
   );
-
-  // Cópia em lote dos selecionados, com prévia editável antes de copiar.
-  const handleCopySelection = useCallback(() => {
-    const parts: string[] = [];
-    for (const ref of selection.selection) {
-      if (ref.kind === 'medication') {
-        const med = db.medications.find((m) => m.id === ref.id);
-        if (med) { const it = createQuickMedicationPadItem(med); parts.push(`${it.route}\n${it.name}\n${it.posology}`); }
-      } else if (ref.kind === 'protocol') {
-        const prot = db.protocols.find((x) => x.id === ref.id);
-        if (prot) parts.push(formatProtocolText(prot, prot.items.filter((i) => i.core).length ? prot.items.filter((i) => i.core) : prot.items));
-      } else {
-        const evo = db.evolutions.find((x) => x.id === ref.id);
-        if (evo) parts.push(evo.content);
-      }
-    }
-    if (!parts.length) { showToast('Nada selecionado', 'Marque itens com o botão + para copiar em lote.'); return; }
-    setCopyPreview({ title: `Copiar ${parts.length} itens selecionados`, text: parts.join('\n\n') });
-  }, [selection, db, showToast]);
 
   const activeItemCount =
     activeTab === 'medications'
@@ -569,18 +541,6 @@ export default function App() {
                   className={`px-3 py-1.5 rounded-xl text-xs font-bold border transition ${onlyFavorites ? 'bg-amber-400 border-amber-500 text-white' : 'bg-white dark:bg-clinical-darkSurface border-clinical-border dark:border-clinical-darkBorder text-slate-600 dark:text-slate-300'}`}>
                   ★ Favoritos
                 </button>
-                {selection.count > 0 && (
-                  <>
-                    <button type="button" onClick={handleCopySelection}
-                      className="px-3 py-1.5 rounded-xl text-xs font-extrabold bg-brand-600 hover:bg-brand-700 text-white transition">
-                      Copiar selecionados ({selection.count})
-                    </button>
-                    <button type="button" onClick={() => selection.clearSelection()}
-                      className="px-3 py-1.5 rounded-xl text-xs font-bold bg-white dark:bg-clinical-darkSurface border border-clinical-border dark:border-clinical-darkBorder text-slate-600 dark:text-slate-300">
-                      Limpar seleção
-                    </button>
-                  </>
-                )}
               </div>
 
               {activeItemCount === 0 ? (
@@ -720,13 +680,6 @@ export default function App() {
         />
 
 
-        <CopyPreviewModal
-          open={!!copyPreview}
-          title={copyPreview?.title || ''}
-          initialText={copyPreview?.text || ''}
-          onClose={() => setCopyPreview(null)}
-          onCopied={() => showToast('Seleção copiada!', 'Texto pronto para colar no prontuário')}
-        />
         <SmartToast toast={toast} onDismiss={() => setToast(null)} />
       </div>
 

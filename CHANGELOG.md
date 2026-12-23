@@ -2,6 +2,11 @@
 
 Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/); versionamento semântico.
 
+## [1.7.2] - 2026-12-23
+
+### Removido
+- **Seleção múltipla nos cards**: saíram o botãozinho "+" de seleção, "Copiar selecionados" e "Limpar seleção" — duplicavam o fluxo de adicionar à receita/prancheta, de onde já se copia tudo. Favoritos (★), adicionar à receita e cópia individual continuam iguais.
+
 ## [1.7.1] - 2026-12-23
 
 ### Removido

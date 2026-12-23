@@ -1,11 +1,11 @@
 import { useMemo, useSyncExternalStore } from 'react';
 
 /**
- * Favoritos e seleção múltipla locais do Plantão Pro.
+ * Favoritos locais do Plantão Pro.
  *
  * Somente IDs da base clínica oficial são guardados (medicação, protocolo
  * ou modelo de evolução) — nunca conteúdo clínico editado, nunca dado de
- * paciente. A base continua somente leitura: favoritar/selecionar não
+ * paciente. A base continua somente leitura: favoritar não
  * altera, importa nem exporta a base.
  *
  * Estado em memória é a fonte da verdade durante a sessão; o
@@ -25,7 +25,6 @@ export interface FavoriteRef {
 }
 
 export const FAVORITES_STORAGE_KEY = 'plantaopro_favorites_v1';
-export const SELECTION_STORAGE_KEY = 'plantaopro_selection_v1';
 
 const VALID_KINDS: ReadonlySet<string> = new Set([
   'medication',
@@ -110,7 +109,7 @@ function writeStorage(key: string, refs: readonly FavoriteRef[]): void {
 type Listener = () => void;
 
 /**
- * Loja mínima compartilhada (favoritos e seleção têm a mesma mecânica):
+ * Loja mínima de favoritos:
  * lista imutável substituída a cada mudança, assinantes avisados e
  * persistência leve. A referência do snapshot só muda quando o conteúdo
  * muda, como o `useSyncExternalStore` exige.
@@ -161,12 +160,6 @@ function createRefStore(storageKey: string) {
       replace([{ kind, id }, ...refs], true);
       return true;
     },
-    /** Adiciona no fim (ordem de seleção). Retorna se mudou. */
-    append(kind: FavoriteKind, id: string): boolean {
-      if (!id || this.has(kind, id)) return false;
-      replace([...refs, { kind, id }], true);
-      return true;
-    },
     remove(kind: FavoriteKind, id: string): boolean {
       const next = refs.filter(
         (ref) => !(ref.kind === kind && ref.id === id)
@@ -176,30 +169,13 @@ function createRefStore(storageKey: string) {
       return true;
     },
     /** Alterna e retorna o novo estado (true = presente). */
-    toggle(kind: FavoriteKind, id: string, append = false): boolean {
+    toggle(kind: FavoriteKind, id: string): boolean {
       if (this.has(kind, id)) {
         this.remove(kind, id);
         return false;
       }
-      if (append) this.append(kind, id);
-      else this.add(kind, id);
+      this.add(kind, id);
       return this.has(kind, id);
-    },
-    addMany(newRefs: readonly FavoriteRef[], append = false): void {
-      const fresh = newRefs.filter(
-        (ref) => ref.id && !this.has(ref.kind, ref.id)
-      );
-      if (fresh.length === 0) return;
-      // Sem duplicatas dentro do próprio lote.
-      const unique: FavoriteRef[] = [];
-      const seen = new Set<string>();
-      for (const ref of fresh) {
-        const key = favoriteKey(ref);
-        if (seen.has(key)) continue;
-        seen.add(key);
-        unique.push({ kind: ref.kind, id: ref.id });
-      }
-      replace(append ? [...refs, ...unique] : [...unique, ...refs], true);
     },
     clear(kind?: FavoriteKind): void {
       const next = kind ? refs.filter((ref) => ref.kind !== kind) : [];
@@ -219,7 +195,6 @@ function createRefStore(storageKey: string) {
 }
 
 const favoritesStore = createRefStore(FAVORITES_STORAGE_KEY);
-const selectionStore = createRefStore(SELECTION_STORAGE_KEY);
 
 // ---------------------------------------------------------------------------
 // Favoritos
@@ -294,94 +269,5 @@ export function useFavorites(): UseFavoritesResult {
       clearFavorites,
     }),
     [favorites]
-  );
-}
-
-// ---------------------------------------------------------------------------
-// Seleção múltipla (ex.: copiar vários itens de uma vez)
-// ---------------------------------------------------------------------------
-
-/** Snapshot atual (não mutar; muda de referência a cada alteração). */
-export function getSelectionSnapshot(): readonly FavoriteRef[] {
-  return selectionStore.getSnapshot();
-}
-
-export function subscribeSelection(listener: Listener): () => void {
-  return selectionStore.subscribe(listener);
-}
-
-/** Itens selecionados na ordem em que foram marcados. */
-export function listSelection(kind?: FavoriteKind): FavoriteRef[] {
-  return selectionStore.list(kind);
-}
-
-/** IDs selecionados de um tipo, na ordem de seleção. */
-export function selectionIds(kind: FavoriteKind): string[] {
-  return selectionStore.ids(kind);
-}
-
-export function selectionCount(kind?: FavoriteKind): number {
-  return selectionStore.list(kind).length;
-}
-
-export function isSelected(kind: FavoriteKind, id: string): boolean {
-  return selectionStore.has(kind, id);
-}
-
-/** Alterna a seleção; retorna true se o item ficou selecionado. */
-export function toggleSelected(kind: FavoriteKind, id: string): boolean {
-  // append: a ordem de marcação é a ordem natural da cópia em lote.
-  return selectionStore.toggle(kind, id, true);
-}
-
-export function setSelected(
-  kind: FavoriteKind,
-  id: string,
-  selected: boolean
-): void {
-  if (selected) selectionStore.append(kind, id);
-  else selectionStore.remove(kind, id);
-}
-
-/** Marca vários itens de uma vez, preservando a ordem recebida. */
-export function selectMany(refs: readonly FavoriteRef[]): void {
-  selectionStore.addMany(refs, true);
-}
-
-/** Limpa toda a seleção, ou só a de um tipo. */
-export function clearSelection(kind?: FavoriteKind): void {
-  selectionStore.clear(kind);
-}
-
-export interface UseSelectionResult {
-  selection: readonly FavoriteRef[];
-  count: number;
-  medicationIds: string[];
-  protocolIds: string[];
-  evolutionIds: string[];
-  isSelected: (kind: FavoriteKind, id: string) => boolean;
-  toggleSelected: (kind: FavoriteKind, id: string) => boolean;
-  clearSelection: (kind?: FavoriteKind) => void;
-}
-
-/** Hook reativo da seleção múltipla. */
-export function useSelection(): UseSelectionResult {
-  const selection = useSyncExternalStore(
-    subscribeSelection,
-    getSelectionSnapshot,
-    getSelectionSnapshot
-  );
-  return useMemo<UseSelectionResult>(
-    () => ({
-      selection,
-      count: selection.length,
-      medicationIds: selectionIds('medication'),
-      protocolIds: selectionIds('protocol'),
-      evolutionIds: selectionIds('evolution'),
-      isSelected,
-      toggleSelected,
-      clearSelection,
-    }),
-    [selection]
   );
 }
