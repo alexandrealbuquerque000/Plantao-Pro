@@ -930,6 +930,13 @@ function normalizeIncomingMedication(
       ? { weightRule: obj.weightRule.trim() }
       : {}),
     ...(builder ? { builder } : {}),
+    ...(typeof obj.pregnancyAlert === 'string' && obj.pregnancyAlert.trim()
+      ? { pregnancyAlert: obj.pregnancyAlert.trim() }
+      : {}),
+    reference:
+      typeof obj.reference === 'string' && obj.reference.trim().length >= 10
+        ? obj.reference.trim()
+        : 'Item importado sem referência — conferir em fonte oficial antes de prescrever.',
     regimens,
   };
 }
@@ -998,6 +1005,10 @@ function normalizeIncomingProtocol(
     conduct: typeof obj.conduct === 'string' ? obj.conduct.trim() : '',
     orientations:
       typeof obj.orientations === 'string' ? obj.orientations.trim() : '',
+    reference:
+      typeof obj.reference === 'string' && obj.reference.trim().length >= 10
+        ? obj.reference.trim()
+        : 'Item importado sem referência — conferir em fonte oficial antes de prescrever.',
   };
 }
 
@@ -1027,6 +1038,10 @@ function normalizeIncomingEvolution(
     title,
     tags: typeof obj.tags === 'string' ? obj.tags.trim() : normalizeStr(title),
     content,
+    reference:
+      typeof obj.reference === 'string' && obj.reference.trim().length >= 10
+        ? obj.reference.trim()
+        : 'Item importado sem referência — conferir em fonte oficial antes de prescrever.',
   };
 }
 

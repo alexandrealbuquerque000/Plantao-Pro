@@ -1,0 +1,1455 @@
+GUIA MASTER DE PLANTAO — MedMuse (versao enxuta p/ acesso rapido)
+Versao 2026.12.22 | 120 medicacoes, 56 protocolos, 15 modelos
+Completo e atualizado: https://alexandrealbuquerque000.github.io/Plantao-Pro/
+AVISO: apoio de plantao. Conferir dose/via/contraindicacao em fonte oficial e adaptar ao paciente (peso, rim, gestacao, alergia, protocolo local). Pagina publica para quem tem o link — sem dado de paciente.
+Regra GO: gestante sem dipirona oral de rotina; paracetamol e a 1a escolha.
+
+================ PROTOCOLOS ================
+
+----- EMERGENCIA / CLINICA -----
+
+## Pneumonia Adquirida na Comunidade (PAC) — Ambulatorial [CID J18.9] (Ambulatório / Alta (CURB-65 = 0 ou 1))
+- 1ª Linha (Previamente Hígido): Amoxicilina 500mg — 21 CÁPSULAS — Tomar 01 cápsula (500 mg) VO de 8/8 horas (ou 875 mg VO 12/12h) por 5 a 7 dias.
+- Opção Hígido (Atípicos): Azitromicina 500mg — 05 COMPRIMIDOS — Tomar 01 comprimido (500 mg) VO 1x/dia por 5 dias.
+- Comorbidades / ATB < 3m (Beta-lactâmico): Amoxicilina + Clavulanato 875/125mg — 14 COMPRIMIDOS — Tomar 01 comprimido VO de 12/12 horas por 5 a 7 dias (associar ao Macrolídeo abaixo).
+- Comorbidades (Associar Macrolídeo): Azitromicina 500mg — 05 COMPRIMIDOS — Tomar 01 comprimido (500 mg) VO 1x/dia por 5 dias.
+- Alergia a Beta-Lactâmicos: Levofloxacino 750mg — 05 COMPRIMIDOS — Tomar 01 comprimido (750 mg) VO 1x/dia por 5 dias (monoterapia).
+• Calcular CURB-65! Se CURB-65 = 0 ou 1 (sem hipoxemia SpO2 < 92% e sem derrame pleural complicado): tratamento ambulatorial.
+• Previamente hígido sem fatores de risco: Amoxicilina 500 mg 8/8h (ou 875 mg 12/12h) por 5–7 dias.
+• Comorbidades (DPOC, IC, DM, hepatopatia, etilismo) ou uso de ATB nos últimos 90 dias: Amox-Clav + Azitromicina OU Levofloxacino 750 mg/dia.
+Orientacoes: • Reavaliação médica obrigatória em 48 a 72 horas. • Retornar imediatamente ao PS se falta de ar, febre persistente > 72h, dor torácica ventilatório-dependente ou confusão mental.
+Ref: SBPT, Recomendações para o manejo da PAC (2018)
+
+## Pneumonia Adquirida na Comunidade (PAC) — Internação [CID J18.9] (Enfermaria / UTI (CURB-65 ≥ 2))
+- 1ª Linha Beta-Lactâmico IV: Ceftriaxona 1g — 14 AMPOLAS — 1 a 2 g IV 1x/dia por 7 dias (associar ao Macrolídeo abaixo).
+- 1ª Linha Macrolídeo IV/VO: Azitromicina 500mg — 05 FRASCOS/CP — 500 mg IV ou VO 1x/dia por 5 dias.
+- Opção Monoterapia (Enfermaria): Levofloxacino 750mg — 05 BOLSAS — 750 mg IV 1x/dia por 5 a 7 dias (não usar monoterapia se UTI).
+• CURB-65 = 2: Internação em Enfermaria. CURB-65 ≥ 3, choque séptico ou VMI: UTI.
+• Coletar 2 hemoculturas + gasometria + lactato + PCR.
+• PAC grave: considerar hidrocortisona 200 mg/dia precoce conforme protocolo (não na PAC não grave).
+Orientacoes: • Critérios para switch IV -> VO: afebril > 24h, FC ≤ 100 bpm, FR ≤ 24 irpm, PAS ≥ 90 mmHg e SpO2 ≥ 90% em AA.
+Ref: SBPT, PAC (2018); ATS/IDSA, PAC
+
+## Pneumonia Nosocomial e Associada à Ventilação (PAV) [CID J95.8] (UTI / Enfermaria)
+- Cobertura Anti-Pseudomonas: Piperacilina + Tazobactam 4,5g — 28 FRASCOS — 4,5 g + 100 mL SF 0,9% IV de 6/6 horas (ou infusão estendida 4h).
+- Se Fator de Risco MRSA: Vancomicina 1g — 14 FRASCOS — Associar 1 a 2 g (15–20 mg/kg) IV de 12/12 horas.
+• Coletar aspirado traqueal quantitativo / LBA + 2 hemoculturas antes do início do ATB.
+• Descalonar em 48–72h conforme culturas.
+Orientacoes: • Cabeceira elevada 30–45°, higiene oral com clorexidina, despertar diário.
+Ref: IDSA/ATS, pneumonia hospitalar/associada à ventilação (2016); ANVISA, prevenção de IRAS
+
+## Crise Asmática Aguda [CID J45.9] (Emergência + Alta)
+- 1ª Linha Broncodilatador: Fenoterol 5mg/mL (Berotec) — 01 FRASCO — 10 a 20 gotas + 3 a 5 mL SF 0,9% inalatório a cada 20 min na 1ª hora (3 ciclos).
+- 1ª Linha Anticolinérgico: Brometo de Ipratrópio 0,25mg/mL — 01 FRASCO — 40 gotas (0,5 mg) associadas ao beta-2-agonista em 3 a 5 mL SF 0,9% 20/20 min na 1ª hora.
+- 1ª Linha Corticoide: Prednisona 20mg — 10 COMPRIMIDOS — 40 a 60 mg (2 a 3 cp) VO 1x/dia pela manhã por 5 a 7 dias.
+- Alta (Resgate Spray): Salbutamol Spray (Aerolin) 100mcg — 01 FRASCO — Aplicar 2 a 4 jatos com espaçador de 4/4h ou 6/6h se falta de ar.
+- Refratária na 1ª Hora: Sulfato de Magnésio 10% — 02 AMPOLAS (2 g) — 2 g (20 mL MgSO4 10%) + 100 mL SF 0,9% IV em 20 minutos.
+• O2 para SatO2 93–95% + Fenoterol + Ipratrópio 20/20 min na 1ªh + Corticoide precoce.
+• Refratária após 1ªh: Sulfato de Magnésio 2 g IV em 20 min.
+Orientacoes: • Alta se Peak Flow > 60–70%, sem tiragem e SatO2 > 92% em AA. Prescrever Prednisona por 5–7 dias.
+Ref: GINA, Global Strategy for Asthma (edição vigente); MS, PCDT de Asma
+
+## Exacerbação Aguda de DPOC [CID J44.1] (Emergência + Alta)
+- 1ª Linha Broncodilatador: Fenoterol 5mg/mL + Brometo de Ipratrópio 0,25mg/mL — 10 a 20 gotas de Fenoterol + 20 a 40 gotas de Ipratrópio em 3–5 mL SF 0,9% a cada 20 min na 1ªh.
+- 1ª Linha Corticoide: Prednisona 20mg — 10 COMPRIMIDOS — 40 mg VO 1x/dia pela manhã por 5 dias.
+- ATB Ambulatorial: Azitromicina 500mg — 05 COMPRIMIDOS — 01 comprimido (500 mg) VO 1x/dia por 5 dias (ou Amoxicilina+Clavulanato 875/125 mg 12/12h 7d).
+• O2 baixo fluxo (1–3 L/min) com meta SatO2 88–92%.
+• VNI (BiPAP) precoce se acidose respiratória (pH < 7,35 e PaCO2 > 45 mmHg).
+Orientacoes: • Alta com corticoide e ATB oral por 5 dias e cessação do tabagismo.
+Ref: GOLD, Global Strategy for COPD (edição vigente)
+
+## Anafilaxia e Choque Anafilático [CID T78.2] (Emergência + Alta)
+- 1ª Linha IM Absoluta: Adrenalina 1mg/mL (1:1000) — 01 AMPOLA — Aplicar 0,5 mL (0,5 mg) puro via IM no vasto lateral da coxa. Repetir a cada 5–15 min se não houver melhora, sem teto de 2 doses; refratária pede infusão IV e UTI.
+- 1ª Linha Volume: Soro Fisiológico 0,9% — 1000 mL — Infundir até 30 mL/kg na primeira hora via IV.
+- NÃO Rotineiro: Prednisona 20mg — 10 COMPRIMIDOS — Corticoide NÃO é rotina nem previne reação bifásica; considerar só após estabilização, em asma/choque persistente.
+• Remoção imediata do alérgeno + decúbito dorsal com MMII elevados + O2 100%.
+• Adrenalina 0,5 mg IM no vasto lateral é a 1ª linha absoluta.
+• Anti-histamínico só para sintomas cutâneos; nunca atrasar a adrenalina IM.
+Orientacoes: • Observação mínima de 4 a 8h pelo risco de reação bifásica.
+Ref: WAO, Anaphylaxis Guidance (2020); ASBAI, guia prático de anafilaxia
+
+## Parada Cardiorrespiratória (PCR) — FV / TV sem Pulso [CID I46.9] (Sala Vermelha / UTI)
+- 1ª Linha (Após 2º Choque): Adrenalina 1mg/mL — 10 AMPOLAS — Administrar 1 mg IV em bolus puro (+ flush 20 mL SF 0,9%) a cada 3 a 5 minutos.
+- Antiarrítmico 1ª Escolha: Amiodarona 150mg/3mL — 03 AMPOLAS — 1º bolus (após 3º choque): 300 mg (2 ampolas) IV puro. 2º bolus (após 5º choque): 150 mg (1 ampola) IV.
+• Desfibrilação imediata (200J bifásico) + ciclos de 2 min de RCP de alta qualidade.
+• Pesquisar 5Hs e 5Ts.
+Orientacoes: • Pós-RCE: manter SatO2 92–98%, PAS ≥ 90 / PAM ≥ 65 mmHg, ECG 12 derivações imediato.
+Ref: SBC, Diretrizes de RCP e Cuidados Cardiovasculares de Emergência (2019); AHA, RCP
+
+## Síndrome Coronariana Aguda (SCA — IAM / Angina Instável) [CID I21.9] (Sala Vermelha / UTI)
+- 1ª Linha Antiagregação: Ácido Acetilsalicílico (AAS) 100mg — 03 COMPRIMIDOS — Tomar 03 comprimidos (300 mg) VO mastigados e engolidos imediatamente na admissão.
+- 1ª Linha Dupla Antiagregação: Clopidogrel 75mg — 04 A 08 COMPRIMIDOS — Angioplastia primária: 600 mg VO. Fibrinólise: 300 mg VO se ≤75 anos; se >75 anos, 75 mg sem dose de ataque. Manutenção: 75 mg/dia.
+- Estatina Alta Potência: Atorvastatina 80mg — 01 COMPRIMIDO — 80 mg VO na admissão e 1x/dia à noite.
+- Se Dor Isquêmica / HAS: Nitroglicerina (Tridil) 50mg/10mL (BIC) — 01 AMPOLA — 1 ampola + 240 mL SF 0,9% (200 mcg/mL). BIC a 5–10 mcg/min (1,5–3 mL/h). CI: IAM de VD, PAS < 90.
+- Dor Refratária ao Nitrato: Morfina 10mg/mL — 01 AMPOLA — 1 ampola + 9 mL AD (1 mg/mL). Administrar 2 a 4 mg IV lento se dor refratária.
+• ECG em até 10 min + monitorização contínua + acesso venoso.
+• IAM com Supra de ST: acionar Vaga Zero para angioplastia primária (< 120 min) ou trombólise (< 30 min).
+Orientacoes: • Transferência imediata para centro com hemodinâmica.
+Ref: SBC, SCA sem supra de ST (2021); ESC, Acute Coronary Syndromes (2023)
+
+## Edema Agudo de Pulmão (EAP) — Hipertensivo / Normotenso [CID I50.1] (Sala Vermelha / UTI)
+- 1ª Linha Diurético: Furosemida 20mg/2mL — 04 AMPOLAS — 0,5 a 1 mg/kg IV em bolus (40 a 80 mg IV).
+- 1ª Linha Vasodilatador: Nitroglicerina (Tridil) 50mg/10mL (BIC) — 01 AMPOLA — 1 ampola + 240 mL SF 0,9% (200 mcg/mL). Iniciar BIC a 10–20 mcg/min (3–6 mL/h) e titular 3/3 min.
+• Sentar paciente a 90° + VNI precoce (CPAP/BiPAP) + Nitroglicerina IV + Furosemida IV.
+Orientacoes: • UTI / Sala Vermelha.
+Ref: SBC, Diretriz Brasileira de Insuficiência Cardíaca (2018); ESC, Heart Failure (2021)
+
+## Taquiarritmias (TSVP e Fibrilação Atrial Aguda) [CID I47.1] (Sala Vermelha)
+- TSVP Estável (1ª Linha): Adenosina 6mg/2mL — 05 AMPOLAS — 1ª dose: 6 mg IV bolus ultra-rápido + flush 20 mL SF. Se não reverter em 1–2 min: 12 mg IV bolus.
+- FA Aguda / Controle Ritmo: Amiodarona 150mg/3mL — 07 AMPOLAS — Ataque: 150 mg + 100 mL SG 5% IV em 10 min. Manutenção: 900 mg + 250 mL SG 5% em 24h.
+• Avaliar os 5 Ds da instabilidade (Dor torácica, Dispneia, Diminuição da consciência, Desmaio/síncope, Diminuição da PA).
+• Se instável: Cardioversão Elétrica Sincronizada imediata (TSVP: 50–100J; FA: 120–200J).
+Orientacoes: • Monitorização eletrocardiográfica contínua.
+Ref: ESC, Fibrilação Atrial (2024); SBC, fibrilação atrial; AHA, ACLS (2020)
+
+## Bradiarritmias Sintomáticas / Instáveis [CID I44.2] (Sala Vermelha)
+- 1ª Linha Farmacológica: Atropina 0,5mg/mL — 06 AMPOLAS — 1 mg (2 ampolas) IV bolus a cada 3–5 min (máx 3 mg).
+- Refratária (Infusão Contínua): Adrenalina 1mg/mL (BIC) — 06 AMPOLAS — 6 mg + 94 mL SF 0,9% (60 mcg/mL). Infundir a 2 a 10 mcg/min (2 a 10 mL/h) + Marcapasso Transcutâneo.
+• BAVT ou Mobitz II instável: preparar Marcapasso Transcutâneo imediatamente enquanto realiza Atropina.
+Orientacoes: • Avaliação cardiológica urgente para marcapasso definitivo.
+Ref: ESC, Cardiac Pacing (2021); ACC/AHA/HRS, Bradycardia (2018)
+
+## Sepse e Choque Séptico (Pacote da 1ª Hora) [CID A41.9] (Sala Vermelha / UTI)
+- 1ª Hora Ressuscitação: Cristaloide Balanceado (Ringer Lactato) — 2000 mL — 30 mL/kg IV rápido nas primeiras 3 horas se hipotensão ou lactato ≥ 4 mmol/L.
+- 1ª Linha Vasopressor: Noradrenalina 4mg/4mL (BIC) — 04 AMPOLAS — BIC 0,05 a 2 mcg/kg/min para PAM ≥ 65 mmHg. Pode iniciar em veia periférica calibrosa — não esperar acesso central. Associar vasopressina 0,03 UI/min se dose de noradrenalina em escalada (~0,25–0,5 mcg/kg/min) — SSC 2021.
+- Choque Refratário (Corticoide): Hidrocortisona 100mg — 02 FRASCOS-AMPOLAS — 50 mg IV de 6/6 horas apenas no choque séptico com necessidade persistente de vasopressor.
+• Lactato + hemoculturas + ATB amplo espectro na 1ªh + cristaloide balanceado 30 mL/kg nas primeiras 3 h na hipoperfusão, com reavaliação frequente (individualizar em IC/DRC/obesidade).
+• Noradrenalina precoce, inclusive periférica, para PAM ≥ 65 mmHg.
+Orientacoes: • UTI imediata.
+Ref: Surviving Sepsis Campaign (2021); ILAS, protocolo de sepse
+
+## Trombose Venosa Profunda (TVP) e TEP Estável [CID I26.9] (Enfermaria / UTI)
+- Anticoagulação Plena: Enoxaparina Sódica (Clexane) — SERINGAS PRÉ-ENCHIDAS — 1 mg/kg SC de 12/12 horas (ajustar para 1 mg/kg 1x/dia se ClCr < 30 mL/min).
+• Aplicar Escore de Wells. Se TEP maciço com choque: Alteplase 100 mg IV em 2h.
+Orientacoes: • Iniciar anticoagulante oral (Rivaroxabana/Apixabana ou Varfarina) conforme plano.
+Ref: SBC, Diretriz de TEP (2022); ESC, Pulmonary Embolism (2019)
+
+## Cetoacidose Diabética (CAD) — Protocolo VIP [CID E10.1] (Sala Vermelha / UTI)
+- 1ª Hora Expansão Volêmica: Soro Fisiológico 0,9% — 2000 mL — 1.000 mL (15–20 mL/kg) IV na 1ª hora; depois 250–500 mL/h.
+- Insulina BIC (Só se K+ ≥ 3,3): Insulina Humana Regular 100 UI/mL — 01 FRASCO — BIC 0,1 UI/kg/h (50 UI + 250 mL SF 0,9% = 0,2 UI/mL), sem bolus rotineiro. NÃO iniciar se K+ < 3,3 mEq/L (repor K+ antes).
+- Reposição Potássio (Se K+ 3,3–5,2): Cloreto de Potássio (KCl) 19,1% — 02 AMPOLAS — Se K+ 3,3–5,2: adicionar 20–30 mEq/L ao soro junto à insulina. Se K+ < 3,3: repor 20–30 mEq/h e adiar insulina. Se K+ > 5,5: não repor e rechecar.
+- Acidose Extrema (Somente pH < 6,9): Bicarbonato de Sódio 8,4% — 01 FRASCO 100 mL — Somente se pH < 6,9: 100 mL de bicarbonato 8,4% + 400 mL AD IV em 2 horas. Não usar de rotina.
+• Ordem VIP: Volume -> Íons (Potássio!) -> Insulina.
+• Quando HGT atingir 200–250 mg/dL: associar SG 5% e reduzir insulina BIC para 0,05 UI/kg/h até fechar ânion-gap.
+Orientacoes: • HGT de 1/1h; gasometria e eletrólitos de 2/2h a 4/4h.
+Ref: ADA/EASD, consenso de crises hiperglicêmicas; SBD, diretrizes de diabetes
+
+## Hipercalemia Grave (K+ > 6,0 ou Alteração de ECG) [CID E87.5] (Sala Vermelha)
+- 1ª Medida (Estabilizar Membrana): Gluconato de Cálcio 10% — 02 AMPOLAS — Somente se alteração de ECG: 30 mL de gluconato de cálcio 10% IV em 10 min; repetir se ECG não melhorar em 5–10 min.
+- Shift Intracelular (Polarizante): Insulina Regular 10 UI + Glicose 50% 50 mL (25 g) — Infundir IV em 15–30 min, com glicemia seriada por até 6 h.
+- Shift Beta-2 Inalatório: Salbutamol 5mg/mL — Nebulização — 10 a 20 mg via nebulização como adjuvante (nunca monoterapia na hipercalemia grave).
+- Eliminação Renal (Se Diurese): Furosemida 20mg/2mL — 02 AMPOLAS — 40 mg IV em bolus.
+• ECG imediato (onda T apiculada, alargamento QRS). Se refratário / anúrico: hemodiálise de urgência.
+Orientacoes: • Monitorar HGT após solução polarizante.
+Ref: UK Kidney Association, Treatment of Acute Hyperkalaemia in Adults (2023)
+
+## Dengue (Grupos A/B e Grupos C/D — Hidratação) [CID A90] (Emergência / Observação / UTI)
+- Grupos A/B — Hidratação Oral: Sais para Reidratação Oral (SRO) — 60 mL/kg/dia — Ingerir 60 mL/kg/dia: 1/3 (20 mL/kg) de SRO e 2/3 (40 mL/kg) de líquidos caseiros.
+- Grupos A/B — Analgésico: Dipirona Monoidratada 500mg — 01 CAIXA — 01 a 02 comprimidos VO de 6/6 horas se dor ou febre (PROIBIDO AINEs e AAS).
+- Grupo C (Sinais de Alarme — IV): Soro Fisiológico 0,9% — 2000 mL — Grupo C: 10 mL/kg IV na 1ª hora + 10 mL/kg na 2ª hora, com reavaliação horária e hematócrito em 2 h.
+- Grupo D (Choque — IV Rápido): Soro Fisiológico 0,9% — 2000 mL — 20 mL/kg IV em até 20 minutos (repetir até 3x).
+• PROIBIDO AINEs e AAS. Na gestante, paracetamol é a 1ª escolha; dipirona só com orientação médica.
+• Prova do laço não decide conduta isoladamente.
+Orientacoes: • Notificação compulsória. Retornar imediatamente se dor abdominal intensa, vômitos persistentes ou sangramento.
+Ref: MS, Dengue: diagnóstico e manejo clínico (6ª ed., 2024)
+
+## Meningite Bacteriana Aguda [CID G00.9] (Sala Vermelha / UTI)
+- 1ª Linha ATB Empírico: Ceftriaxona 1g — 28 AMPOLAS — 2 g IV de 12/12 horas por 10 a 14 dias.
+- Corticoide (Pneumococo): Dexametasona 4mg/mL — 10 AMPOLAS — 0,15 mg/kg (≈10 mg) IV de 6/6 horas por 4 dias, antes ou junto da 1ª dose do ATB; suspender se patógeno não for pneumococo/H. influenzae.
+- Se > 50 anos / Gestante (Listeria): Ampicilina 1g — 40 FRASCOS — Associar 2 g IV de 4/4 horas se risco de Listeria (>50 anos, gestante, imunossuprimido, etilista).
+- Se Pós-TCE / Neurocx: Vancomicina 1g — 14 FRASCOS — Associar 15–20 mg/kg IV de 12/12 horas conforme resistência pneumocócica local/protocolo institucional (não é automática para todos).
+• ATB em até 1 h — não atrasar por TC/punção lombar. Hemoculturas antes, se não atrasar o ATB.
+• Isolamento de gotículas nas primeiras 24h.
+Orientacoes: • Quimioprofilaxia com Rifampicina para contatos íntimos (Meningococo / Haemophilus).
+Ref: MS, Guia de Vigilância em Saúde; ESCMID, meningite bacteriana (2016); OMS (2025)
+
+## Sequência Rápida de Intubação (SRI) e Sedação Pós-IOT [CID J96.0] (Sala Vermelha / UTI)
+- Pré-Tratamento: Fentanil 50mcg/mL — 02 AMPOLAS — 1 a 3 mcg/kg IV lento 3 min antes da indução se HIC, aorta ou SCA.
+- Indução (1ª Escolha Estável): Etomidato 20mg/10mL — 01 AMPOLA — 0,3 mg/kg (0,15 mL/kg) IV em bolus rápido.
+- Indução (Asma / Choque): Quetamina 50mg/mL — 01 FRASCO — 1 a 2 mg/kg IV lento em 60 segundos.
+- Bloqueador (Opção 1): Succinilcolina 100mg — 01 FRASCO — Diluir em 10 mL AD (10 mg/mL). 1,0 a 1,5 mg/kg IV bolus.
+- Bloqueador (Opção 2): Rocurônio 50mg/5mL — 02 FRASCOS — 1,0 mg/kg (0,1 mL/kg) IV bolus.
+• Preparar material + pré-oxigenação 3–5 min O2 100% + Hipnótico + Bloqueador neuromuscular.
+Orientacoes: • Confirmar tubo com capnografia, ausculta 5 pontos e RX de tórax.
+Ref: ASA, Difficult Airway (2022); SBA/AMIB, via aérea
+
+## Crise Convulsiva e Estado de Mal Epiléptico (EME) [CID G41.9] (Sala Vermelha / UTI)
+- 1ª Linha (Com Acesso IV): Diazepam 10mg/2mL — 02 AMPOLAS — 10 mg (2 mL) IV puro e lento. Repetir 1x após 5 min S/N.
+- 1ª Linha (Sem Acesso IV): Midazolam 15mg/3mL — 01 AMPOLA — 10 mg (2 mL) IM puro na ausência de acesso venoso.
+- 2ª Linha (10–20 min): Fenitoína 250mg/5mL — 06 AMPOLAS — 15 a 20 mg/kg diluídos EXCLUSIVAMENTE em 250 mL SF 0,9%, vel máx 50 mg/min.
+- 2ª Linha Alternativa: Levetiracetam 500mg/5mL — AMPOLAS — 60 mg/kg IV (máx. 4.500 mg) em 15 min, como alternativa à fenitoína na 2ª linha.
+• Tratar a partir de 5 min de crise. Benzodiazepínico em dose plena (não fracionar). 2ª linha: fenitoína ou levetiracetam em dose de ataque plena.
+• HGT imediato + via aérea + O2.
+Orientacoes: • Investigar hipoglicemia, eletrólitos, neuroinfecção e TC crânio.
+Ref: AES, estado de mal epiléptico (2016); MS, PCDT de Epilepsia — eclâmpsia é MgSO4, não benzodiazepínico
+
+## AVC Isquêmico Agudo — Trombólise e Trombectomia [CID I63.9] (Sala Vermelha)
+- Trombólise IV (≤4,5h): Tenecteplase 0,25 mg/kg IV (máx. 25 mg) — Bolus IV único em 5–10 s, se elegível e PA ≤185×110 mmHg. Alternativa: alteplase 0,9 mg/kg (máx. 90 mg), 10% bolus + restante em 60 min.
+- Antiagregante (sem trombólise): AAS 300 mg — 03 COMPRIMIDOS — Mastigar 300 mg VO após TC excluir hemorragia; manutenção 100 mg VO 1x/dia. Se trombolisado: aguardar 24h + TC de controle.
+- DAPT curta (AVC minor/AIT alto risco): Clopidogrel 300 mg ataque + AAS — Clopidogrel 300 mg VO ataque, depois 75 mg/dia + AAS 100 mg/dia por 21 dias (selecionado, NIHSS ≤3), depois monoterapia.
+- Controle pressórico pós-trombólise: Manter PA ≤180×105 mmHg por 24h — Não baixar PA agressivamente sem trombólise (só se >220×120 ou emergência associada).
+• Tempo é cérebro: TC de crânio sem contraste imediata, glicemia, NIHSS, hora do início (último visto bem).
+• Trombectomia mecânica: oclusão de grande vaso até 6h (selecionados até 24h com imagem) — acionar centro de referência sem atrasar trombólise.
+• Checklist de contraindicações da trombólise antes de infundir; não dar antiagregante/anticoagulante nas 24h pós-trombólise.
+• Anticoagulação plena imediata NÃO é rotina no AVCi agudo, mesmo cardioembólico — timing pela neurologia/tamanho do infarto.
+• Estatina de alta potência, deglutição avaliada antes de VO, profilaxia de TVP mecânica/farmacológica após 24h.
+Orientacoes: • Internação em unidade de AVC/monitorizada. Retorno imediato se piora neurológica, cefaleia intensa ou sangramento.
+Ref: AHA/ASA, Guidelines for Early Management of Acute Ischemic Stroke (2019, atualizações); ABN, AVC agudo
+
+## Síndrome Gripal / Influenza (incl. Gestante) [CID J11.1] (Emergência + Alta)
+- Antiviral (gestante/risco/SRAG): Oseltamivir 75 mg — 10 CÁPSULAS — Tomar 01 cápsula (75 mg) VO de 12/12h por 5 dias. Na gestante com suspeita, iniciar SEM esperar exame. Ajustar se ClCr reduzida.
+- Antitérmico/analgésico: Paracetamol 500–750 mg VO 6/6h — 1ª escolha na gestação. Máx. 4 g/dia (preferir ≤3 g/dia se uso prolongado/hepatopatia).
+- Sintomático opcional: Acetilcisteína 200 mg VO 12/12h — Mucolítico opcional por 5 dias; não trata influenza. Lavagem nasal com SF 0,9%.
+• Sinais de SRAG: SpO2 <95%, dispneia, desconforto respiratório, hipotensão, confusão → internação, O2, ATB se pneumonia associada.
+• Testar influenza/COVID conforme protocolo local; isolamento respiratório.
+• ATB só se infecção bacteriana secundária suspeita.
+Orientacoes: • Retorno se falta de ar, febre >72h, piora após melhora inicial ou SpO2 baixa.
+Ref: MS, Protocolo de Tratamento de Influenza; MS, Manual de Gestação de Alto Risco (2022)
+
+## Intoxicações Agudas e Antídotos [CID T65.9] (Sala Vermelha)
+- ABCDE + glicemia: Suporte, monitorização, ECG — Via aérea protegida antes de qualquer descontaminação. Ligar CIATox/centro de intoxicação local.
+- Paracetamol: N-acetilcisteína IV (esquema 21h) — 150 mg/kg em 1h + 50 mg/kg em 4h + 100 mg/kg em 16h, conforme nomograma/tempo/dose ingerida.
+- Opioide: Naloxona 0,04–0,4 mg IV titulada — Titular para ventilar, não para acordar de vez; repetir/infundir se opioide de longa ação. Observação prolongada.
+- Organofosforado: Atropina IV titulada + pralidoxima — Atropina até secar secreções/broncospasmo; pralidoxima precoce conforme CIATox. Descontaminação da pele/roupas com EPI.
+- Carvão ativado (selecionado): Carvão ativado 1 g/kg VO (máx. 50 g) — Só ≤1–2h da ingestão, via aérea protegida e substância adsorvível. Nunca se rebaixamento sem via aérea segura.
+• Identificar agente, dose, hora, coingestões; síndromes tóxicas guiam antídoto.
+• Benzodiazepínico: flumazenil só selecionado (risco convulsão se dependência/coingestão tricíclico) — preferir suporte.
+• Tricíclico com QRS largo: bicarbonato de sódio IV. Betabloqueador/BCC: glucagon, cálcio, vasopressor, insulina em alta dose (CIATox).
+• Não provocar vômito. Guardar embalagens/amostras.
+Orientacoes: • Observação conforme agente; avaliação psiquiátrica se tentativa de autoextermínio antes da alta.
+Ref: MS/CIATox, intoxicações; AACT/EAPCCT, carvão ativado; diretrizes de antídotos (conferir CIATox local)
+
+## Peritonite Bacteriana Espontânea (PBE) [CID K65.2] (Enfermaria / UTI)
+- ATB empírico: Ceftriaxona 2 g IV 1x/dia — Iniciar após paracentese diagnóstica (não atrasar se instável). Ajustar por cultura/resistência local; duração 5–7 dias.
+- Albumina (previne SHR): Albumina 1,5 g/kg dia 1 + 1 g/kg dia 3 — Especialmente se bilirrubina >4 mg/dL ou creatinina >1 mg/dL.
+- Suspender nefrotóxicos: Suspender diurético/betabloqueador se hipotensão/AKI — Evitar aminoglicosídeo e contraste; monitorizar creatinina e eletrólitos.
+• Diagnóstico: PMN ≥250/mm³ no líquido ascítico, mesmo sem cultura positiva.
+• Paracentese antes do ATB sempre que possível; hemoculturas.
+• Profilaxia secundária após episódio: norfloxacino 400 mg/dia ou SMX-TMP conforme protocolo local.
+Orientacoes: • Internação. Retorno se dor abdominal, febre, confusão ou queda da diurese.
+Ref: EASL, Clinical Practice Guidelines: decompensated cirrhosis (2018); AASLD, ascites/PBE
+
+## Ascite Cirrótica e Paracentese de Grande Volume [CID R18] (Enfermaria)
+- Diurético: Espironolactona 100 mg + furosemida 40 mg VO/dia — Razão 100:40, titular até 400:160 mg/dia conforme peso/eletrólitos/creatinina. Restrição de sódio ~2 g/dia.
+- Paracentese >5 L: Albumina 6–8 g por litro retirado acima de 5 L — Previne disfunção circulatória pós-paracentese.
+- Diagnóstica: Paracentese com PMN, cultura, albumina/GASA — GASA ≥1,1 g/dL = hipertensão portal. PMN ≥250 = tratar PBE.
+• Pesar diariamente; meta perda ≤0,5 kg/dia (sem edema periférico) a 1 kg/dia (com edema).
+• Suspender diurético se AKI, hiponatremia grave ou encefalopatia.
+• Encefalopatia: lactulose titulada a 2–3 evacuações pastosas/dia + rifaximina se recorrente; procurar precipitante (sangramento, infecção, constipação).
+Orientacoes: • Dieta hipossódica, abstinência alcoólica, retorno se aumento rápido do abdome, febre ou confusão.
+Ref: EASL (2018); AASLD, ascites e complicações da cirrose
+
+## TEP Maciço com Instabilidade Hemodinâmica [CID I26.0] (Sala Vermelha / UTI)
+- Anticoagulação imediata: Heparina não fracionada IV — Bolus + infusão por peso (esquema TEV) se sem contraindicação, sem atrasar reperfusão.
+- Reperfusão: Alteplase 100 mg IV em 2h — TEP com choque/hipotensão persistente e sem contraindicação. Alternativas: trombectomia/cateter ou cirurgia (equipe de resposta).
+- Suporte: Noradrenalina + O2; evitar volume excessivo — VD sobrecarregado: bolus pequeno e cauteloso apenas se hipotenso sem congestão.
+• Eco à beira-leito (VD dilatado) se instável e TC inviável; angio-TC se estabilizar.
+• Não usar tenecteplase como padrão em TEP.
+• Pós-reperfusão: UTI, vigiar sangramento, transição para anticoagulação oral.
+Orientacoes: • Internação em UTI. Anticoagulação por no mínimo 3–6 meses, reavaliar.
+Ref: ESC, Pulmonary Embolism Guidelines (2019); CHEST, VTE (2021)
+
+## Rabdomiólise [CID M62.82] (Sala Vermelha / Enfermaria)
+- Hidratação vigorosa precoce: SF 0,9% / Ringer lactato 200–300 mL/h — Titular para diurese 200–300 mL/h se sem contraindicação cardíaca; iniciar o quanto antes.
+- Monitorizar: CK, K, Ca, P, creatinina, gasometria seriados — Tratar hipercalemia/acidose; cálcio só se hipocalcemia sintomática ou hipercalemia com ECG.
+- Bicarbonato/manitol: Não rotina — Só selecionado (acidose grave/urina muito ácida) com nefrologia; não atrasar volume.
+• Causas: trauma/esmagamento, convulsão, exercício, estatina, cocaína, imobilização.
+• Síndrome compartimental: dor desproporcional/tensão → cirurgia.
+• Suspender nefrotóxicos; diálise por indicações clássicas.
+Orientacoes: • Internação até CK em queda e função renal estável.
+Ref: KDIGO, AKI; revisão de rabdomiólise (conferir protocolo local/nefrologia)
+
+## Celulite e Erisipela [CID L03.9] (Emergência + Alta)
+- Leve não purulenta: Cefalexina 500 mg VO 6/6h por 5–7 dias — Elevar membro, demarcar borda, reavaliar 48h. Estender se melhora lenta.
+- Moderada/grave ou internado: Cefazolina 1–2 g IV 8/8h — Trocar para oral quando afebril e em melhora.
+- Purulenta/MRSA suspeito: Clindamicina ou SMX-TMP/doxiciclina — Drenar abscesso é o tratamento principal; cultura do pus. Vancomicina se grave/MRSA.
+• Procurar fasciíte necrosante: dor desproporcional, bolhas, crepitação, hipotensão → cirurgia urgente + ATB amplo.
+• Pé diabético, mordedura e imunossuprimido têm esquemas próprios.
+• Tétano atualizado; tratar porta de entrada (micose interdigital, úlcera).
+Orientacoes: • Retorno em 48h ou antes se expansão da vermelhidão, febre ou dor crescente.
+Ref: IDSA, Skin and Soft Tissue Infections (2014)
+
+## Cólica Nefrética / Urolitíase [CID N23] (Emergência + Alta)
+- Analgesia 1ª linha: Cetoprofeno 100 mg IV ou AINE oral — AINE é superior ao opioide na cólica renal (sem contraindicação renal/GI/gestação). Associar paracetamol; dipirona IV 1 g 6/6h é alternativa no não gestante.
+- Resgate: Tramadol 50–100 mg ou morfina titulada — Só se dor refratária. Antiemético se náusea.
+- Expulsivo (selecionado): Tansulosina 0,4 mg VO à noite — Cálculo ureteral distal 5–10 mm sem infecção/obstrução grave, por até 4 semanas.
+• TC sem contraste (padrão) ou USG (gestante). Urina, creatinina, hemograma se febre.
+• Emergência urológica: cálculo + infecção (febre/pielonefrite obstrutiva), rim único, AKI, dor intratável → desobstrução (duplo J/nefrostomia) urgente + ATB.
+• Não hiper-hidratar para 'empurrar' cálculo; hidratação normal.
+Orientacoes: • Retorno imediato se febre, calafrios, anúria ou dor que não cede. Urologia ambulatorial com imagem.
+Ref: EAU Guidelines on Urolithiasis; ACR Appropriateness Criteria
+
+## Pielonefrite Aguda — Adulto Não Gestante [CID N10] (Emergência / Enfermaria)
+- Ambulatorial leve: Ciprofloxacino 500 mg VO 12/12h por 7 dias — Só se resistência local baixa e sem ATB prévio; alternativa SMX-TMP 800/160 mg 12/12h 14 dias se sensível. Urocultura antes.
+- Internado/grave: Ceftriaxona 1–2 g IV 24/24h — Escalar (piperacilina-tazobactam/meropenem) se sepse, obstrução ou ESBL prévio. Trocar por cultura.
+- Suporte: Hidratação, antitérmico, antiemético — Paracetamol 1ª escolha se gestante (ver protocolo GO). Nitrofurantoína/fosfomicina NÃO tratam pielonefrite.
+• Febre + dor lombar + sintomas urinários; excluir obstrução (USG/TC se grave, diabético, sem melhora 72h).
+• Hemocultura se internado; duração total em geral 7–14 dias conforme gravidade/resposta.
+• Gestante: ver protocolo pielonefrite na gestação (internar).
+Orientacoes: • Retorno se febre >72h, vômitos ou dor crescente. Urocultura de controle conforme caso.
+Ref: IDSA, Uncomplicated Cystitis and Pyelonephritis (2011); EAU Urological Infections
+
+## Hipocalemia — Reposição de Potássio [CID E87.6] (Sala Vermelha / Enfermaria)
+- Leve/moderada, VO possível: KCl oral 40–80 mEq/dia fracionado — Repor também magnésio se baixo (sem Mg, K não sobe).
+- Grave (<2,5, ECG ou sintomas): KCl IV 10–20 mEq/h em BIC monitorizada — Veia periférica em geral ≤10 mEq/h e ≤40 mEq/L; central/monitorização para taxas maiores. Rechecar K a cada 2–4h.
+- Procurar causa: Perdas GI/renais, diurético, alcalose, insulina/beta-2 — ECG: onda U, achatamento T, QT longo; risco de arritmia, sobretudo com digoxina.
+• Déficit estimado: queda de 1 mEq/L ≈ déficit total 200–400 mEq (aproximação grosseira).
+• Corrigir Mg junto; vigiar função renal (risco hipercalemia na reposição se oligúria).
+Orientacoes: • Internação se grave/ECG alterado; reavaliar eletrólitos após reposição.
+Ref: UK Kidney Association, hypokalaemia; KDIGO (eletrólitos)
+
+## Compressão Medular / Edema Cerebral Vasogênico [CID G95.2] (Sala Vermelha)
+- Corticoide imediato: Dexametasona 10 mg IV ataque — Depois 4 mg IV/VO 6/6h (compressão medular metastática), com proteção gástrica e glicemia monitorizada.
+- Imagem urgente: RM de coluna total / TC crânio conforme quadro — Não atrasar corticoide nem acionamento de neurocirurgia/oncologia/radioterapia.
+- Suporte: Analgesia, repouso, profilaxia TVP, bexiga/intestino — Déficit motor/esfincteriano é emergência: tempo define recuperação.
+• Dor lombar + fraqueza, nível sensitivo, retenção/incontinência em paciente oncológico = compressão até prova contrária.
+• Edema vasogênico tumoral: dexametasona titulada à menor dose eficaz; não usar em AVCi/TCE de rotina.
+Orientacoes: • Internação e avaliação especializada imediata.
+Ref: NICE NG234 (metastatic spinal cord compression); ASCO/SNO, metástases cerebrais
+
+## Síndrome de Abstinência Alcoólica (CIWA-Ar) [CID F10.3] (Emergência / Enfermaria)
+- CIWA-Ar ≥10 ou risco: Diazepam 10 mg VO/IV, repetir conforme CIWA — Esquema por sintomas (preferido) ou fixo com redução. Lorazepam se hepatopatia grave/idoso.
+- Tiamina ANTES de glicose: Tiamina 100–300 mg IV/dia — Previne Wernicke; associar complexo B, corrigir Mg/K/P.
+- Refratário/DT: Fenobarbital ou propofol (UTI) — Delirium tremens: UTI, monitorização, excluir infecção/hematoma subdural.
+• CIWA-Ar seriado; convulsão de abstinência: benzodiazepínico (fenitoína não previne).
+• Procurar trauma, infecção, sangramento GI, pancreatite.
+• Não dar glicose antes da tiamina no etilista desnutrido.
+Orientacoes: • Internação se CIWA alto, convulsão, DT ou comorbidade. Encaminhar CAPS/APS após alta.
+Ref: ASAM, Alcohol Withdrawal Guideline (2020)
+
+## Delirium e Agitação Psicomotora Aguda [CID F05] (Enfermaria / UTI)
+- Tratar causa + medidas não farmacológicas: Orientar, óculos/audição, mobilizar, sono, hidratação — Procurar infecção, hipóxia, eletrólitos, dor, retenção urinária, fármacos anticolinérgicos.
+- Agitação grave com risco: Haloperidol 0,5–1 mg (idoso) a 2,5–5 mg (adulto) VO/IM — Menor dose, curto prazo; ECG/QT, evitar em Parkinson/Lewy. Antipsicótico não trata delirium, só agitação perigosa.
+- Abstinência alcoólica: Benzodiazepínico (ver abstinência) — Benzodiazepínico piora delirium comum — reservar para abstinência/convulsão.
+• CAM/CAM-ICU para rastrear; delirium é emergência médica, não 'confusão da idade'.
+• Contenção física só último recurso, pelo menor tempo, com registro.
+• Revisar prescrição: anticolinérgicos, opioides, benzodiazepínicos.
+Orientacoes: • Reavaliação diária da causa; família orientada sobre flutuação.
+Ref: NICE CG103 (delirium); SCCM PADIS (2018)
+
+## Hemorragia Digestiva Alta (Varicosa e Não Varicosa) [CID K92.2] (Sala Vermelha / Enfermaria)
+- Estabilização: 2 acessos calibrosos, tipagem, Hb seriada — Transfusão restritiva: limiar Hb 7 g/dL (7–8 varicosa; maior se coronariopata). Reverter anticoagulação se grave.
+- Não varicosa: Omeprazol 80 mg IV bolus + 8 mg/h BIC — Pré-EDA; EDA em até 24h (antes se instável após ressuscitação).
+- Varicosa suspeita: Terlipressina 2 mg IV 4/4h (1 mg se <50 kg) — 48h, depois 1 mg 4/4h até 5 dias. + Ceftriaxona 1 g IV/dia (profilaxia infecção) + EDA ≤12h com ligadura.
+• Escores (Glasgow-Blatchford) para risco/alta precoce de baixo risco.
+• Suspender AINE; AAS de prevenção secundária retomar cedo após hemostasia.
+• Encefalopatia, ascite e infecção precipitam descompensação do cirrótico — tratar juntos.
+Orientacoes: • Internação; retorno imediato se hematêmese/melena, tontura ou desmaio.
+Ref: Baveno VII (2022); ACG, Upper GI and Ulcer Bleeding (2021)
+
+## Bronquiectasia — Exacerbação Infecciosa e Manutenção [CID J47] (Emergência + Alta)
+- Antes do ATB: Cultura de escarro + rever culturas prévias (12–24 meses) — Exacerbação: piora tosse/escarro purulento/dispneia/fadiga/hemoptise por ≥48h.
+- Sem cultura prévia: Amoxicilina 500 mg VO 8/8h por 14 dias — Alternativas: amoxicilina-clavulanato 875/125 mg 12/12h ou doxiciclina 100 mg 12/12h, conforme alergia/resistência local.
+- Pseudomonas conhecida/suspeita: Ciprofloxacino 750 mg VO 12/12h por 14 dias — Grave/sem resposta oral: antipseudomonal IV (piperacilina-tazobactam/cefepime/meropenem) ± aminoglicosídeo, guiado por cultura.
+- Manutenção: Fisioterapia respiratória diária; macrolídeo se ≥3 exacerbações/ano — Azitromicina profilática só com ECG, audiometria, fígado e exclusão de MNT. Vacinas influenza/pneumococo em dia.
+• Duração padrão da exacerbação: 14 dias (7–10 só leve e recuperação rápida).
+• Hemoptise maciça: ABCDE, decúbito para o lado do sangramento, broncoscopia/embolização.
+• Erradicação de Pseudomonas no 1º isolamento: ciprofloxacino oral 14 dias e recontrole de escarro (pneumologia).
+• Investigar causa: imunodeficiência, ABPA, discinesia ciliar, refluxo/aspiração, tuberculose prévia.
+Orientacoes: • Pneumologia ambulatorial; retorno se febre, hemoptise, dispneia crescente ou sem melhora em 72h.
+Ref: ERS Guidelines, adult bronchiectasis (Eur Respir J 2017); BTS Guideline, non-CF bronchiectasis (2019)
+
+## Crise Hipertensiva — Emergência vs Urgência [CID I16.9] (Sala Vermelha)
+- Emergência (lesão aguda de órgão-alvo): Nitroprussiato/nitroglicerina/esmolol conforme órgão — Reduzir PA em geral ≤25% na 1ª hora (exceções: dissecção, AVC, eclâmpsia têm metas próprias). UTI.
+- Urgência (sem lesão aguda): Reiniciar/ajustar anti-hipertensivo oral — Redução gradual em 24–48h ambulatorial; não usar captopril sublingual nem baixar rápido.
+- Dissecção aórtica: Esmolol IV antes do vasodilatador — FC <60 e PAS 100–120 mmHg; cirurgia vascular/cardiotorácica imediata.
+• Procurar lesão: ECG, troponina, creatinina, urina, fundo de olho, TC se neurológico, imagem de aorta se dor torácica/dorsal.
+• Gestante ≥160×110: protocolo pré-eclâmpsia grave, não este.
+• Dor, ansiedade, retenção urinária e abstinência elevam PA — tratar a causa.
+Orientacoes: • Emergência: UTI. Urgência: reavaliação em 24–72h na APS/ambulatório.
+Ref: ESC/ESH Hypertension Guidelines; SBC, Diretriz Brasileira de Hipertensão
+
+## Hipoglicemia — Adulto e Regra dos 15 [CID E16.2] (Emergência)
+- Consciente, deglute: 15 g de carboidrato rápido VO — Rechecar em 15 min; repetir se <70 mg/dL. Depois lanche com carboidrato complexo + proteína.
+- Rebaixado/sem acesso oral: Glicose 50% 20–40 mL IV — Repetir conforme glicemia; depois infusão de glicose 5–10% se causa prolongada (sulfonilureia/insulina longa).
+- Sem acesso venoso: Glucagon 1 mg IM/SC (adulto) — Vômito é comum; proteger via aérea e dar carboidrato ao acordar.
+• Sulfonilureia e insulina de longa ação: observação/internação por recorrência (≥24h).
+• Não dar insulina para 'corrigir rebote' sem reavaliar; procurar causa (dose, refeição, álcool, função renal, sepse).
+• Tiamina antes de glicose no etilista desnutrido.
+Orientacoes: • Orientação sobre hipoglicemia, glucagon domiciliar se risco, ajuste do esquema com médico assistente.
+Ref: ADA Standards of Care, hypoglycemia; SBD, diretrizes
+
+## Hemorragia Digestiva Baixa [CID K62.5] (Sala Vermelha / Enfermaria)
+- Estabilização: Acessos calibrosos, tipagem, Hb seriada — Transfusão restritiva Hb 7 g/dL (maior se coronariopata/instável). Reverter anticoagulação se grave.
+- Excluir HDA maciça: SNG/EDA se instável ou melena/ureia alta — HDA volumosa pode se apresentar como hematoquezia.
+- Localizar: Angio-TC se sangramento ativo/instável; colonoscopia após preparo se estável — Cirurgia/intervenção se refratário.
+• Causas: diverticular, angiodisplasia, hemorroida, neoplasia, colite isquêmica/infecciosa, pós-polipectomia.
+• Suspender AINE; decisão sobre anticoagulação/antiagregante com cardiologia/gastro.
+• Toque retal e anuscopia quando apropriado.
+Orientacoes: • Internação se instável, Hb em queda ou comorbidade; colonoscopia ambulatorial se alta de baixo risco.
+Ref: ACG, Lower GI Bleeding Guideline (2023)
+
+## Pancreatite Aguda [CID K85.9] (Enfermaria / UTI)
+- Hidratação guiada: Ringer lactato, bolus + manutenção titulados — Evitar volume excessivo cego; reavaliar diurese, hematócrito, ureia e congestão.
+- Analgesia/antiemético: Dipirona/paracetamol ± opioide titulada (não gestante) — Na gestante: paracetamol 1ª escolha. Não há benefício em 'repouso pancreático' prolongado.
+- Nutrição precoce: Dieta oral leve assim que tolerar — Enteral se grave/sem via oral; ATB só se necrose infectada/colangite.
+• Diagnóstico: 2 de 3 (dor típica, lipase/amilase >3×, imagem). USG para cálculo biliar; triglicerídeos, cálcio, álcool.
+• Colangite/obstrução biliar: CPRE urgente. Colecistectomia na mesma internação se biliar leve.
+• Gravidade: SIRS persistente, falência orgânica, BISAP/APACHE conforme serviço.
+Orientacoes: • Internação; retorno se dor refratária, vômitos, febre ou icterícia.
+Ref: ACG, Acute Pancreatitis Guideline (2024); IAP/APA
+
+## PCR — AESP e Assistolia (Não Chocável) [CID I46.9] (Sala Vermelha)
+- RCP de alta qualidade: Compressões 100–120/min, minimizar pausas — Adrenalina 1 mg IV/IO o quanto antes e a cada 3–5 min. Via aérea avançada sem interromper compressões.
+- Causas reversíveis: 5H e 5T a cada ciclo — Hipóxia, hipovolemia, hipo/hipercalemia, hipotermia, H+; trombose coronária/pulmonar, tamponamento, tensão pneumotórax, toxinas.
+- Não rotina: Bicarbonato/cálcio só indicação específica — Hipercalemia, intoxicação por tricíclico/BCC, hipocalcemia — não de rotina na PCR.
+• Capnografia para qualidade da RCP e retorno da circulação (ETCO2 sobe abruptamente).
+• USG à beira-leito sem prolongar pausas (tamponamento, VD, atividade cardíaca).
+• Pós-ROSC: ECG, PA alvo, oxigenação normóxica, temperatura controlada, causa tratada, UTI.
+Orientacoes: • UTI pós-ROSC; comunicação com família e registro de tempos/intervenções.
+Ref: AHA, Adult Advanced Life Support (2020, atualizações)
+
+----- GINECOLOGIA E OBSTETRICIA -----
+
+## Pré-Eclâmpsia Grave e Eclâmpsia (MgSO4 + Anti-HAS) [CID O14.1] (Sala Vermelha Obstétrica / UTI)
+- Prevenção/Tratamento Convulsão: Sulfato de Magnésio 50% (Esquema Zuspan) — Ataque: 4 g (8 mL 50%) + 100 mL SF 0,9% IV em 15–20 min. Manutenção: 1 g/h IV em bomba (12 g + 216 mL SF a 20 mL/h) por 24 h após parto/última crise.
+- Emergência HAS (Opção IV): Hidralazina 20mg/mL — 01 AMPOLA — Diluir 1 amp (20 mg) em 19 mL AD (1 mg/mL). Fazer 5 mg (5 mL) IV lento; repetir 5–10 mg 20/20 min se PA ≥ 160x110.
+- Emergência HAS (Opção VO): Nifedipina 10mg — 03 COMPRIMIDOS — 10 mg VO (deglutir inteiro); repetir 10 mg 20/20 min S/N (máx 30 mg).
+- Antídoto MgSO4: Gluconato de Cálcio 10% — 01 AMPOLA — 1 g (10 mL) IV lento em 3 min se abolição de reflexo patelar ou FR < 12 irpm.
+• Vigiar de 1/1h: Reflexo Patelar, FR ≥ 16 irpm e Diurese ≥ 25 mL/h.
+• Solicitar rotina DHEG (Hemograma, plaquetas, TGO, TGP, LDH, Bilirrubinas, Cr, Ácido Úrico).
+• Meta aguda: PAS 140–150 e PAD 90–100 mmHg; não reduzir a PA de forma abrupta. Nifedipina nunca sublingual.
+Orientacoes: • Manter Sulfato de Magnésio por 24h após parto ou última crise.
+Ref: MS, Manual de Gestação de Alto Risco (2022); FEBRASGO, pré-eclâmpsia; ACOG, hipertensão na gestação/pré-eclâmpsia
+
+## Trabalho de Parto Prematuro (Tocólise + Corticoide) [CID O60.0] (Centro Obstétrico / Enfermaria)
+- Maturação Pulmonar (24–34 sem): Betametasona 6mg/mL — 04 AMPOLAS — 12 mg (2 ampolas) IM profunda a cada 24 horas por 2 dias (total 2 doses).
+- Tocólise 1ª Linha: Nifedipina 10mg — 01 CAIXA — 10 mg VO, repetir 10 mg a cada 20 min até 2x na 1ª hora; depois 20 mg VO de 8/8 horas por 48h. Nunca sublingual.
+- Neuroproteção Fetal (<32 sem.): Sulfato de Magnésio 50% — Neuroproteção — 4 g IV em 20–30 min + 1 g/h IV por até 24 h ou até o parto, conforme protocolo, se <32 semanas e parto iminente.
+• Pesquisar infecção (EAS, urocultura, cultura GBS) e avaliar vitalidade fetal.
+• Se < 32 semanas em parto iminente: associar Sulfato de Magnésio para neuroproteção fetal.
+Orientacoes: • Contraindicações à tocólise: corioamnionite, sofrimento fetal agudo, DPP, pré-eclâmpsia grave.
+Ref: FEBRASGO, parto prematuro; MS, Gestação de Alto Risco (2022); ACOG, preterm labor
+
+## Hemorragia Pós-Parto — HPP (Hora de Ouro) [CID O72.1] (Sala de Parto / Emergência GO)
+- 1ª Linha Uterotônico: Oxitocina 5 UI/mL — 08 AMPOLAS — 5 UI IV lento + 20 a 40 UI em 500 mL SF 0,9% IV a 125–250 mL/h.
+- Antifibrinolítico (< 3h): Ácido Tranexâmico 250mg/5mL — 04 AMPOLAS — 1 g (4 ampolas) + 100 mL SF 0,9% IV em 10 min, o mais cedo possível e em até 3 h do parto. Repetir 1 g se sangramento persistir após 30 min ou reiniciar em 24 h.
+- Uterotônico 2ª Linha: Metilergometrina 0,2mg/mL — 01 AMPOLA — 0,2 mg IM se atonia persistir. CONTRAINDICADA se hipertensão/pré-eclâmpsia — conferir PA antes.
+- Uterotônico Adjuvante: Misoprostol 200mcg — 04 COMPRIMIDOS — 800 mcg via sublingual ou retal em dose única, associado às medidas anteriores.
+• Chamar ajuda + 2 acessos calibrosos + massagem uterina bimanual + revisar 4 Ts (Tônus, Trauma, Tecido, Trombina).
+Orientacoes: • Acionar PTM se Índice de Choque ≥ 1,0.
+Ref: FEBRASGO, Protocolo de Hemorragia Pós-Parto; OMS, HPP; MS/OPAS, Estratégia Zero Morte Materna
+
+## Infecção do Trato Urinário (ITU na Gestação) [CID O23.4] (Ambulatório / Alta)
+- 1ª Escolha 7 dias: Cefalexina 500mg — 28 COMPRIMIDOS — Tomar 01 comprimido (500 mg) VO de 6/6 horas por 7 dias.
+- Alternativa (Cultura): Nitrofurantoína 100mg — 28 CÁPSULAS — Tomar 01 cápsula VO de 6/6 horas por 5 a 7 dias. Evitar no termo/trabalho de parto e se deficiência de G6PD.
+- Alternativa Dose Única: Fosfomicina 3g — 01 SACHÊ — Dissolver 01 sachê em água e tomar VO em dose única à noite. Não usar em pielonefrite.
+- Alternativa (Cultura): Amoxicilina 500mg — 21 CÁPSULAS — Tomar 01 cápsula VO de 8/8 horas por 7 dias, se sensível na cultura.
+• Tratar bacteriúria assintomática e cistite na gestação conforme urocultura; cefalexina/nitrofurantoína/fosfomicina/amoxicilina são opções. Evitar fluoroquinolonas e sulfametoxazol-trimetoprima de rotina.
+• Solicitar urocultura de controle 7 dias após término.
+Orientacoes: • Retornar se febre, calafrios ou dor lombar.
+Ref: MS, Gestação de Alto Risco (2022); FEBRASGO, ITU na gestação
+
+## Pielonefrite Aguda na Gestação [CID O23.0] (Internação / Hospital-Dia)
+- 1ª Linha Parenteral: Ceftriaxona 1g — 14 AMPOLAS — 2 g (02 frascos) + 100 mL SF 0,9% IV em 30 min, 1x/dia por 7 a 10 dias.
+- Analgésico / Antitérmico: Paracetamol 750mg — 01 CAIXA — Tomar 01 comprimido VO de 6/6 horas se dor ou febre (máx. 3 g/dia na gestante).
+• Internação hospitalar obrigatória na gestante pelo risco de sepse e trabalho de parto prematuro.
+• Coletar urocultura + hemoculturas + hemograma + função renal + USG vias urinárias.
+• Analgesia/antitérmico na gestante: paracetamol é a 1ª escolha. Evitar dipirona de rotina (sobretudo 1º/3º trimestres) e AINEs.
+Orientacoes: • Após 48h afebril, avaliar transição para Cefalexina VO até completar 10–14 dias.
+Ref: MS, Gestação de Alto Risco (2022); FEBRASGO, ITU na gestação
+
+## Sífilis (Gestação e Adulto) [CID A53.9] (Ambulatório / Pré-Natal)
+- 1ª Linha Parenteral: Penicilina G Benzatina 1.200.000 UI — 02 A 06 AMPOLAS — Aplicar 01 ampola em cada glúteo (2.400.000 UI IM). Recente: dose única. Tardia/indeterminada: semanal por 3 semanas.
+• Única droga eficaz para prevenir sífilis congênita. Notificar e tratar parceiro(a).
+Orientacoes: • Seguimento mensal com VDRL na gestação.
+Ref: MS, PCDT de IST (2022) e Nota Técnica 14/2023 (intervalo entre doses na gestante)
+
+## Vaginose Bacteriana / Tricomoníase [CID N76.0] (Ambulatório / Pré-Natal)
+- 1ª Linha Oral: Metronidazol 250mg — 28 COMPRIMIDOS — Tomar 02 comprimidos (500 mg) VO de 12/12 horas por 7 dias.
+- Opção Gestante / Intolerância: Clindamicina 300mg — 28 CÁPSULAS — Tomar 01 cápsula (300 mg) VO de 12/12 horas por 7 dias.
+• Na tricomoníase, tratar parceria sexual obrigatoriamente.
+• Abstinência alcoólica durante uso de Metronidazol (efeito antabuse).
+Orientacoes: • Evitar duchas vaginais e roupas íntimas sintéticas apertadas.
+Ref: MS, PCDT de IST (2022); CDC, STI Treatment Guidelines (2021)
+
+## Alta Hospitalar — Parto Cesárea [CID O82] (Para Casa / Alta)
+- Anti-Inflamatório: Ibuprofeno 400mg — 01 CAIXA — Tomar 01 comprimido VO de 6/6 a 8/8 horas se dor, com alimento, por até 3 a 5 dias. Evitar se PA elevada/pré-eclâmpsia, oligúria, sangramento ou dor epigástrica.
+- Analgésico: Paracetamol 750mg — 01 CAIXA — Tomar 01 comprimido VO de 6/6 horas se dor (máx. 3 g/dia se amamentando/preferir menor dose; não associar outro produto com paracetamol).
+• Analgesia multimodal compatível com amamentação: paracetamol + ibuprofeno no pós-parto. Evitar dipirona e escopolamina composta de rotina na amamentação conforme bula.
+Orientacoes: • Retirar pontos na UBS em 15 dias; abstinência sexual e esforço físico por 40 dias; retornar se febre ou secreção na FO.
+Ref: FEBRASGO, puerpério; MS, atenção puerperal; bulas ANVISA (paracetamol/ibuprofeno na lactação)
+
+## Profilaxia de Pré-Eclâmpsia — AAS + Cálcio Universal [CID O14.9] (Pré-Natal / Ambulatório)
+- Alto risco (12–36 sem): AAS 100 mg — USO CONTÍNUO — Tomar 01 comprimido (100 mg) VO à noite, ao deitar, da 12ª à 36ª semana (iniciar preferencialmente antes de 16 semanas).
+- Todas as gestantes (MS 2024): Carbonato de cálcio 1.000 mg elementar/dia — 1.000 mg de cálcio elementar VO/dia a partir da 12ª semana até o parto (ex.: 2 cp de 500 mg elementar/dia), longe do ferro.
+• Alto risco: pré-eclâmpsia prévia, HAS crônica, DM prévio, doença renal/autoimune, gestação múltipla, IMC ≥30, idade ≥35, nuliparidade com outros fatores.
+• Cálcio universal conforme NT MS 251/2024, independente da ingestão dietética.
+• PA em toda consulta; orientar sinais de alarme (cefaleia, escotomas, epigastralgia, edema súbito).
+Orientacoes: • Medir PA regularmente e levar anotações ao pré-natal. Procurar urgência se PA ≥140×90 repetida ou sintomas.
+Ref: MS, Nota Técnica Conjunta nº 251/2024 (cálcio); MS, Manual de Gestação de Alto Risco (2022); FEBRASGO, síndromes hipertensivas
+
+## Sangramento Uterino Anormal Agudo [CID N93.9] (Emergência GO)
+- Estabilização: 2 acessos calibrosos + tipagem/Hb — Cristaloide se instável; transfusão por clínica/Hb. Teste de gravidez SEMPRE (excluir gestação/ectópica).
+- Antifibrinolítico: Ácido tranexâmico 1 g VO 8/8h — 1 g VO de 8/8h por até 5 dias no sangramento menstrual intenso (não gestante).
+- Hormonal (selecionado): Progestagênio / combinado oral — Conforme causa (PALM-COEIN), idade e contraindicações — definir com ginecologia; AINE reduz perda menstrual se sem contraindicação.
+• Classificar causa PALM-COEIN; exame especular/toque, USG pélvica, Hb, coagulograma se indicado.
+• Instável ou Hb em queda: internação, ginecologia, considerar curetagem/balão/embolização conforme causa.
+• Coagulopatia conhecida: hematologia.
+Orientacoes: • Retorno imediato se sangramento volumoso com coágulos, tontura ou desmaio.
+Ref: FEBRASGO, sangramento uterino anormal; ACOG PB 557 (SUA agudo)
+
+## Ruptura Prematura de Membranas (RPMO) e Profilaxia GBS [CID O42.9] (Centro Obstétrico)
+- Profilaxia GBS intraparto: Penicilina G cristalina 5 milhões UI IV, depois 2,5–3 milhões UI 4/4h — Até o parto, se GBS positivo/desconhecido com fator de risco. Alergia grave: vancomicina/clindamicina conforme sensibilidade.
+- RPMO pré-termo (<34 sem): Ampicilina + azitromicina (latência) — Ampicilina 2 g IV 6/6h 48h + amoxicilina 500 mg VO 8/8h 5 dias + azitromicina 1 g VO dose única (esquema ACOG). Corticoide antenatal e Mg neuroproteção conforme IG.
+- Corioamnionite: Ampicilina 2 g IV 6/6h + gentamicina 5 mg/kg/dia — Febre materna + taquicardia/taquissistolia/odor: ATB e resolução do parto, não expectar.
+• Confirmar RPMO (pooling, teste, USG), IG, apresentação, vitalidade fetal; evitar toque vaginal repetido no pré-termo sem trabalho de parto.
+• ≥37 sem: indução. 34–36+6: conduta compartilhada (indução vs expectante) conforme protocolo.
+• Sem amoxicilina-clavulanato na RPMO pré-termo (enterocolite neonatal).
+Orientacoes: • Internação para vigilância materno-fetal; retorno imediato se febre, dor, sangramento ou redução de movimentos fetais.
+Ref: ACOG PB 217 (RPMO); ACOG Committee Opinion 797 (GBS); FEBRASGO, RPMO
+
+## Hiperêmese Gravídica — Escada Terapêutica [CID O21.0] (Emergência GO / Enfermaria)
+- 1ª linha: Dimenidrinato + piridoxina VO 6/6–8/8h — Associar medidas dietéticas (fracionar, pequenos goles gelados). Meclizina 25 mg VO 8/8h é alternativa.
+- 2ª linha: Metoclopramida 10 mg VO/IV 8/8h — Menor tempo possível (extrapiramidal). Bromoprida 10 mg 8/8h alternativa, sem superioridade.
+- Resgate: Ondansetrona 4–8 mg VO/IV 8/8h — Constipação/QT; discutir pequeno sinal de fenda oral no 1º trimestre. Não é 1ª linha.
+- Internada/prolongada: Tiamina 100 mg IV ANTES de glicose — Previne Wernicke. Hidratação IV + correção de K/eletrólitos; cetonúria e peso seriados.
+• Internar se perda >5% do peso, cetonúria, distúrbio eletrolítico ou incapacidade de ingestão.
+• Excluir outras causas: ITU, tireotoxicose, gestação molar/múltipla, abdome agudo.
+• IBP só se refluxo associado. Não comprimir intervalos ('intercalar 4/4h' não é esquema validado).
+Orientacoes: • Retorno se vômitos persistentes, tontura, pouca urina ou perda de peso.
+Ref: ACOG PB 189 (náuseas/hiperêmese); FEBRASGO, hiperêmese
+
+## Abortamento e Gestação Ectópica [CID O03.9] (Emergência GO)
+- Estabilização + tipagem: Acesso venoso, Hb, tipagem/Rh, beta-hCG — Anti-D se Rh negativo conforme IG/protocolo local [CONFERIR limiar <12 sem].
+- Abortamento incompleto/retido: Misoprostol ou AMIU/curetagem — Escolha por IG, sangramento, infecção e preferência; ATB se abortamento infectado + esvaziamento urgente.
+- Ectópica estável selecionada: Metotrexato 50 mg/m² IM dose única — Critérios estritos (sem ruptura, beta-hCG, massa, função hepática/renal, seguimento garantido). Instável/rompida: cirurgia imediata.
+- Inibição da lactação: Cabergolina 1 mg VO dose única — Óbito fetal/abortamento tardio/HIV quando indicado; evitar se HAS/pré-eclâmpsia.
+• USG transvaginal + beta-hCG seriado se gestação de localização desconhecida.
+• Dor abdominal + atraso menstrual + beta positivo = ectópica até prova contrária.
+• Analgesia na gestante: paracetamol 1ª escolha; sem dipirona oral de rotina.
+Orientacoes: • Retorno imediato se dor intensa, sangramento volumoso, febre ou desmaio. Contracepção e seguimento do beta-hCG conforme caso.
+Ref: FEBRASGO, abortamento e ectópica; ACOG PB 193 (ectópica) e 200 (perda gestacional precoce)
+
+## Hipertensão na Gestação e no Puerpério — Tratamento Oral [CID O13] (Enfermaria / Alta)
+- Gestação — 1ª linha: Metildopa 250–500 mg VO 8/8h — Titular até máx. 2 g/dia. Alternativas: nifedipina retard 20–60 mg/dia ou hidralazina oral, conforme protocolo.
+- Puerpério (NÃO gestante): Enalapril 5–10 mg VO 12/12h ou captopril 25 mg VO 8/8h — IECA é opção no puerpério/lactação, CONTRAINDICADO na gestação. Titular; vigiar creatinina/K.
+- Associação puerpério: Anlodipino 5 mg VO 1x/dia — 1x/dia (não 12/12h). Hidroclorotiazida 25 mg/dia se necessário e sem contraindicação.
+• TRAVA: captopril/enalapril/losartana nunca na gestação (fetotoxicidade).
+• PA ≥160×110 ou sintomas: emergência hipertensiva obstétrica — ver protocolo pré-eclâmpsia grave (hidralazina IV/labetalol/nifedipina oral + Mg se pré-eclâmpsia).
+• Pré-eclâmpsia pode surgir/piorar no puerpério até 6 semanas.
+Orientacoes: • Aferir PA diariamente, anotar e levar ao médico da unidade. Urgência se PA ≥160×110, cefaleia, escotomas ou epigastralgia.
+Ref: MS, Manual de Gestação de Alto Risco (2022); FEBRASGO, síndromes hipertensivas; ACOG PB 203/222
+
+## Doença Inflamatória Pélvica (DIP) e Cervicite [CID N73.9] (Emergência GO / Ambulatório)
+- Ambulatorial (não gestante): Ceftriaxona 1 g IM dose única — + Doxiciclina 100 mg VO 12/12h por 14 dias + metronidazol 500 mg VO 12/12h por 14 dias.
+- Internada/grave: Ceftriaxona 1 g IV 24/24h + doxiciclina 100 mg 12/12h + metronidazol 500 mg IV 12/12h — Abscesso tubo-ovariano, gestante, vômitos, febre alta ou sem melhora em 72h: internar e imagem.
+- Parcerias: Tratar parcerias dos últimos 60 dias — Abstinência até completar tratamento e parcerias tratadas; testar HIV/sífilis/hepatites e beta-hCG.
+• Diagnóstico clínico: dor pélvica + dor à mobilização cervical/anexial, sem outra causa — tratar empiricamente, não esperar exame.
+• Clindamicina isolada NÃO é esquema de DIP (sem cobertura gonococo/clamídia).
+• Reavaliar em 72h; sem melhora: internar, USG/TC, excluir apendicite/ectópica.
+Orientacoes: • Retorno em 72h obrigatório; urgência se dor pior, febre ou vômitos.
+Ref: CDC STI Guidelines (2021); MS PCDT-IST (2022); FEBRASGO, DIP
+
+## Alta Hospitalar — Parto Vaginal [CID O80] (Para Casa / Alta)
+- Analgesia puerpério: Paracetamol 500–750 mg VO 6/6h se dor — Máx. 4 g/dia. Associar ibuprofeno 600 mg VO 8/8h por até 5 dias se sem contraindicação (compatível com lactação).
+- Cólica/gases: Escopolamina 10 mg VO 8/8h se cólica; simeticona 40 mg VO 6/6h se gases — Só se sintomática, curto prazo. Sulfato ferroso 40 mg elementar/dia se anemia/indicado.
+- Profilaxia HPP (no parto): Oxitocina 10 UI IM logo após o nascimento — Manejo ativo do 3º período; não esperar dequitação.
+• Revisão puerperal na UBS em 7–10 dias e 40 dias; contracepção definida antes da alta.
+• Períneo: higiene com água e sabão, secar; gelo local se edema/dor.
+• Amamentação sob livre demanda; orientar pega e sinais de mastite.
+Orientacoes: • Urgência se sangramento aumentado, febre ≥38°C, lóquios fétidos, dor perineal intensa ou cefaleia/escotomas.
+Ref: MS, Caderneta da Gestante/puerpério; FEBRASGO, puerpério; ACOG, analgesia pós-parto
+
+================ MEDICACOES (dose principal) ================
+
+## Ácido Acetilsalicílico (AAS) — Antiagregante Plaquetário | USO ORAL | Comprimido 100 mg
+Preparo: Uso oral direto (mastigar 300 mg na SCA; evitar dose analgésica no 3º trimestre)
+- Síndrome Coronariana Aguda (IAM c/ ou s/ Supra): 03 comprimidos (300 mg) VO mastigados e engolidos imediatamente na admissão. Manutenção: 100 mg VO 1x/dia.
+- AVCi (Não trombolisado ou após 24h + TC controle): 01 a 03 comprimidos (100 a 300 mg) VO 1x/dia.
+- Profilaxia de Pré-Eclâmpsia (12 a 36 semanas): 100 mg VO à noite, ao deitar, da 12ª até a 36ª semana (iniciar preferencialmente antes de 16 semanas em alto risco).
+ALERTA GESTACAO: dose analgésica evitar no 3º trimestre; 100 mg/dia é a profilaxia de pré-eclâmpsia indicada.
+Ref: SBC — Diretriz de SCA; MS, Manual de Gestação de Alto Risco (2022) e FEBRASGO, pré-eclâmpsia (profilaxia)
+
+## Ácido Tranexâmico (Transamin) — Antifibrinolítico | USO INTRAVENOSO | Ampola 250 mg/5 mL
+Preparo: 4 ampolas (1 g) + 100 mL SF 0,9% IV em 10 min
+- Choque Hemorrágico / Trauma / HPP (< 3h): Ataque: 1 g (4 ampolas) em 100 mL SF 0,9% IV em 10 minutos. Manutenção PTM: 1 g IV em 8h (ou repetir 1 g após 30 min na HPP).
+- Sangramento Uterino Anormal (SUA Agudo VO): 1 g VO de 8/8 horas por até 5 dias nos dias de maior sangramento (conferir bula/contraindicações trombóticas).
+Ref: FEBRASGO/MS, hemorragia pós-parto; estudos WOMAN (2017) e CRASH-2
+
+## Acetilcisteína (NAC) — Mucolítico / Antídoto Paracetamol | USO ORAL / INTRAVENOSO | Sachê 200 mg / 600 mg | Ampola 300 mg/3 mL
+Preparo: VO: 1 sachê em 200 mL água | IV: SF 0,9% conforme fase (21h)
+- Síndrome Gripal / Mucolítico VO: Diluir 01 sachê (200 mg) em 200 mL de água VO de 12/12h por 5 dias (ou 600 mg VO à noite).
+- Intoxicação por Paracetamol (Esquema IV 21h): 1ª fase: 150 mg/kg (máx 15 g) em 200 mL SF 0,9% IV em 1h. 2ª fase: 50 mg/kg em 500 mL SF em 4h. 3ª fase: 100 mg/kg em 1000 mL SF em 16h.
+Ref: Bula ANVISA (Fluimucil); esquema de Prescott/Rumack-Matthew na intoxicação por paracetamol — conferir tetos por peso em fonte oficial antes de prescrever
+
+## Adenosina — Antiarrítmico (TSVP) | USO INTRAVENOSO | Ampola 6 mg/2 mL
+Preparo: Pura em bolus ultra-rápido + flush imediato 20 mL SF 0,9% (torneira 3 vias)
+- Taquicardia Supraventricular Paroxística (TSVP Estável): 1ª dose: 6 mg IV bolus ultra-rápido + flush 20 mL SF 0,9%. 2ª dose (após 1–2 min): 12 mg IV bolus. 3ª dose: 12 mg IV bolus.
+Ref: AHA, ACLS (2020); ACC/AHA/HRS, taquicardia supraventricular
+
+## Adrenalina (Epinefrina) — Catecolamina / Vasopressor | USO INTRAMUSCULAR / INTRAVENOSO | Ampola 1 mg/mL (1:1000)
+Preparo: IM/PCR: Pura | BIC Choque: 6 amp + 94 mL SF (60 mcg/mL) | Push: 1 amp + 99 mL SF (10 mcg/mL)
+- Anafilaxia (1ª Linha Absoluta — IM): Adultos: 0,5 mL (0,5 mg) puro via IM no músculo vasto lateral da coxa (repetir 5–15 min até 2x). Crianças: 0,01 mg/kg (máx 0,3 mg) IM.
+- Parada Cardiorrespiratória — PCR (FV/TVsp e Assistolia/AESP): 1 mg (1 ampola) IV em bolus puro + flush 20 mL SF 0,9% a cada 3 a 5 minutos.
+- Bradicardia Instável Refratária / Choque (BIC): Diluir 6 ampolas (6 mg) em 94 mL SF 0,9% (60 mcg/mL). Infundir em BIC a 2 a 10 mcg/min (2 a 10 mL/h).
+Ref: WAO, Anaphylaxis Guidance (2020) e ASBAI (anafilaxia); AHA, ACLS (2020) (PCR/bradicardia)
+
+## Albumina Humana 20% — Expansor Coloidal / Hepatologia | USO INTRAVENOSO | Frasco 50 mL (10 g/frasco)
+Preparo: Infusão IV direta lenta (não diluir em água destilada)
+- Peritonite Bacteriana Espontânea — PBE (Prevenção SHR): D1 (diagnóstico): 1,5 g/kg IV. D3 (48h após): 1,0 g/kg IV.
+- Paracentese de Grande Volume (> 5 Litros): 6 a 8 g IV para cada litro de líquido ascítico retirado acima de 5 litros.
+Ref: EASL, doença hepática descompensada (2018); AASLD, ascite/PBE
+
+## Alteplase (rtPA) — Trombolítico / Fibrinolítico | USO INTRAVENOSO | Frasco-ampola 50 mg + 50 mL diluente
+Preparo: Reconstituir sem agitar (1 mg/mL)
+- AVCi Agudo (< 4,5h do início dos sintomas): 0,9 mg/kg (máx 90 mg): 10% da dose em bolus IV em 1 min + 90% restantes em BIC durante 60 min.
+- TEP Maciço com Instabilidade Hemodinâmica: 100 mg IV em bomba de infusão contínua durante 2 horas.
+Ref: AHA/ASA, AVC isquêmico agudo (2019); ESC, tromboembolismo pulmonar (2019)
+
+## Amiodarona — Antiarrítmico Classe III | USO INTRAVENOSO | Ampola 150 mg/3 mL
+Preparo: PCR: Pura | Ataque FA: 150 mg + 100 mL SG 5% | Manut: 900 mg + 250 mL SG 5%
+- PCR em Ritmos Chocáveis Refratários (FV / TV sem Pulso): 1º bolus (após 3º choque): 300 mg (2 ampolas) IV puro. 2º bolus (após 5º choque): 150 mg (1 ampola) IV.
+- Fibrilação Atrial / Taquiarritmias Estáveis: Ataque: 150 mg (1 amp) + 100 mL SG 5% IV em 10 min. Manutenção: 900 mg (6 amp) + 250 mL SG 5% IV em 24h.
+Ref: AHA, ACLS (2020); SBC, fibrilação atrial
+
+## Amoxicilina — Antibiótico Beta-Lactâmico | USO ORAL | Cápsula/Comp. 500 mg ou 875 mg
+Preparo: Uso oral direto (seguro na gestação)
+- Pneumonia Adquirida na Comunidade — PAC (Hígido): 500 mg VO de 8/8h (ou 875 mg VO de 12/12h) por 5 a 7 dias.
+- Faringoamigdalite / Sinusite Bacteriana Aguda: 500 mg VO de 8/8h (ou 875 mg VO 12/12h) por 7 a 10 dias.
+Ref: SBPT, Diretrizes de PAC (2018); IDSA, sinusite/faringite
+
+## Amoxicilina Suspensão Oral (Pediatria) — Antibiótico Pediátrico | USO ORAL | Suspensão 250 mg/5 mL
+Preparo: Reconstituir com água filtrada até a marca e agitar antes de usar
+- Amigdalite / Otite Média Aguda / PAC Pediátrica: 50 mg/kg/dia divididos de 8/8h por 7 a 10 dias (ou 80–90 mg/kg/dia se OMA grave ou PAC).
+Ref: SBP, otite/pneumonia; AAP, otite média aguda (2013) — conferir divisão/teto por dose em fonte oficial antes de prescrever
+
+## Amoxicilina + Clavulanato — Antibiótico Beta-Lactâmico + Inibidor | USO ORAL / INTRAVENOSO | Comp. 875/125 mg | Frasco 1 g/200 mg
+Preparo: VO junto às refeições | IV: 1 g + 100 mL SF 0,9% em 30 min
+- Pneumonia Comunitária — PAC (Comorbidades / ATB prévio): 01 comprimido (875/125 mg) VO de 12/12h por 5 a 7 dias (associar Azitromicina 500 mg/dia ou Claritromicina).
+- Exacerbação Aguda de DPOC (Moderada / Grave): 01 comprimido (875/125 mg) VO de 12/12h por 7 dias.
+Ref: SBPT, Diretrizes de PAC (2018); GOLD (2024), exacerbação de DPOC
+
+## Ampicilina — Antibiótico Aminopenicilina | USO INTRAVENOSO | Frasco-ampola 1 g
+Preparo: 2 g + 100 mL SF 0,9% IV em 30 min
+- Meningite Bacteriana (> 50 anos / Gestante / Listeria): 2 g IV de 4/4 horas por 21 dias (associado à Ceftriaxona).
+- Profilaxia GBS intraparto / RPMO Pretermo: Ataque: 2 g IV + Manutenção: 1 g IV de 4/4h até o parto (ou 2 g IV 6/6h por 48h na RPMO).
+Ref: MS/FEBRASGO, GBS e rotura prematura de membranas; IDSA/ESCMID, meningite bacteriana
+
+## Atorvastatina — Estatina de Alta Potência | USO ORAL | Comprimido 40 mg ou 80 mg
+Preparo: Uso oral à noite (contraindicada na gestação)
+- Síndrome Coronariana Aguda / AVCi Aterosclerótico: 40 a 80 mg VO na admissão e manter 1x/dia à noite.
+ALERTA GESTACAO: contraindicada na gestação.
+Ref: SBC, dislipidemia/SCA; AHA, colesterol — suspender na gestação salvo indicação específica
+
+## Atropina — Anticolinérgico / Parassimpaticolítico | USO INTRAVENOSO | Ampola 0,5 mg/mL
+Preparo: Pura em bolus IV
+- Bradicardia Instável (1ª Linha): 1 mg (2 ampolas) IV em bolus a cada 3 a 5 minutos. Dose máxima acumulada: 3 mg.
+- Intoxicação por Organofosforados / Síndrome Colinérgica: 1 a 2 mg IV em bolus a cada 5 a 10 minutos até secar secreções pulmonares.
+Ref: AHA, ACLS (2020), bradicardia; OMS, intoxicação por organofosforados
+
+## Azitromicina — Antibiótico Macrolídeo | USO ORAL / INTRAVENOSO | Comp. 500 mg | Frasco 500 mg (IV)
+Preparo: VO direto | IV: 500 mg + 250 mL SF 0,9% em 60 min
+- Pneumonia Adquirida na Comunidade — PAC / DPOC: 500 mg VO (ou IV) 1x/dia por 5 dias.
+- Cervicite / RPMO Pretermo (Dose Única): 1 g (02 comprimidos de 500 mg) VO em dose única.
+Ref: SBPT, Diretrizes de PAC (2018); MS, PCDT de IST (2022)
+
+## Betametasona (Celestone Soluspan) — Corticoide Antenatal | USO INTRAMUSCULAR | Ampola 6 mg/mL (3+3 mg)
+Preparo: 02 ampolas (12 mg) IM profunda
+- Maturação Pulmonar Fetal (Gestação 24 a 34 semanas): 12 mg (02 ampolas) IM profunda a cada 24 horas por 2 dias (total 2 doses = 24 mg).
+Ref: FEBRASGO/MS, trabalho de parto prematuro e Gestação de Alto Risco (2022); ACOG, corticoide antenatal
+
+## Bicarbonato de Sódio 8,4% — Alcalinizante / Eletrolítico | USO INTRAVENOSO | Frasco 100 mL / Ampola 10 mL (1 mEq/mL)
+Preparo: CAD: 100 mL + 400 mL AD | Rabdomiólise: 150 mL + 1000 mL SG 5%
+- Cetoacidose Diabética Grave (Somente se pH < 6,9): Diluir 100 mL de Bicarbonato 8,4% em 400 mL de Água Destilada e infundir IV em 2 horas.
+- Rabdomiólise (Alcalinização Urinária): Diluir 150 mL em 1000 mL SG 5% e infundir IV a 200 mL/h (meta pH urinário > 6,5).
+Ref: ADA, Standards of Care (cetoacidose diabética) — sem uso rotineiro fora de acidemia grave
+
+## Brometo de Ipratrópio (Atrovent) — Broncodilatador Anticolinérgico | USO INALATÓRIO | Frasco gotas 0,25 mg/mL
+Preparo: 20 a 40 gotas + 3 a 5 mL SF 0,9%
+- Crise Asmática / DPOC Exacerbado / Broncoespasmo: 20 a 40 gotas diluídas em 3 a 5 mL de SF 0,9% via inalatória a cada 20 min na 1ª hora (associado ao Fenoterol).
+Ref: GINA (2024); SBPT, asma
+
+## Bromoprida — Antiemético / Pró-cinético | USO ORAL / INTRAVENOSO | Comp. 10 mg | Ampola 10 mg/2 mL
+Preparo: VO direto | IV diluído em 10–20 mL SF 0,9%
+- Náuseas e Vômitos (Urgência e Pós-Operatório): 10 mg VO ou IV de 8/8 horas se náuseas ou vômitos. Na gestação, preferir dimenidrinato/metoclopramida conforme protocolo.
+Ref: Bula ANVISA/RENAME — sintomático sem diretriz forte; conferir em fonte oficial antes de prescrever
+
+## Cabergolina — Agonista Dopaminérgico | USO ORAL | Comprimido 0,5 mg
+Preparo: Uso oral em dose única (inibição de lactação)
+- Inibição da Lactação (Óbito Fetal / Abortamento Tardio / HIV): 02 comprimidos (1,0 mg) VO em dose única.
+ALERTA GESTACAO: não usar se deseja amamentar; contraindicada em hipertensão/pré-eclâmpsia.
+Ref: Bula ANVISA (Dostinex); FEBRASGO, lactação
+
+## Captopril — Anti-Hipertensivo IECA | USO ORAL | Comprimido 25 mg
+Preparo: CONTRAINDICADO na gestação; seguro na lactação
+- Hipertensão Arterial no Puerpério / Insuficiência Cardíaca: 01 comprimido (25 mg) VO de 8/8 horas (iniciar 12,5 a 25 mg 8/8h).
+ALERTA GESTACAO: contraindicado na gestação (fetotoxicidade). Compatível com lactação.
+Ref: SBC, Diretriz Brasileira de Hipertensão Arterial (2020); FEBRASGO, puerpério
+
+## Cefazolina — Cefalosporina 1ª Geração | USO INTRAVENOSO | Frasco-ampola 1 g
+Preparo: 1 a 2 g + 100 mL SF 0,9% IV em 30 min
+- Antibioticoprofilaxia Cirúrgica (Cesárea / Histerectomia): 2 g IV em dose única dentro de 60 min antes da incisão (3 g se ≥120 kg). Alergia grave a betalactâmico: clindamicina 900 mg IV + gentamicina 5 mg/kg IV.
+- Celulite / Erisipela Moderada a Grave (Internado): 1 a 2 g IV de 8/8 horas.
+Ref: ASHP, profilaxia cirúrgica; FEBRASGO/ACOG, profilaxia em cesárea
+
+## Cefalexina — Cefalosporina 1ª Geração | USO ORAL | Comprimido/Cápsula 500 mg
+Preparo: Uso oral direto (seguro na gestação)
+- Infecção do Trato Urinário (Cistite na Gestação ou Adulto): 01 comprimido (500 mg) VO de 6/6 horas por 7 dias.
+- Celulite / Erisipela Não Purulenta Leve: 01 comprimido (500 mg) VO de 6/6 horas por 7 a 10 dias.
+Ref: MS/FEBRASGO, ITU na gestação; IDSA, infecções de pele e partes moles
+
+## Ceftriaxona (Rocefin) — Cefalosporina 3ª Geração | USO INTRAVENOSO / INTRAMUSCULAR | Frasco-ampola 1 g | 500 mg
+Preparo: 1 a 2 g + 100 mL SF 0,9% IV em 30 min
+- Pneumonia Adquirida na Comunidade — PAC (Internado): 1 a 2 g IV 1x/dia por 7 dias (associar Azitromicina 500 mg/dia ou Claritromicina).
+- Pielonefrite Aguda (Gestante Hospital-Dia ou Adulto): 2 g (02 ampolas) em 100 mL SF 0,9% IV em 30 min, 1x/dia.
+- Meningite Bacteriana Aguda: 2 g IV de 12/12 horas por 10 a 14 dias.
+- DIP / Cervicite Gonocócica (Dose Única IM): 500 mg IM em dose única (1 g se ≥150 kg) + doxiciclina 100 mg VO 12/12h por 14 dias + metronidazol 500 mg VO 12/12h por 14 dias na DIP.
+Ref: SBPT, Diretrizes de PAC (2018); MS, PCDT de IST (2022); IDSA, meningite
+
+## Cetoprofeno — Anti-Inflamatório (AINE) | USO INTRAVENOSO / ORAL | Ampola 100 mg/2 mL | Comp. 100 mg
+Preparo: IV: 100 mg + 100 mL SF 0,9% em 20 min (CI gestação / ClCr < 30)
+- Cólica Nefrética / Lombalgia Mecânica Aguda: 100 mg IV em 100 mL SF 0,9% em 20 min (ou 100 mg VO de 12/12h).
+ALERTA GESTACAO: evitar na gestação, sobretudo ≥20 semanas.
+Ref: Bula ANVISA; EAU, urolitíase (cólica nefrética)
+
+## Ciprofloxacino — Antibiótico Fluoroquinolona | USO ORAL / INTRAVENOSO | Comp. 500 mg | Bolsa IV 400 mg/200 mL
+Preparo: VO direto | IV em 60 min (CONTRAINDICADO na gestação)
+- Pielonefrite / ITU Complicada (Não Gestante): 500 mg VO de 12/12h ou 400 mg IV de 12/12h por 7 a 10 dias.
+ALERTA GESTACAO: evitar na gestação — usar alternativa.
+Ref: MS/IDSA, ITU complicada/pielonefrite; alertas ANVISA sobre fluoroquinolonas (uso de reserva)
+
+## Clindamicina — Antibiótico Lincosamida | USO ORAL / INTRAVENOSO | Cápsula 300 mg | Ampola 600 mg/4 mL
+Preparo: VO direto | IV: 600 mg + 100 mL SF 0,9% em 30 min
+- Vaginose Bacteriana (VO): 300 mg VO de 12/12 horas por 7 dias. Na DIP: 900 mg IV de 8/8h + gentamicina (esquema internado).
+- Pneumonia Aspirativa / Celulite Purulenta (IV): 600 mg IV de 8/8 horas.
+Ref: MS, PCDT de IST (2022); IDSA, pele e partes moles
+
+## Clopidogrel — Antiagregante Inibidor P2Y12 | USO ORAL | Comprimido 75 mg
+Preparo: Uso oral direto
+- Síndrome Coronariana Aguda (Dupla Antiagregação): Fibrinólise/clínico: 300 mg (4 cp) VO ataque + 75 mg/dia. Angioplastia primária: 600 mg (8 cp) VO ataque + 75 mg/dia.
+- AVCi Minor (NIHSS ≤ 3) ou AIT Alto Risco: Ataque 300 mg (4 cp) VO + 75 mg VO 1x/dia por 21 dias associado ao AAS.
+Ref: SBC, SCA (2021); AHA/ASA, prevenção secundária de AVC (2021)
+
+## Cloreto de Potássio (KCl) 19,1% — Repositor Eletrolítico (Potássio) | USO INTRAVENOSO | Ampola 10 mL (25 mEq/ampola)
+Preparo: Periférico: 1 amp + 1000 mL SF 0,9% | Central: 2 amp + 1000 mL SF 0,9%
+- Hipocalemia Grave (K < 2,5–3,0 mEq/L ou ECG alterado): Periférico: 1 amp (25 mEq) + 1000 mL SF 0,9% IV em 3h. Central: 2 amp (50 mEq) + 1000 mL SF 0,9% IV em 3h.
+Ref: Bula ANVISA/RENAME; reposição hospitalar de potássio com monitorização conforme velocidade
+
+## Dexametasona — Corticosteroide Potente | USO INTRAVENOSO / ORAL | Ampola 4 mg/mL (2,5 mL = 10 mg) | Comp. 4 mg
+Preparo: IV: Pura lenta ou diluída em 50–100 mL SF 0,9%
+- Meningite Bacteriana Aguda (Antes/Junto 1ª dose ATB): 10 mg (ou 0,15 mg/kg) IV de 6/6 horas por 4 dias.
+- Compressão Medular / Edema Cerebral Vasogênico: Ataque: 10 mg IV bolus + Manutenção: 4 mg IV de 6/6 horas.
+- COVID-19 / Hipoxemia com Necessidade de O2: 6 mg VO ou IV 1x/dia por até 10 dias.
+Ref: IDSA/ESCMID, meningite bacteriana; RECOVERY (2021)/MS, COVID-19
+
+## Diazepam — Benzodiazepínico (Anticonvulsivante) | USO INTRAVENOSO / ORAL | Ampola 10 mg/2 mL | Comp. 10 mg
+Preparo: IV: Puro e lento (NUNCA fazer via IM — absorção errática)
+- Crise Convulsiva Ativa (1ª Linha com Acesso IV): 10 mg (2 mL) IV puro e lento. Pode repetir 1 dose após 5 min se persistir a crise.
+- Síndrome de Abstinência Alcoólica (CIWA-Ar ≥ 10): 5 a 10 mg IV ou VO a cada 1 hora até sedação leve / CIWA-Ar < 10.
+Ref: AES, estado de mal epiléptico (2016); ASAM, abstinência alcoólica
+
+## Dipirona Monoidratada — Analgésico / Antitérmico | USO ORAL / INTRAVENOSO | Comp. 500 mg | Ampola 1 g/2 mL | Gotas 500 mg/mL
+Preparo: IV: 1 g diluído em 20 a 100 mL SF 0,9% lento (máx. 4 g/dia)
+- Analgesia e Antitérmico Adulto NÃO Gestante (Alta / Domiciliar): 01 a 02 comprimidos (500 mg a 1 g) VO de 6/6 horas se dor ou febre.
+- Analgesia Intravenosa (Pronto-Socorro / Enfermaria): 1 g diluído em 20 a 100 mL SF 0,9% IV lento de 6/6 horas (máx. 4 g/dia). Na gestante, preferir paracetamol; dipirona só com indicação médica, evitando 1º/3º trimestres.
+- Analgesia e Antitérmico Pediátrico (Gotas 500 mg/mL): 1 gota/kg (20–25 mg/kg) VO de 6/6 horas (máx 40 gotas/dose) se dor ou febre.
+ALERTA GESTACAO: não usar no 1º trimestre nem nos últimos 3 meses; 2º trimestre só com avaliação risco/benefício. Na amamentação, bula ANVISA orienta evitar durante e por 48 h após. Na gestação, paracetamol é a 1ª escolha.
+Ref: Bula ANVISA (gestação/lactação e teto diário); SBP, febre na criança
+
+## Dobutamina — Inotrópico Beta-1 Adrenérgico | USO INTRAVENOSO | Ampola 250 mg/20 mL
+Preparo: 1 ampola (250 mg) + 230 mL SF 0,9% ou SG 5% (1000 mcg/mL)
+- Choque Cardiogênico / EAP Perfil C (Inotrópico): Iniciar em BIC a 2,5 mcg/kg/min e titular até 15 a 20 mcg/kg/min (associar Noradrenalina se PAS < 90 mmHg).
+Ref: SBC, insuficiência cardíaca; AHA, insuficiência cardíaca (2022)
+
+## Enoxaparina Sódica (Clexane) — Heparina de Baixo Peso Molecular | USO SUBCUTÂNEO | Seringa 40 mg, 60 mg ou 80 mg
+Preparo: SC direto (ajustar para 1 mg/kg 1x/dia se ClCr < 30 mL/min)
+- Anticoagulação Plena (TVP / TEP Estável / SCASSST): 1 mg/kg via SC de 12/12 horas (1 mg/kg 1x/dia se ClCr < 30 mL/min).
+- Profilaxia de TEV em Internados: 40 mg SC 1x/dia (ou 40 mg SC 12/12h se IMC > 40).
+ALERTA GESTACAO: anticoagulante de escolha na gestação; suspender 12–24 h antes de neuroeixo conforme dose.
+Ref: CHEST, tromboembolismo venoso (2021); FEBRASGO, tromboembolismo na gestação
+
+## Escopolamina (Butilbrometo) — Antiespasmódico | USO ORAL / INTRAVENOSO | Comp. 10 mg | Ampola 20 mg/mL
+Preparo: VO direto | IV lento diluído em 10 mL SF 0,9%
+- Cólicas Uterinas / Abdominais / Biliares: 01 comprimido (10 mg) VO ou 1 ampola (20 mg) IV de 6/6h ou 8/8h se cólica.
+Ref: Bula ANVISA (Buscopan) — evidência limitada; conferir em fonte oficial antes de prescrever
+
+## Etomidato — Hipnótico (SRI) | USO INTRAVENOSO | Ampola 20 mg/10 mL (2 mg/mL)
+Preparo: Puro em bolus rápido
+- Sequência Rápida de Intubação — SRI (1ª Escolha Estável): 0,3 mg/kg (0,15 mL/kg) IV em bolus rápido.
+Ref: Bula ANVISA; literatura de sequência rápida de intubação
+
+## Fenitoína (Hidantal) — Anticonvulsivante (2ª Linha EME) | USO INTRAVENOSO | Ampola 250 mg/5 mL (50 mg/mL)
+Preparo: Diluir EXCLUSIVAMENTE em 250 mL SF 0,9% (precipita em SG 5%)
+- Crise Convulsiva / Estado de Mal Epiléptico (2ª Linha): 15 a 20 mg/kg IV em 250 mL SF 0,9%, velocidade máxima de 50 mg/min (30 min).
+ALERTA GESTACAO: não substitui MgSO4 na eclâmpsia; teratogenicidade — uso só com indicação neurológica.
+Ref: AES, estado de mal epiléptico (2016); bula ANVISA
+
+## Fenoterol (Berotec) — Broncodilatador Beta-2 Agonista | USO INALATÓRIO | Frasco gotas 5 mg/mL
+Preparo: 10 a 20 gotas + 3 a 5 mL SF 0,9%
+- Crise Asmática / DPOC Exacerbado (preferir salbutamol — GINA): Preferir salbutamol (SABA da GINA). Se fenoterol for a opção disponível: 10 a 20 gotas diluídas em 3 a 5 mL de SF 0,9% (3 ciclos de 20/20 min na 1ª hora), vigiando taquicardia/tremor. Não usar como tratamento de hipercalemia.
+Ref: Bula ANVISA (Berotec) — não é o SABA preferido da GINA (2024); preferir salbutamol
+
+## Fentanil — Analgesia Opioide / Sedoanalgesia | USO INTRAVENOSO | Ampola 50 mcg/mL (2 mL ou 10 mL)
+Preparo: SRI: Puro lento | BIC: 20 mL (1000 mcg) + 80 mL SF 0,9% (10 mcg/mL)
+- Pré-Tratamento na SRI (Simpatólise em HIC / Aorta / SCA): 1 a 3 mcg/kg IV lento 3 minutos antes do hipnótico.
+- Analgesia Contínua Pós-IOT (BIC): Infundir solução 10 mcg/mL em BIC a 2,5 a 20 mL/h (25 a 200 mcg/h).
+Ref: Bula ANVISA; SCCM, PADIS (2018), analgesia/sedação
+
+## Furosemida — Diurético de Alça | USO INTRAVENOSO / ORAL | Ampola 20 mg/2 mL | Comp. 40 mg
+Preparo: IV: Pura em bolus
+- Edema Agudo de Pulmão (EAP) / IC Descompensada: 0,5 a 1 mg/kg IV em bolus (40 a 80 mg IV; ou 1 a 2,5x a dose oral habitual).
+- Ascite Cirrótica / Manutenção IC (Via Oral): 01 comprimido (40 mg) VO 1x/dia pela manhã.
+Ref: SBC/ESC, insuficiência cardíaca
+
+## Gluconato de Cálcio 10% — Estabilizador de Membrana / Eletrólito | USO INTRAVENOSO | Ampola 10 mL (1 g)
+Preparo: 1 a 2 ampolas + 100 mL SF 0,9% ou SG 5%
+- Hipercalemia com Alteração de ECG (1ª Medida Imediata): 1 a 2 ampolas (10–20 mL) + 100 mL SF 0,9% IV em 5 a 10 minutos.
+- Antídoto Intoxicação por Sulfato de Magnésio / Hipocalcemia: 1 ampola (10 mL = 1 g) IV lento em 3 a 5 minutos.
+Ref: UK Kidney Association, hipercalemia aguda (2023); KDIGO
+
+## Haloperidol (Haldol) — Antipsicótico Típico | USO INTRAMUSCULAR / INTRAVENOSO | Ampola 5 mg/mL (1 mL)
+Preparo: IM puro | IV lento (vigiar intervalo QTc no ECG)
+- Delirium Hiperativo e Agitação Psicomotora Aguda: 2,5 a 5 mg (0,5 a 1 mL) IM ou IV lento. Repetir a cada 30–60 min S/N (até 3x; máx 20 mg/dia).
+Ref: Bula ANVISA; SCCM, PADIS (delirium) — cautela com QT e em idosos
+
+## Hidralazina — Vasodilatador Arterial Direto | USO INTRAVENOSO / ORAL | Ampola 20 mg/mL | Comp. 25 mg
+Preparo: IV: 1 amp (20 mg) + 19 mL AD (1 mg/mL) -> aplicar 5 mg (5 mL) IV lento
+- Emergência Hipertensiva na Gestação / Pré-Eclâmpsia Grave: Diluir 1 amp (20 mg) em 19 mL AD (1 mg/mL). Fazer 5 mg (5 mL) IV lento; repetir 5–10 mg 20/20 min se PA ≥ 160x110 (máx 30 mg).
+- Hipertensão Arterial na Gestação / Puerpério (VO): 25 a 50 mg VO de 8/8 horas (titular conforme PA; associar metildopa/nifedipina retard conforme protocolo).
+Ref: FEBRASGO, pré-eclâmpsia; MS, Gestação de Alto Risco (2022); ACOG, hipertensão na gestação
+
+## Hidrocortisona — Corticosteroide Sistêmico | USO INTRAVENOSO | Frasco-ampola 100 mg ou 500 mg
+Preparo: Reconstituir em 2 mL diluente (bolus IV direto ou em 50 mL SF 0,9%)
+- Choque Séptico Refratário às Drogas Vasoativas: 50 mg IV de 6/6 horas.
+Ref: Surviving Sepsis Campaign (2021) — choque com vasopressor persistente
+
+## Ibuprofeno — Anti-Inflamatório (AINE) | USO ORAL | Comp. 600 mg | Gotas 100 mg/mL
+Preparo: Uso oral após refeições (CONTRAINDICADO na gestação!)
+- Pós-Parto Cesárea/Normal, Cirurgia GO e Lombalgia: 01 comprimido (600 mg) VO de 8/8 horas por 5 dias.
+- Analgesia / Antitérmico Pediátrico (Gotas 100 mg/mL): 1 gota/kg (10 mg/kg) VO de 8/8 horas (máx 40 gotas/dose).
+ALERTA GESTACAO: evitar na gestação, sobretudo ≥20 semanas (oligoidrâmnio/ducto). No pós-parto é opção compatível com amamentação.
+Ref: Bula ANVISA; SBP, analgesia/antitérmico
+
+## Insulina Humana Regular — Insulina de Ação Rápida | USO INTRAVENOSO / SUBCUTÂNEO | Frasco-ampola 100 UI/mL
+Preparo: CAD: 50 UI + 250 mL SF (0,2 UI/mL) | Hipercalemia: 10 UI + Glicose 50% 50 mL (25 g)
+- Cetoacidose Diabética (CAD) — BIC (Somente se K+ ≥ 3,3): BIC 0,1 UI/kg/h (sem bolus rotineiro; bolus só se atraso da infusão). Não iniciar se K+ < 3,3 (repor K+ e só então insulina); entre 3,3–5,2 repor K+ junto mEq/L — repor potássio antes.
+- Hipercalemia Grave (Solução Polarizante): 10 UI IV + Glicose 50% 50 mL (25 g) IV em 15–30 min, com glicemia seriada por até 6 h (risco de hipoglicemia).
+Ref: ADA, Standards of Care (CAD e hipercalemia); SBD, cetoacidose diabética
+
+## Levofloxacino — Quinolona Respiratória | USO ORAL / INTRAVENOSO | Comp. 750 mg / 500 mg | Bolsa IV 750 mg
+Preparo: VO direto | IV infusão lenta em 60–90 min (CI na gestação)
+- Pneumonia Comunitária — PAC / Pielonefrite Aguda: 750 mg VO ou IV 1x/dia por 5 dias (ou 500 mg/dia por 7 dias).
+ALERTA GESTACAO: evitar na gestação — usar alternativa.
+Ref: SBPT, Diretrizes de PAC (2018); IDSA, PAC/pielonefrite — fluoroquinolona de reserva
+
+## Metildopa — Anti-Hipertensivo de Ação Central | USO ORAL | Comprimido 250 mg ou 500 mg
+Preparo: 1ª escolha na gestação
+- Hipertensão Arterial na Gestação (1ª Linha): 250 a 500 mg VO de 8/8h ou 12/12h (dose máxima: 2.000 mg/dia).
+Ref: FEBRASGO, hipertensão na gestação; MS, Gestação de Alto Risco (2022)
+
+## Metronidazol — Antimicrobiano / Anaeróbios | USO ORAL / INTRAVENOSO / INTRAVAGINAL | Comp. 250 mg | Bolsa IV 500 mg | Gel Vaginal
+Preparo: VO direto (abstinência alcoólica obrigatória) | IV 100 mL em 30 min
+- Vaginose Bacteriana / Tricomoníase / DIP: 02 comprimidos (500 mg) VO de 12/12 horas por 7 dias (14 dias na DIP).
+- Infecções Intra-Abdominais / Anaeróbios (Internado): 500 mg IV de 8/8 horas.
+ALERTA GESTACAO: pode ser usado na gestação quando indicado (vaginose/tricomoníase/DIP), inclusive 1º trimestre.
+Ref: MS, PCDT de IST (2022); IDSA, infecção intra-abdominal
+
+## Midazolam — Benzodiazepínico (Convulsão / Sedação) | USO INTRAMUSCULAR / INTRAVENOSO | Ampola 15 mg/3 mL (5 mg/mL)
+Preparo: IM: Puro | BIC: 10 amp (150 mg) + 120 mL SG 5% (1 mg/mL)
+- Crise Convulsiva Ativa SEM Acesso Venoso (1ª Linha IM): 10 mg (2 mL) via IM puro no músculo.
+- Sedação Contínua Pós-IOT / EME Refratário (BIC): Ataque: 0,2 mg/kg IV. Manutenção BIC (1 mg/mL): 0,05 a 0,1 mg/kg/h.
+Ref: AES, estado de mal epiléptico (2016); SCCM, PADIS
+
+## Morfina — Analgésico Opioide Forte | USO INTRAVENOSO | Ampola 10 mg/mL (1 mL)
+Preparo: 1 ampola (10 mg) + 9 mL Água Destilada (1 mg/mL)
+- Dor Intensa / SCA Refratária / EAP / Dissecção de Aorta: Diluir 1 amp (10 mg) + 9 mL AD (1 mg/mL). Administrar 2 a 4 mg IV lento; repetir S/N vigiando FR e PA.
+Ref: SBC, SCA/insuficiência cardíaca; bula ANVISA — sem uso rotineiro em SCA/EAP
+
+## Nifedipina — Bloqueador Canal de Cálcio | USO ORAL | Comp. 10 mg ou 20 mg Retard
+Preparo: Uso oral direto (NUNCA mastigar ou usar sublingual)
+- Emergência Hipertensiva na Gestação / Pré-Eclâmpsia Grave: 10 mg VO (deglutir inteiro); repetir 10 mg VO após 20 min S/N até PA 140–150 x 90–100 mmHg (máx 30 mg).
+- Tocólise no Trabalho de Parto Prematuro (24 a 34 sem): 10 mg VO, repetir 10 mg a cada 20 min até 2x na 1ª hora (total 30 mg); depois 20 mg VO de 8/8h por 48h. Engolir inteiro, nunca sublingual.
+Ref: FEBRASGO, pré-eclâmpsia e trabalho de parto prematuro; MS, Gestação de Alto Risco (2022) — liberação imediata na emergência/tocólise, nunca sublingual
+
+## Nitroglicerina (Tridil) — Vasodilatador Venoso / Coronariano | USO INTRAVENOSO | Ampola 50 mg/10 mL
+Preparo: 1 ampola (50 mg) + 240 mL SF 0,9% ou SG 5% (200 mcg/mL)
+- Edema Agudo de Pulmão (PAS > 100) / Síndrome Coronariana Aguda: Iniciar BIC a 5–10 mcg/min (1,5–3 mL/h na SCA; 3–6 mL/h no EAP) e titular a cada 3–5 min.
+Ref: SBC, SCA e insuficiência cardíaca aguda
+
+## Noradrenalina (Norepinefrina) — Vasopressor Alfa/Beta-1 | USO INTRAVENOSO | Ampola 4 mg/4 mL (1 mg/mL)
+Preparo: 4 ampolas (16 mg) + 234 mL SG 5% (64 mcg/mL) — EQUIPO FOTOPROTEGIDO
+- Choque Séptico / Choque Cardiogênico (1ª Linha Vasopressor): Iniciar em BIC a 0,05 mcg/kg/min e titular até 2,0 mcg/kg/min para manter PAM ≥ 65 mmHg.
+Ref: Surviving Sepsis Campaign (2021)
+
+## Omeprazol — Inibidor da Bomba de Prótons | USO INTRAVENOSO / ORAL | Frasco 40 mg (IV) | Cápsula 20 mg (VO)
+Preparo: IV: Reconstituir 40 mg no diluente próprio lento | VO: em jejum
+- Hemorragia Digestiva Alta (HDA) Aguda: Ataque: 80 mg IV em bolus na admissão. Manutenção: 40 mg IV de 12/12 horas.
+- Proteção Gástrica / Dispepsia / Gestação: 01 cápsula (20 mg) VO em jejum pela manhã, 1h antes do café.
+ALERTA GESTACAO: pode ser usado na gestação quando indicado.
+Ref: ACG, hemorragia digestiva alta (2021); ESGE (2021)
+
+## Ondansetrona — Antiemético Antagonista 5-HT3 | USO ORAL / INTRAVENOSO | Comp. 8 mg | Ampola 4 mg/2 mL ou 8 mg/4 mL
+Preparo: VO direto | IV lento
+- Náuseas e Hiperêmese Gravídica: 4 a 8 mg VO ou IV de 8/8 horas se náuseas/vômitos refratários (cautela no 1º trimestre e com QT longo).
+- Antiemético Pediátrico (0,15 mg/kg/dose): 0,15 mg/kg (máx 8 mg) IV lento ou VO de 8/8 horas S/N.
+ALERTA GESTACAO: usar com cautela no 1º trimestre (pequeno aumento de fenda oral); preferir medidas/antieméticos de 1ª linha.
+Ref: ACOG, náusea/vômito na gestação; SBP
+
+## Oseltamivir (Tamiflu) — Antiviral Inibidor de Neuraminidase | USO ORAL | Cápsula 75 mg
+Preparo: Uso oral direto (seguro e indicado na gestação / SRAG)
+- Síndrome Gripal em Gestante / Fator de Risco / SRAG: 01 cápsula (75 mg) VO de 12/12 horas por 5 dias.
+Ref: MS, protocolo de tratamento de influenza
+
+## Oxitocina — Uterotônico | USO INTRAMUSCULAR / INTRAVENOSO | Ampola 5 UI/mL (1 mL)
+Preparo: Profilaxia HPP: 10 UI IM | Tratamento HPP: 20 a 40 UI + 500 mL SF 0,9% IV
+- Profilaxia de Hemorragia Pós-Parto (Manejo Ativo 3º Período): 10 UI (02 ampolas) IM no músculo vasto lateral da coxa imediatamente após desprendimento.
+- Tratamento de Hemorragia Pós-Parto — HPP (1ª Linha): 5 UI IV lento + 20 a 40 UI em 500 mL SF 0,9% IV a 125–250 mL/h.
+Ref: FEBRASGO, hemorragia pós-parto; OMS, recomendações de HPP (2023)
+
+## Paracetamol — Analgésico / Antitérmico | USO ORAL | Comp. 500 mg / 750 mg | Gotas 200 mg/mL
+Preparo: 1ª escolha na gestação (máx. 3 g/dia na gestante)
+- Dor ou Febre na Gestação / Síndrome Gripal / Dengue: 500 a 750 mg VO de 6/6 horas se dor ou febre, menor dose eficaz e menor tempo possível (máx. 3 g/dia na gestante; 4 g/dia no adulto não gestante sem hepatopatia).
+- Analgesia / Antitérmico Pediátrico (Gotas 200 mg/mL): 1 gota/kg (10–15 mg/kg) VO de 6/6 horas (máx 40 gotas/dose).
+ALERTA GESTACAO: 1ª escolha na gestação: menor dose eficaz, menor tempo; não ultrapassar 3 g/dia na gestante.
+Ref: Bula ANVISA; ACOG/FEBRASGO, analgesia na gestação (1ª escolha)
+
+## Penicilina G Benzatina (Benzetacil) — Antibiótico Beta-Lactâmico | USO INTRAMUSCULAR | Frasco-ampola 1.200.000 UI
+Preparo: Reconstituir em 4 mL AD; aplicar 1,2 milhão UI em cada glúteo (IM profundo)
+- Sífilis (Gestação e Adulto — Única eficaz p/ Sífilis Congênita): 2.400.000 UI (02 amp = 1 em cada glúteo) IM. Recente (< 1 ano): dose única. Tardia/indeterminada: repetir semanalmente por 3 semanas.
+Ref: MS, PCDT de IST/sífilis (2022)
+
+## Piperacilina + Tazobactam (Tazocin) — Antibiótico Anti-Pseudomonas | USO INTRAVENOSO | Frasco-ampola 4,5 g (4 g / 0,5 g)
+Preparo: 4,5 g + 100 mL SF 0,9% IV em 30 min (ou infusão estendida 4h)
+- Pneumonia Nosocomial / PAV / Sepse Abdominal / Neutropenia Febril: 4,5 g IV de 6/6 horas (ou 8/8h em infusão estendida de 4h).
+Ref: IDSA, pneumonia hospitalar/associada à ventilação; Surviving Sepsis Campaign (2021)
+
+## Prednisona — Corticosteroide Oral | USO ORAL | Comprimido 20 mg ou 5 mg
+Preparo: Uso oral pela manhã após o café
+- Crise Asmática / DPOC Exacerbado: Asma: 40–50 mg VO 1x/dia por 5 dias. DPOC (GOLD): 40 mg VO 1x/dia por 5 dias. Sem corticoide para prevenir reação bifásica da anafilaxia.
+Ref: GINA (2024), asma; GOLD (2024), DPOC — sem corticoide para prevenir reação bifásica
+
+## Propofol — Hipnótico / Sedativo IV | USO INTRAVENOSO | Ampola 200 mg/20 mL (10 mg/mL)
+Preparo: Puro sem diluição (10 mg/mL) — evitar se hipotensão
+- Sequência Rápida de Intubação — SRI (Paciente Normotenso): 1,5 a 2,5 mg/kg IV em bolus (reduzir em idosos/instáveis; evitar se hipotensão).
+- Sedação Pós-IOT / Estado de Mal Epiléptico Refratário (BIC): Sedação: 1 a 4 mg/kg/h em BIC. EME refratário: ataque 1–2 mg/kg + BIC 4–10 mg/kg/h.
+Ref: Bula ANVISA; SCCM, PADIS
+
+## Quetamina (Cetamina) — Hipnótico Dissociativo (SRI) | USO INTRAVENOSO | Frasco-ampola 50 mg/mL (10 mL)
+Preparo: Pura IV lento em 60 segundos
+- SRI em Crise Asmática Grave ou Instabilidade Hemodinâmica: 1 a 2 mg/kg (0,02 a 0,04 mL/kg) IV lento em 60 segundos.
+Ref: Bula ANVISA; literatura de sequência rápida de intubação
+
+## Rocurônio — Bloqueador Neuromuscular Não-Despolarizante | USO INTRAVENOSO | Frasco-ampola 50 mg/5 mL (10 mg/mL)
+Preparo: Puro em bolus IV (ideal quando há CI à succinilcolina)
+- Sequência Rápida de Intubação — SRI (Bloqueador Neuromuscular): 0,6 a 1,2 mg/kg (1,0 mg/kg padrão = 0,1 mL/kg) IV em bolus.
+Ref: Bula ANVISA — dose de SRI 1–1,2 mg/kg
+
+## Salbutamol Spray (Aerolin) — Broncodilatador Beta-2 Spray | USO INALATÓRIO | Frasco spray 100 mcg/jato
+Preparo: Uso inalatório com espaçador
+- Crise Asmática (Urgência com Espaçador ou Alta Domiciliar): Urgência: 4 a 8 jatos com espaçador a cada 20 min na 1ªh. Alta: 2 a 4 jatos de 4/4h ou 6/6h se dispneia.
+- Hipercalemia Grave (Adjuvante Inalatório): 10 a 20 mg via nebulização (solução 5 mg/mL) como adjuvante — nunca monoterapia na hipercalemia grave.
+Ref: GINA (2024) — SABA de resgate associado a corticoide inalatório
+
+## Soro Fisiológico 0,9% — Cristaloide Isotônico | USO INTRAVENOSO / NASAL | Frasco/Bolsa 100, 250, 500 ou 1000 mL
+Preparo: Infusão IV direta ou lavagem nasal com seringa
+- Expansão Volêmica (Sepse / Anafilaxia / Choque / HDA): Sepse/Anafilaxia: 30 mL/kg IV rápido nas 1ªs horas. HDA/HDB: 1000 a 2000 mL IV para PAS > 100 mmHg.
+- Dengue Grupo C / D (Sinais de Alarme / Choque): Grupo C: 10 mL/kg IV na 1ªh (até 3x). Grupo D: 20 mL/kg IV em 20 min (até 3x).
+Ref: Surviving Sepsis Campaign (2021), preferência por cristaloide balanceado; MS, manejo da dengue (2024)
+
+## Succinilcolina (Quelicin) — Bloqueador Neuromuscular Despolarizante | USO INTRAVENOSO | Frasco-ampola 100 mg
+Preparo: 100 mg + 10 mL AD (10 mg/mL) — CI hipercalemia, queimados > 48h, rabdomiólise
+- Sequência Rápida de Intubação — SRI (1ª Escolha BNM): 1,0 a 1,5 mg/kg (0,1 a 0,15 mL/kg) IV em bolus.
+Ref: Bula ANVISA — conferir contraindicações em fonte oficial antes de prescrever
+
+## Sulfato de Magnésio 10% / 50% — Anticonvulsivante Obstétrico / Eletrolítico | USO INTRAVENOSO / INTRAMUSCULAR | Ampola 10% (1 g/10 mL) | Ampola 50% (5 g/10 mL)
+Preparo: Zuspan (BIC): 24 mL MgSO4 50% (12 g) + 216 mL SF 0,9% (50 mg/mL -> 20 mL/h = 1 g/h)
+- Pré-Eclâmpsia Grave / Eclâmpsia — Esquema Zuspan (BIC IV): Ataque: 4 g (8 mL 50%) + 100 mL SF 0,9% IV em 15–20 min. Manutenção: 1 g/h IV em bomba por 24 h após parto/última crise (2 g/h em esquemas selecionados/recorrência). Vigiar reflexo patelar, FR ≥16 e diurese ≥25 mL/h.
+- Crise Asmática Grave Refratária na 1ª Hora: 2 g (20 mL MgSO4 10%) + 100 mL SF 0,9% IV em 20 minutos.
+Ref: FEBRASGO, pré-eclâmpsia/eclâmpsia (Zuspan); MS, Gestação de Alto Risco (2022); GINA (2024), asma grave
+
+## Tramadol — Analgésico Opioide Fraco | USO INTRAVENOSO / ORAL | Ampola 100 mg/2 mL | Cápsula 50 mg
+Preparo: IV: 100 mg + 100 mL SF 0,9% em 20 min (dose máx 400 mg/dia)
+- Dor Intensa / Cólica Nefrética / Lombalgia (2ª Linha): 100 mg IV em 100 mL SF 0,9% lento de 8/8h (ou 50–100 mg VO 6/6h).
+ALERTA GESTACAO: evitar na gestação e na amamentação (risco neonatal).
+Ref: Bula ANVISA — riscos de convulsão e síndrome serotoninérgica
+
+## Vancomicina — Glicopeptídeo (Anti-MRSA) | USO INTRAVENOSO | Frasco-ampola 500 mg ou 1 g
+Preparo: 1 g + 250 mL SF 0,9% IV em 60 a 90 min (evitar infusão rápida)
+- Meningite Bacteriana / PAV / Sepse Grave MRSA: 15–20 mg/kg/dose IV de 12/12 horas (infundir ≤10 mg/min, no mínimo 60–90 min; ajustar por função renal/nível).
+Ref: ASHP/IDSA, monitorização por AUC (2020); IDSA, meningite/pneumonia hospitalar
+
+## Misoprostol — Uterotônico / Prostaglandina | USO SUBLINGUAL / RETAL / ORAL | Comprimido 200 mcg
+Preparo: Não usar na gestação fora de indicação obstétrica específica
+- Hemorragia Pós-Parto (Adjuvante): 800 mcg via sublingual (ou retal) em dose única, associado à ocitocina/tranexâmico.
+- Profilaxia de HPP sem Ocitocina: 400 a 600 mcg VO em dose única após o parto.
+ALERTA GESTACAO: contraindicado na gestação fora de indicação obstétrica (abortivo/teratogênico).
+Ref: FEBRASGO, Protocolo de Hemorragia Pós-Parto; OMS, recomendações de HPP
+
+## Metilergometrina (Methergin) — Uterotônico | USO INTRAMUSCULAR | Ampola 0,2 mg/mL
+Preparo: CONTRAINDICADA em hipertensão/pré-eclâmpsia
+- Hemorragia Pós-Parto por Atonia: 0,2 mg IM; pode repetir em 20 min se necessário (máx. 1 mg/24 h). Conferir PA antes — contraindicada se hipertensa.
+ALERTA GESTACAO: contraindicada em hipertensão e síndromes hipertensivas da gestação.
+Ref: FEBRASGO/MS, manejo da hemorragia pós-parto
+
+## Penicilina G Cristalina — Antibiótico Beta-Lactâmico | USO INTRAVENOSO | Frasco-ampola 5.000.000 UI
+Preparo: Diluir em 100 mL SF 0,9% IV em 30 min
+- Profilaxia GBS Intraparto: Ataque: 5.000.000 UI IV. Manutenção: 2.500.000 UI IV de 4/4h até o parto (ideal ≥4 h antes do parto).
+Ref: ACOG, Committee Opinion 797 (2019), GBS; MS/FEBRASGO, profilaxia intraparto
+
+## Nitrofurantoína — Antibiótico Urinário | USO ORAL | Cápsula 100 mg
+Preparo: Uso oral com alimento; não trata pielonefrite
+- Cistite / Bacteriúria Assintomática na Gestação: 100 mg VO de 6/6 horas por 5 a 7 dias, conforme cultura. Evitar no termo (≥37 sem.), no trabalho de parto e se deficiência de G6PD.
+ALERTA GESTACAO: evitar no termo/trabalho de parto e se deficiência de G6PD.
+Ref: MS, Manual de Gestação de Alto Risco (2022); FEBRASGO, ITU na gestação; IDSA, bacteriúria assintomática (2019)
+
+## Fosfomicina Trometamol — Antibiótico Urinário | USO ORAL | Sachê 3 g
+Preparo: Dissolver em água; dose única à noite, bexiga vazia
+- Cistite Baixa / Bacteriúria na Gestação: 3 g VO em dose única. Não usar em pielonefrite ou ITU complicada.
+Ref: MS/FEBRASGO, ITU na gestação — urocultura de controle indispensável
+
+## Doxiciclina — Antibiótico Tetraciclina | USO ORAL | Comprimido 100 mg
+Preparo: CONTRAINDICADA na gestação
+- DIP / Cervicite por Clamídia (Não Gestante): 100 mg VO de 12/12 horas por 7 dias (cervicite) ou 14 dias (DIP, associada a ceftriaxona + metronidazol).
+ALERTA GESTACAO: contraindicada na gestação.
+Ref: MS, PCDT de IST (2022); CDC, STI Treatment Guidelines (2021)
+
+## Gentamicina — Antibiótico Aminoglicosídeo | USO INTRAVENOSO | Ampola 80 mg/2 mL
+Preparo: Dose por peso; vigiar função renal/audição
+- DIP Grave Internada (Associada à Clindamicina): Dose de ataque 2 mg/kg IV + manutenção 1,5 mg/kg IV de 8/8h (ajustar por função renal).
+- Sepse / Infecção Grave por Gram-Negativo: 5 a 7 mg/kg IV 1x/dia (dose única diária, ajustar por função renal).
+ALERTA GESTACAO: usar na gestação só com indicação clara (ototoxicidade fetal).
+Ref: MS, PCDT de IST (2022), DIP grave; bula ANVISA/RENAME — ajustar por peso e função renal
+
+## Meropenem — Antibiótico Carbapenêmico | USO INTRAVENOSO | Frasco-ampola 1 g
+Preparo: 1 g + 100 mL SF 0,9% IV em 30 min (ou infusão estendida)
+- Sepse Grave / ESBL / Neutropenia Febril: 1 g IV de 8/8 horas (2 g 8/8h em meningite/pseudomonas, conforme protocolo).
+Ref: Bula ANVISA/RENAME; IDSA, gram-negativos resistentes — dose por foco/MIC e infusão estendida
+
+## Levetiracetam — Anticonvulsivante (2ª Linha EME) | USO INTRAVENOSO / ORAL | Ampola 500 mg/5 mL | Comp. 500 mg
+Preparo: Diluir em 100 mL SF 0,9% IV em 15 min
+- Estado de Mal Epiléptico (2ª Linha): 60 mg/kg IV (máx. 4.500 mg) em 15 min, após benzodiazepínico em dose plena.
+Ref: AES, estado de mal epiléptico (2016) — 60 mg/kg, máx. 4.500 mg
+
+## Heparina Não Fracionada — Anticoagulante | USO INTRAVENOSO / SUBCUTÂNEO | Frasco 5.000 UI/mL
+Preparo: BIC conforme protocolo/TTPa
+- TEP/TVP com Instabilidade ou Alto Risco de Sangramento: Bolus 80 UI/kg IV + BIC 18 UI/kg/h, ajustando por TTPa (protocolo institucional).
+- Profilaxia de TEV (Internado): 5.000 UI SC de 8/8h ou 12/12h.
+ALERTA GESTACAO: segura na gestação (não cruza a placenta).
+Ref: CHEST, tromboembolismo venoso; bula ANVISA (ajuste por TTPa)
+
+## Metoprolol — Betabloqueador | USO INTRAVENOSO / ORAL | Ampola 5 mg/5 mL | Comp. 50/100 mg
+Preparo: IV lento com monitorização
+- Fibrilação Atrial com Alta Resposta (Estável): 2,5 a 5 mg IV lento a cada 5 min até 15 mg, se sem IC descompensada/broncoespasmo/hipotensão.
+Ref: ESC, fibrilação atrial (2024); bula ANVISA
+
+## Digoxina — Digitálico | USO INTRAVENOSO / ORAL | Ampola 0,5 mg/2 mL | Comp. 0,25 mg
+Preparo: Vigiar K+, função renal e intoxicação digitálica
+- FA com Alta Resposta e IC (Adjuvante): 0,25 a 0,5 mg IV lento; manutenção 0,125 a 0,25 mg/dia conforme função renal/idade.
+Ref: ESC, fibrilação atrial (2024) e insuficiência cardíaca (2021); bula ANVISA — fracionar e reduzir em idosos/DRC
+
+## Vasopressina — Vasopressor | USO INTRAVENOSO | Ampola 20 UI/mL
+Preparo: BIC em acesso central preferencial
+- Choque Séptico Refratário (Associada à Noradrenalina): 0,01 a 0,03 UI/min IV em BIC.
+Ref: Surviving Sepsis Campaign (2021) — dose usual 0,03 UI/min associada à noradrenalina
+
+## Glicose 50% — Eletrólito / Hipoglicemia | USO INTRAVENOSO | Ampola 10 mL (5 g)
+Preparo: IV lento em veia calibrosa (irritante)
+- Hipoglicemia Grave: 25 g (50 mL) IV; repetir conforme glicemia e investigar causa.
+- Hipercalemia (com Insulina): 25 g (50 mL) IV com insulina regular 10 UI, com glicemia seriada.
+Ref: ADA, Standards of Care (hipoglicemia); UK Kidney Association, hipercalemia aguda (2023)
+
+## Ringer com Lactato — Cristaloide Balanceado | USO INTRAVENOSO | Bolsa 500 ou 1000 mL
+Preparo: Infusão IV direta
+- Expansão Volêmica (Sepse/Choque/Hemorragia): Cristaloide balanceado preferido ao SF 0,9% em grandes volumes; volume conforme reavaliação hemodinâmica.
+Ref: Surviving Sepsis Campaign (2021) — cristaloide balanceado preferido
+
+## Metoclopramida — Antiemético / Pró-cinético | USO ORAL / INTRAVENOSO | Comp. 10 mg | Ampola 10 mg/2 mL
+Preparo: IV lento
+- Náuseas e Vômitos na Gestação / Pós-Operatório: 10 mg VO ou IV de 8/8 horas se náuseas ou vômitos (vigiar sintomas extrapiramidais).
+Ref: FEBRASGO, Hiperêmese Gravídica (2023); ACOG, náuseas e vômitos na gestação; bula ANVISA (limites de dose/duração)
+
+## Dimenidrinato + Piridoxina — Antiemético (1ª Linha Gestação) | USO ORAL | Comprimido 50 mg + 10 mg
+Preparo: Uso oral
+- Náuseas e Vômitos na Gestação (1ª Linha): 01 comprimido VO de 6/6 ou 8/8 horas se náuseas ou vômitos.
+Ref: FEBRASGO, Hiperêmese Gravídica (2023); ACOG, náuseas e vômitos na gestação
+
+## Progesterona Micronizada — Progestagênio | USO VAGINAL | Cápsula 200 mg
+Preparo: Uso vaginal à noite
+- Prevenção de Parto Prematuro (Colo Curto ≤25 mm): 200 mg via vaginal à noite, conforme protocolo obstétrico (em geral 16–24 até 36 semanas).
+Ref: FEBRASGO, prevenção do parto prematuro; ACOG/SMFM, colo curto
+
+## Sulfato Ferroso + Ácido Fólico — Antianêmico / Suplemento | USO ORAL | Comp. sulfato ferroso 40 mg Fe elementar | Ácido fólico 0,4 mg (5 mg só alto risco)
+Preparo: Tomar longe de cálcio/chá; fezes escuras são esperadas
+- Profilaxia na Gestação: Sulfato ferroso 40 mg de ferro elementar VO 1x/dia + ácido fólico 0,4 mg VO 1x/dia (5 mg/dia só alto risco de defeito do tubo neural/deficiência comprovada).
+- Anemia Ferropriva na Gestação: Ferro elementar 60–200 mg/dia VO fracionado (OMS: 120 mg/dia) conforme hemograma/ferritina; ácido fólico conforme causa/risco. Reavaliar Hb e considerar ferro IV se intolerância/sem resposta.
+Ref: MS, PCDT de Anemia por Deficiência de Ferro e Manual de Gestação de Alto Risco (2022); OMS, suplementação na gestação
+
+## Tenecteplase — Fibrinolítico | USO INTRAVENOSO | Frasco-ampola 40/50 mg
+Preparo: Reconstituir conforme bula; bolus IV único.
+- IAM com supra (fibrinólise): Dose por peso IV bolus único: <60 kg 30 mg; 60–69 kg 35 mg; 70–79 kg 40 mg; 80–89 kg 45 mg; ≥90 kg 50 mg. Se ≥75 anos: MEIA dose.
+- AVCi agudo elegível: 0,25 mg/kg IV bolus único (máx. 25 mg), PA ≤185×110 mmHg.
+Ref: ACC/AHA SCA (2025); AHA/ASA AVC isquêmico
+
+## Ticagrelor — Antiagregante P2Y12 | USO ORAL | Comprimido 90 mg
+Preparo: Uso oral direto.
+- SCA (DAPT): 180 mg VO ataque, depois 90 mg VO 12/12h, com AAS ≤100 mg/dia. Evitar se AVC hemorrágico prévio; dispneia/bradicardia possíveis.
+ALERTA GESTACAO: evitar na gestação (dados limitados); suspender antes de cirurgia conforme cardiologia.
+Ref: ACC/AHA SCA (2025); SBC, SCA
+
+## Terlipressina — Vasoconstritor esplâncnico | USO INTRAVENOSO | Ampola 1 mg
+Preparo: Bolus IV lento.
+- HDA varicosa: 2 mg IV 4/4h por 48h (1 mg se <50 kg), depois 1 mg IV 4/4h até 5 dias.
+Ref: Baveno VII (2022)
+
+## Octreotide — Análogo de somatostatina | USO INTRAVENOSO | Ampola 0,1 mg/mL
+Preparo: Bolus + infusão contínua.
+- HDA varicosa (alternativa): 50 mcg IV bolus, depois 50 mcg/h BIC por 2–5 dias.
+Ref: Baveno VII (2022); ACG HDA
+
+## Naloxona — Antagonista opioide | USO INTRAVENOSO / INTRAMUSCULAR | Ampola 0,4 mg/mL
+Preparo: IV titulada; IM/intranasal sem acesso.
+- Intoxicação por opioide: 0,04–0,4 mg IV titulado para ventilar; repetir a cada 2–3 min ou infundir se opioide longo. Observação por recorrência.
+Ref: Diretrizes de intoxicação por opioides; CIATox
+
+## Flumazenil — Antagonista benzodiazepínico | USO INTRAVENOSO | Ampola 0,5 mg/5 mL
+Preparo: Bolus IV lento titulado.
+- Intoxicação isolada por benzodiazepínico (selecionado): 0,2 mg IV, repetir 0,1–0,2 mg até resposta (máx. 1 mg). EVITAR se dependência, coingestão tricíclico ou convulsão — preferir suporte ventilatório.
+Ref: CIATox; toxicologia clínica (uso selecionado)
+
+## Glucagon — Antídoto / hormônio | USO INTRAMUSCULAR / INTRAVENOSO | Frasco 1 mg
+Preparo: IM/SC na hipoglicemia; IV na intoxicação.
+- Hipoglicemia sem via oral/venosa: 1 mg IM/SC adulto; carboidrato VO ao recuperar consciência.
+- Anafilaxia em betabloqueado refratária: 1–5 mg IV lento, depois infusão 5–15 mcg/min (NÃO mg/h), monitorizado.
+Ref: ADA, hipoglicemia; WAO/AAAAI, anafilaxia
+
+## Vitamina K (Fitomenadiona) — Reversão de varfarina | USO ORAL / INTRAVENOSO | Ampola 10 mg/mL; comprimido
+Preparo: IV lento diluída (anafilactoide se rápido); VO se sem sangramento grave.
+- Sangramento grave por varfarina: 5–10 mg IV lento + concentrado de complexo protrombínico conforme INR/peso.
+- INR alto sem sangramento: Suspender varfarina; vitamina K VO só se risco alto/INR muito elevado, conforme hematologia.
+Ref: CHEST, antithrombotic therapy; bula ANVISA
+
+## Protamina — Reversão de heparina | USO INTRAVENOSO | Ampola 10 mg/mL
+Preparo: IV lenta monitorizada (hipotensão).
+- Reversão HNF: ≈1 mg para cada 100 UI de HNF das últimas 2–3h, IV lento (máx. 50 mg/dose). Enoxaparina: reversão parcial.
+Ref: CHEST; bula ANVISA
+
+## Lidocaína IV — Antiarrítmico classe Ib | USO INTRAVENOSO | Ampola 2% (20 mg/mL)
+Preparo: Bolus IV + infusão.
+- FV/TV sem pulso refratária (alternativa à amiodarona): 1–1,5 mg/kg IV bolus; repetir 0,5–0,75 mg/kg a cada 5–10 min (máx. 3 mg/kg).
+Ref: AHA ACLS (2020)
+
+## Esmolol — Betabloqueador ultracurto | USO INTRAVENOSO | Ampola 10 mg/mL
+Preparo: Bolus + infusão titulada.
+- Dissecção aórtica: Bolus 500 mcg/kg IV + infusão 50 mcg/kg/min titulada (FC <60) ANTES de vasodilatador.
+Ref: ACC/AHA, doença aórtica; ESC hipertensão
+
+## Nitroprussiato de Sódio — Vasodilatador arterial/venoso | USO INTRAVENOSO | Ampola 50 mg
+Preparo: Diluir em SG 5%, proteger da luz, BIC monitorizada (PA invasiva ideal).
+- Emergência hipertensiva: 0,3–0,5 mcg/kg/min BIC, titular (máx. ~10 mcg/kg/min por curto período). Risco cianeto se prolongado/disfunção renal-hepática.
+ALERTA GESTACAO: evitar na gestação (cianeto fetal); preferir hidralazina/labetalol/nifedipina.
+Ref: ESC/ESH hipertensão; bula ANVISA
+
+## Dexmedetomidina — Sedativo alfa-2 | USO INTRAVENOSO | Ampola 100 mcg/mL
+Preparo: Infusão contínua diluída.
+- Sedação UTI/delirium hiperativo selecionado: 0,2–0,7 mcg/kg/h BIC (sem bolus de rotina). Bradicardia/hipotensão possíveis.
+Ref: SCCM PADIS (2018)
+
+## Cisatracúrio — Bloqueador neuromuscular | USO INTRAVENOSO | Ampola 2 mg/mL
+Preparo: Bolus/infusão com sedação garantida.
+- Bloqueio contínuo UTI/SDRA selecionado: Bolus 0,15–0,2 mg/kg IV; infusão 1–3 mcg/kg/min titulada com monitorização neuromuscular e sedoanalgesia.
+Ref: SCCM, bloqueio neuromuscular; bula ANVISA
+
+## Fenobarbital — Anticonvulsivante | USO INTRAVENOSO / ORAL | Ampola 100 mg/mL; comprimido 100 mg
+Preparo: IV lento monitorizado (depressão respiratória).
+- Status epilepticus (alternativa 2ª linha): 15 mg/kg IV lento monitorizado, via aérea preparada.
+Ref: AES, status epilepticus; ESETT
+
+## Ácido Valproico IV — Anticonvulsivante | USO INTRAVENOSO | Frasco 500 mg
+Preparo: Infusão IV.
+- Status epilepticus 2ª linha: 40 mg/kg IV (máx. 3.000 mg) em infusão. Evitar hepatopatia grave e gestação.
+ALERTA GESTACAO: teratogênico — evitar na gestação; levetiracetam preferido.
+Ref: ESETT; AES status epilepticus
+
+## Cefepime — Cefalosporina 4ª geração | USO INTRAVENOSO | Frasco 1–2 g
+Preparo: Infusão IV; ajustar renal (neurotoxicidade).
+- Infecção grave/Pseudomonas/neutropenia febril: 2 g IV 8/8–12/12h conforme foco e função renal, guiado por cultura/antibiograma local.
+Ref: IDSA, febrile neutropenia; antibiograma local [CONFERIR]
+
+## Claritromicina — Macrolídeo | USO ORAL / INTRAVENOSO | Comprimido 500 mg
+Preparo: Uso oral; interações CYP3A4/QT.
+- PAC/atípicos (alternativa): 500 mg VO 12/12h por 5–7 dias (conforme diretriz local).
+Ref: SBPT PAC; IDSA CAP
+
+## Sulfametoxazol + Trimetoprima — Antibiótico sulfonamida | USO ORAL / INTRAVENOSO | Comprimido 400/80 mg e 800/160 mg
+Preparo: Uso oral; vigiar K/creatinina.
+- ITU/pielonefrite se sensível: 800/160 mg VO 12/12h (duração por foco). Não usar empiricamente onde resistência alta.
+ALERTA GESTACAO: evitar 1º trimestre e próximo ao termo na gestação.
+Ref: IDSA ITU; PCDT-IST
+
+## Fluconazol — Antifúngico azólico | USO ORAL / INTRAVENOSO | Cápsula 150 mg; bolsa IV 2 mg/mL
+Preparo: Uso oral/IV; interações e QT.
+- Candidíase vulvovaginal NÃO gestante: 150 mg VO dose única.
+- Candidemia (selecionado estável): Ataque 800 mg IV, depois 400 mg IV/dia, com infectologia e hemocultura de controle.
+ALERTA GESTACAO: NÃO usar fluconazol oral na gestação — azólico tópico vaginal por 7 dias.
+Ref: CDC STI (2021); IDSA candidiasis
+
+## Miconazol Creme Vaginal — Antifúngico tópico vaginal | USO VAGINAL | Creme vaginal 2% + aplicadores
+Preparo: Aplicador vaginal à noite.
+- Candidíase na gestação: 1 aplicador via vaginal à noite por 7 noites. Sem relação sexual no período.
+Ref: CDC STI (2021); FEBRASGO vulvovaginites
+
+## Desogestrel 75 mcg — Anticoncepcional progestagênio | USO ORAL | Comprimido 75 mcg
+Preparo: 1 cp/dia mesmo horário, sem pausa.
+- Contracepção pós-parto/lactação: 1 comprimido VO/dia contínuo; pode iniciar no pós-parto imediato conforme elegibilidade OMS.
+Ref: OMS, critérios de elegibilidade contraceptiva; FEBRASGO contracepção
+
+## Medroxiprogesterona 150 mg IM — Anticoncepcional injetável trimestral | USO INTRAMUSCULAR | Ampola 150 mg/mL
+Preparo: IM profundo.
+- Contracepção pós-parto: 150 mg IM a cada 90 dias; início conforme elegibilidade OMS e exclusão de gestação.
+Ref: OMS, elegibilidade contraceptiva
+
+## Tiamina (Vitamina B1) — Vitamina / prevenção Wernicke | USO INTRAVENOSO / ORAL | Ampola 100 mg
+Preparo: IV antes de glicose no desnutrido/etilista/hiperêmese.
+- Prevenção/tratamento Wernicke: 100–300 mg IV/dia (dose maior e fracionada se Wernicke suspeita, com especialista).
+- Hiperêmese prolongada: 100 mg IV antes de soro glicosado.
+Ref: ASAM abstinência; ACOG hiperêmese
+
+## Espironolactona — Diurético poupador de K | USO ORAL | Comprimido 25/50/100 mg
+Preparo: Uso oral; vigiar K/creatinina.
+- Ascite cirrótica: 100 mg VO/dia inicial com furosemida 40 mg (razão 100:40), titular até 400:160 mg/dia.
+ALERTA GESTACAO: evitar na gestação (antiandrogênico).
+Ref: EASL cirrose descompensada
+
+## Lactulose — Laxante osmótico | USO ORAL | Xarope 667 mg/mL
+Preparo: Uso oral titulado.
+- Encefalopatia hepática: 15–30 mL VO 8/8h titulada a 2–3 evacuações pastosas/dia.
+Ref: EASL/AASLD encefalopatia hepática
+
+## Tansulosina — Alfabloqueador | USO ORAL | Cápsula 0,4 mg
+Preparo: À noite; hipotensão ortostática.
+- Terapia expulsiva cálculo ureteral distal: 0,4 mg VO à noite por até 4 semanas (selecionado, sem infecção).
+Ref: EAU urolitíase
+
+## Enalapril — IECA | USO ORAL | Comprimido 5/10/20 mg
+Preparo: Uso oral; vigiar creatinina/K e tosse.
+- HAS no puerpério (NÃO gestante): 5–10 mg VO 12/12h inicial, titular. Compatível com lactação.
+ALERTA GESTACAO: CONTRAINDICADO na gestação (fetotoxicidade renal).
+Ref: FEBRASGO síndromes hipertensivas; bula ANVISA
+
+## Anlodipino — Bloqueador de canal de cálcio | USO ORAL | Comprimido 5/10 mg
+Preparo: 1x/dia.
+- HAS puerpério/adulto: 5 mg VO 1x/dia (máx. 10 mg/dia). Edema de tornozelo comum.
+Ref: SBC hipertensão; FEBRASGO
+
+## Carbonato de Cálcio — Suplemento de cálcio | USO ORAL | Comprimido 500 mg elementar (conferir rótulo)
+Preparo: Longe do ferro e da levotiroxina.
+- Profilaxia pré-eclâmpsia universal: 1.000 mg elementar VO/dia da 12ª semana até o parto.
+Ref: MS NT 251/2024
+
+================ MODELOS DE EVOLUCAO / DOCUMENTOS ================
+
+## Evolução Sala Vermelha — Atendimento Inicial (ABCDE) (Emergência / UTI)
+ATENDIMENTO DE EMERGÊNCIA — SALA VERMELHA
+
+IDENTIFICAÇÃO: [Nome completo], [idade] anos, sexo [M/F], trazido(a) por [SAMU / Meios próprios] às [hh:mm].
+QUEIXA PRINCIPAL / HDA: [Descrever sintoma principal, início e evolução].
+COMORBIDADES / ALERGIAS: [HAS / DM2 / Nega alergias].
+
+AVALIAÇÃO PRIMÁRIA (ABCDE):
+- A (Via Aérea): [Pérvia / Protegida por IOT nº X,x].
+- B (Respiração): FR [xx] irpm | SpO2 [xx]% em [AA / Máscara 15 L/min / VNI]. MV [presente bilateralmente].
+- C (Circulação): PA [xxx/xx] mmHg (PAM [xx] mmHg) | FC [xx] bpm | TEC [< 3s].
+- D (Neurológico): Glasgow [15], pupilas [isocóricas e fotorreagentes]. HGT: [xxx] mg/dL.
+- E (Exposição): Tax [xx,x] °C.
+
+HIPÓTESE DIAGNÓSTICA:
+1. [Hipótese Principal]
+
+CONDUTA IMEDIATA:
+1. Monitorização multiparamétrica contínua + Oximetria + 2 acessos venosos calibrosos;
+2. Solicito ECG 12 derivações, exames laboratoriais e exame de imagem;
+3. Prescrição de emergência iniciada;
+4. Reavaliação clínica seriada.
+Ref: ACS, ATLS (10ª ed., 2018), ABCDE; CFM, Resolução 1.638/2002 (prontuário)
+
+## Atendimento Pronto-Socorro / UPA (Ficha Rápida) (Emergência / UTI)
+ATENDIMENTO DE PRONTO-SOCORRO
+
+QP / HDA: Paciente procura atendimento com queixa de [sintomas] há [tempo]. Nega [sinais de alarme].
+COMORBIDADES / MUC / ALERGIAS: [Nega comorbidades / Nega alergias medicamentosas].
+
+EXAME FÍSICO:
+PA: [xxx/xx] mmHg | FC: [xx] bpm | FR: [xx] irpm | Tax: [xx,x] °C | SpO2: [xx]% AA.
+- Geral: BEG, LOTE, corado, hidratado, acianótico, anictérico, eupneico.
+- ACV: RCR 2T, BNF, sem sopros, TEC < 3s.
+- AR: MV presente bilateralmente, sem ruídos adventícios.
+- Abdome: Plano, flácido, indolor à palpação, sem visceromegalias, RHA+.
+- Oroscopia / Otoscopia: [Sem alterações].
+
+HIPÓTESE DIAGNÓSTICA: [Diagnóstico / CID]
+
+CONDUTA:
+1. Medicação sintomática na unidade / Receita para domicílio;
+2. Oriento sinais de alarme e retorno imediato se piora clínica.
+Ref: CFM, Resolução 1.638/2002; MS, acolhimento com classificação de risco
+
+## Evolução Diária UTI — Por Sistemas (Emergência / UTI)
+EVOLUÇÃO MÉDICA — UNIDADE DE TERAPIA INTENSIVA (UTI)
+
+Paciente: [Nome], [idade] anos | Leito: [xx] | DIH: [xx] | DI-UTI: [xx]
+Diagnósticos: 1) [Diagnóstico 1]  2) [Diagnóstico 2]
+
+1. NEUROLÓGICO: RASS [0 / -2] | Glasgow [xx] | Pupilas [isocóricas e fotorreagentes].
+2. CARDIOVASCULAR: PA [xxx/xx] mmHg (PAM [xx] mmHg) | FC [xx] bpm | DVA: [Sem DVA / Noradrenalina xx mL/h].
+3. RESPIRATÓRIO: [Ventilação espontânea AA / VMI modo PCV/VCV: FiO2 xx%, PEEP x cmH2O, SpO2 xx%].
+4. RENAL / METABÓLICO: Diurese 24h [xxxx] mL | BH 24h [+/- xxxx] mL | Cr [x,x] | Na [xxx] | K [x,x].
+5. GASTRO / NUTRICIONAL: Dieta [Oral / Enteral via SNE a xx mL/h]. Abdome flácido, RHA+.
+6. INFECCIOSO: [Afebril 24h] | ATB: [ATB 1 — D(x)/7] | Profilaxias TEV e úlcera de estresse ativas.
+
+CONDUTA DO DIA:
+1. [Ajustes terapêuticos e ventilatórios];
+2. Manter vigilância intensiva.
+Ref: AMIB, diretrizes de terapia intensiva; CFM, Resolução 1.638/2002
+
+## Evolução Médica — Enfermaria (SOAP) (Enfermaria)
+EVOLUÇÃO MÉDICA - ENFERMARIA
+
+IDENTIFICAÇÃO: [Nome completo], [idade] anos, leito [número], DIH [dias] por [diagnóstico principal].
+
+SUBJETIVO:
+Paciente refere [melhora / estabilidade], sem queixas álgicas agudas, aceitando dieta via oral, diurese e evacuações presentes.
+
+OBJETIVO:
+PA: [xxx/xx] mmHg | FC: [xx] bpm | FR: [xx] irpm | Tax: [xx,x] °C | SpO2: [xx]% AA | HGT: [xxx] mg/dL.
+- Geral: BEG, LOTE, corado, hidratado, acianótico, anictérico, afebril.
+- ACV: RCR 2T, BNF, sem sopros, TEC < 3s.
+- AR: MV presente bilateralmente, sem ruídos adventícios.
+- Abdome: Flácido, indolor, RHA+.
+- MMII: Sem edemas, panturrilhas livres.
+
+AVALIAÇÃO:
+1. [Diagnóstico Principal] — [Estável / Em melhora clínica]
+
+CONDUTA:
+1. Mantenho internação hospitalar e cuidados de enfermagem;
+2. Prescrição médica atualizada;
+3. Vigilância de sinais vitais.
+Ref: Método SOAP (prontuário orientado por problemas); CFM, Resolução 1.638/2002
+
+## Resumo de Alta Hospitalar (Enfermaria)
+RESUMO DE ALTA HOSPITALAR
+
+PACIENTE: [Nome completo], [idade] anos.
+PERÍODO DE INTERNAÇÃO: [dd/mm/2026] a [dd/mm/2026].
+DIAGNÓSTICO DE ALTA: [Diagnóstico Principal] (CID: [XXX]).
+
+RESUMO CLÍNICO E EVOLUÇÃO:
+Paciente admitido(a) por quadro de [motivo da internação]. Durante internação, realizou [exames principais] e recebeu tratamento com [antibióticos/medicações principais], evoluindo com melhora clínica e laboratorial sustentada, afebril > 24h, estável hemodinamicamente e com boa aceitação alimentar.
+
+CONDIÇÕES DE ALTA: Bom estado geral, lúcido e orientado, eupneico em ar ambiente.
+
+PLANO PÓS-ALTA:
+1. Receita domiciliar entregue e explicada;
+2. Retorno ambulatorial / UBS em [7] dias;
+3. Orientado a retornar imediatamente ao pronto-socorro em caso de febre, falta de ar ou piora clínica.
+Ref: CFM, Resolução 1.638/2002; MS, Política Nacional de Atenção Hospitalar (Portaria 3.390/2013)
+
+## Admissão Obstétrica — Pronto-Atendimento GO (Obstetrícia / GO)
+ADMISSÃO OBSTÉTRICA — PRONTO-ATENDIMENTO GO
+
+IDENTIFICAÇÃO: [Nome], [idade] anos | G[X] P[X] C[X] A[X] | IG: [XX] semanas e [X] dias (por [DUM / 1º USG]).
+QUEIXA PRINCIPAL: [Dor em baixo ventre / Perda líquida / Sangramento / Avaliação de vitalidade].
+PRÉ-NATAL: [XX] consultas | Tipagem: [O+] | Sorologias: [HIV, VDRL, HBsAg, Toxo não reagentes].
+
+EXAME FÍSICO OBSTÉTRICO:
+PA: [xxx/xx] mmHg | FC: [xx] bpm | Tax: [xx,x] °C | Edema MMII: [Ausente / +/4+].
+- Dinâmica Uterina (DU): [Ausente / X contrações de XX seg em 10 min].
+- Altura Uterina (AU): [XX] cm | Apresentação: [Cefálica] | BCF: [140] bpm rítmico | Movimentação Fetal: [Presente].
+- Toque Vaginal: Colo [posterior/medianizado/centralizado], [grosso/esvaecido XX%], dilatação [X,0] cm, bolsa [íntegra / rota com líquido claro], apresentação [De Lee -X].
+
+HIPÓTESE DIAGNÓSTICA: Gestação de [XX]s[X]d — [Trabalho de parto fase ativa / Pródromos / Vitalidade preservada].
+
+CONDUTA: [Internação obstétrica / Alta com orientações de sinais de alarme].
+Ref: MS, Diretriz Nacional de Assistência ao Parto Normal (2017); FEBRASGO/MS, admissão obstétrica
+
+## Evolução D1 Pós-Parto Cesáreo (MIH) (Obstetrícia / GO)
+EVOLUÇÃO MÉDICA - ENFERMARIA OBSTÉTRICA (D1 PÓS-CESÁREA)
+
+G[X] P[X] C[X] A[X] | IG: [XX] semanas e [X] dias.
+D1 de parto cesáreo realizado em [dd/mm/aaaa] às [hh:mm] por [indicação]. RN vivo, sexo [M/F], Apgar [x/x].
+
+SUBJETIVO: Puérpera bem, deambulando, aceitando dieta, amamentando em livre demanda, diurese espontânea presente.
+
+OBJETIVO: PA [xxx/xx] mmHg | FC [xx] bpm | Tax [xx,x] °C | SpO2 [xx]% AA.
+- Mamas: Túrgidas, mamilos íntegros, colostro presente.
+- Abdome: Flácido, útero contraído em cicatriz umbilical (Globo de Segurança de Pinard presente).
+- Ferida Operatória: Limpa, seca, bordas coaptadas, sem secreções.
+- Lóquios: Fisiológicos em quantidade normal, sem odor fétido.
+
+CONDUTA:
+1. Dieta livre + estimular ingesta hídrica e deambulação;
+2. Manter ferida operatória limpa e seca;
+3. Analgesia e sintomáticos conforme prescrição.
+Ref: FEBRASGO/MS, assistência puerperal
+
+## Atestado Médico — Afastamento / Dias (Atestados)
+ATESTADO MÉDICO
+
+Atesto para os devidos fins que o(a) Sr(a). [Nome do Paciente] esteve sob meus cuidados médicos nesta data ([dd/mm/2026]), necessitando permanecer afastado(a) de suas atividades laborais/escolares por [XX] dia(s), a contar desta data, para repouso e recuperação clínica.
+
+CID-10: [CID] (Autorizado pelo paciente: [ ] Sim  [ ] Não)
+
+Local e Data: [Cidade], [dd/mm/2026].
+
+_____________________________________________________
+Carimbo e Assinatura do Médico (CRM)
+
+[Conferir requisitos da Resolução CFM 2.381/2024 antes de emitir; CID somente com autorização do paciente.]
+Ref: CFM, Resolução 2.381/2024 (atestados); Código de Ética Médica, art. 73 (CID só com autorização) — conferir requisitos vigentes antes de emitir
+
+## Evolução D1 Pós-Parto Vaginal (Obstetrícia / GO)
+D1 PÓS-PARTO VAGINAL
+SUBJETIVO: [ASSINTOMÁTICA / QUEIXAS]. DEAMBULANDO. ACEITANDO DIETA. AMAMENTANDO [SIM/NÃO, PEGA].
+TESTES RÁPIDOS: [ ] | TIPAGEM SANGUÍNEA: [ ]
+CONTROLES: PA [ ] MMHG | FC [ ] BPM | FR [ ] IRPM | TAX [ ] °C | SPO2 [ ] %
+AO EXAME: GLASGOW 15, BEG, LOTE, CORADA, HIDRATADA. MAMAS [LACTANTES, SEM FISSURAS]. ABDOME FLÁCIDO, SEM IRRITAÇÃO PERITONEAL. ÚTERO CONTRAÍDO [ALTURA]. PERÍNEO [ÍNTEGRO / LACERAÇÃO GRAU __ SUTURADA, SEM HEMATOMA/DEISCÊNCIA]. LÓQUIOS FISIOLÓGICOS. MMII SEM EMPASTAMENTOS.
+HD: PUERPÉRIO FISIOLÓGICO PÓS-PARTO VAGINAL.
+CONDUTA: CUIDADOS PUERPERAIS, DEAMBULAÇÃO, AMAMENTAÇÃO SOB LIVRE DEMANDA, ANALGESIA (PARACETAMOL 1ª ESCOLHA). ALTA SE ESTÁVEL COM ORIENTAÇÕES, CONTRACEPÇÃO DEFINIDA E REVISÃO NA UBS EM 7–10 DIAS. RETORNO SE SANGRAMENTO AUMENTADO, FEBRE ≥38°C, LÓQUIOS FÉTIDOS OU CEFALEIA/ESCOTOMAS.
+Ref: MS, puerpério; FEBRASGO, assistência ao parto e puerpério
+
+## Evolução D1 Pós-Curetagem / AMIU (Obstetrícia / GO)
+D1 PÓS-CURETAGEM UTERINA / AMIU
+SUBJETIVO: [ASSINTOMÁTICA / DOR / SANGRAMENTO]. DEAMBULANDO. ACEITANDO DIETA.
+CONTROLES: PA [ ] MMHG | FC [ ] BPM | TAX [ ] °C
+AO EXAME: GLASGOW 15, BEG, CORADA, HIDRATADA. ABDOME FLÁCIDO, SEM IRRITAÇÃO PERITONEAL. COLO [PÉRVIO/FECHADO], SANGRAMENTO [AUSENTE / FISIOLÓGICO / AUMENTADO]. MMII SEM EMPASTAMENTOS.
+HD: PÓS-ABORTAMENTO / PÓS-ESVAZIAMENTO UTERINO.
+CONDUTA: ANALGESIA, OBSERVAR SANGRAMENTO E FEBRE, TIPAGEM/RH E ANTI-D SE INDICADO, CONTRACEPÇÃO ORIENTADA. ALTA COM ORIENTAÇÕES E REVISÃO NA UBS. RETORNO IMEDIATO SE FEBRE, SANGRAMENTO VOLUMOSO OU DOR INTENSA.
+Ref: FEBRASGO, abortamento; MS, atenção humanizada ao abortamento
+
+## Descritiva — Parto Vaginal (Obstetrícia / GO)
+PROCEDIMENTO: ASSISTÊNCIA AO PARTO VAGINAL
+DESCRIÇÃO: PACIENTE EM PERÍODO EXPULSIVO, POSIÇÃO [SEMI-SENTADA / ESCOLHA DA PACIENTE]. PARTO TRANSPÉLVICO COM NASCIMENTO DE RN ÚNICO, VIVO, SEXO [ ], APGAR [ / ], LÍQUIDO AMNIÓTICO [CLARO/MECONIAL], ÀS [HH:MM] DE [DD/MM/AAAA]. CLAMPEAMENTO OPORTUNO DO CORDÃO. RN ENTREGUE À NEONATOLOGIA. OCITOCINA 10 UI IM LOGO APÓS O NASCIMENTO. DEQUITAÇÃO [ESPONTÂNEA/COMPLETA] DA PLACENTA. REVISÃO DO CANAL DE PARTO: [SEM LACERAÇÃO / LACERAÇÃO GRAU __ SUTURADA SOB ANESTESIA LOCAL]. HEMOSTASIA REVISADA. SEM INTERCORRÊNCIAS.
+CONDUTA: DIETA ORAL LIVRE, CUIDADOS PUERPERAIS, AMAMENTAÇÃO PRECOCE, OBSERVAR SANGRAMENTO E CONTRAÇÃO UTERINA. COMUNICAR ANORMALIDADES AO PLANTONISTA.
+Ref: FEBRASGO/MS, assistência ao parto normal
+
+## Descritiva — Cesariana (Obstetrícia / GO)
+PROCEDIMENTO: PARTO CESARIANO
+INDICAÇÃO: [ ]. CONSENTIMENTO ASSINADO. ANESTESIA [RAQUI/GERAL]. ANTIBIOTICOPROFILAXIA: CEFAZOLINA [2 G IV ANTES DA INCISÃO / CONFORME PROTOCOLO].
+DESCRIÇÃO: INCISÃO TRANSVERSA TIPO PFANNENSTIEL, ABERTURA POR PLANOS, HISTEROTOMIA SEGMENTAR TRANSVERSA. EXTRAÇÃO FETAL [CEFÁLICA/PÉLVICA] SEM DIFICULDADES. RN ÚNICO, VIVO, SEXO [ ], ÀS [HH:MM], PESO [ ] G, APGAR [ / ]. RN ENTREGUE À NEONATOLOGIA. DEQUITAÇÃO [ESPONTÂNEA/MANUAL], PLACENTA COMPLETA. HISTERORRAFIA COM HEMOSTASIA ADEQUADA. BEXIGA ÍNTEGRA. FECHAMENTO POR PLANOS. CONTAGEM DE COMPRESSAS E INSTRUMENTAIS CORRETA. SEM INTERCORRÊNCIAS. PACIENTE À RPA ESTÁVEL.
+CONDUTA: DIETA ZERO INICIAL E LIBERAÇÃO CONFORME ANESTESIA, ANALGESIA MULTIMODAL, CUIDADOS PUERPERAIS, DEAMBULAÇÃO PRECOCE, OBSERVAR SANGRAMENTO/FO.
+Ref: FEBRASGO, cesariana; ACOG, profilaxia antibiótica em cesárea
+
+## Termo de Alta a Pedido (Atestados)
+TERMO DE ALTA A PEDIDO
+EU, [NOME DO PACIENTE/RESPONSÁVEL], DOCUMENTO [ ], DECLARO QUE SOLICITEI ALTA ANTES DA RECOMENDAÇÃO MÉDICA. FUI INFORMADO(A) PELO(A) DR(A). [NOME, CRM] SOBRE O DIAGNÓSTICO/HIPÓTESE [ ], A NECESSIDADE DE CONTINUIDADE DO TRATAMENTO/INVESTIGAÇÃO [ ], OS RISCOS DE COMPLICAÇÕES, AGRAVAMENTO E ÓBITO, E AS ALTERNATIVAS OFERECIDAS. MANTENHO MINHA DECISÃO DE FORMA LIVRE E CONSCIENTE, COMPROMETENDO-ME A SEGUIR AS ORIENTAÇÕES, USAR AS MEDICAÇÕES PRESCRITAS E RETORNAR IMEDIATAMENTE SE PIORA OU DÚVIDA, COM RETORNO AGENDADO PARA [DATA/LOCAL].
+ASSINATURA PACIENTE/RESPONSÁVEL: ______________________
+ASSINATURA MÉDICO: ______________________  TESTEMUNHA: ______________________
+DATA: [ ] HORA: [ ]
+Ref: CFM, Código de Ética Médica (autonomia e consentimento informado)
+
+## Declaração de Acompanhamento (Atestados)
+DECLARAÇÃO DE ACOMPANHAMENTO
+DECLARO, PARA OS DEVIDOS FINS, QUE O(A) SR(A). [NOME DO ACOMPANHANTE], DOCUMENTO [ ], ESTEVE NESTE ESTABELECIMENTO ACOMPANHANDO O(A) PACIENTE [NOME], GRAU DE PARENTESCO/RELAÇÃO [ ], NO PERÍODO DE [DATA/HORA] A [DATA/HORA].
+JUSTIFICATIVA: ( ) MENOR DE IDADE (ECA)  ( ) IDOSO (ESTATUTO DO IDOSO)  ( ) NECESSIDADE CLÍNICA/ESPECIAL
+CID-10: Z76.3
+[LOCAL, DATA]  [ASSINATURA E CRM]
+Ref: ECA; Estatuto do Idoso; CFM (atestados e declarações)
+
+## Renovação de Receita — Uso Contínuo / Hospital-Dia (Atestados)
+RENOVAÇÃO DE RECEITA
+REALIZO PRESCRIÇÃO DE MEDICAÇÕES DE [USO CONTÍNUO / HOSPITAL-DIA] PRESCRITAS POR [PROFISSIONAL/SERVIÇO DE ORIGEM]. ORIENTO MANTER ACOMPANHAMENTO REGULAR COM O PROFISSIONAL ASSISTENTE E/OU EQUIPE DE ATENÇÃO PRIMÁRIA DE REFERÊNCIA, NÃO ALTERAR DOSES SEM ORIENTAÇÃO E RETORNAR A ESTE SERVIÇO OU À UBS EM CASO DE DÚVIDA, NÃO MELHORA OU PIORA.
+MEDICAÇÕES RENOVADAS: [LISTAR FÁRMACO, DOSE, POSOLOGIA E QUANTIDADE]
+Ref: MS, atenção primária e uso racional de medicamentos
+
+Fim — Guia Master MedMuse v2026.12.22. Atualizacao: editar a base no Plantao_Pro (docs/guia-master/README.md) e regenerar este texto.

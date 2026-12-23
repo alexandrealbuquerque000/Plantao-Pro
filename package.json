@@ -1,7 +1,7 @@
 {
   "name": "plantao-pro",
   "private": true,
-  "version": "1.4.0",
+  "version": "1.5.0",
   "type": "module",
   "scripts": {
     "dev": "tsx server.ts",
@@ -9,7 +9,9 @@
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
     "lint": "tsc --noEmit",
-    "test": "tsx --test src/utils/clinicalLogic.test.ts src/utils/labTranscriber.test.ts"
+    "test": "node scripts/validar-base.mjs && tsx --test src/utils/clinicalLogic.test.ts src/utils/labTranscriber.test.ts",
+    "guia:validar": "node scripts/validar-base.mjs",
+    "guia:dontpad": "node scripts/gerar-dontpad.mjs"
   },
   "dependencies": {
     "@google/genai": "^2.4.0",

@@ -27,10 +27,33 @@ import {
 } from './clinicalLogic';
 import { INITIAL_CLINICAL_DATABASE } from '../data/clinicalDatabase';
 
-test('database loads all 90 medications, 27 protocols, and 8 evolutions', () => {
-  assert.equal(INITIAL_CLINICAL_DATABASE.medications.length, 90);
-  assert.equal(INITIAL_CLINICAL_DATABASE.protocols.length, 27);
-  assert.equal(INITIAL_CLINICAL_DATABASE.evolutions.length, 8);
+test('database loads the Guia Master base (contagens mínimas)', () => {
+  assert.ok(INITIAL_CLINICAL_DATABASE.medications.length >= 120);
+  assert.ok(INITIAL_CLINICAL_DATABASE.protocols.length >= 56);
+  assert.ok(INITIAL_CLINICAL_DATABASE.evolutions.length >= 15);
+});
+
+test('nenhum regime aponta para protocolo inexistente', () => {
+  const protIds = new Set(INITIAL_CLINICAL_DATABASE.protocols.map((p) => p.id));
+  const quebrados = INITIAL_CLINICAL_DATABASE.medications.flatMap((m) =>
+    m.regimens
+      .filter((r) => r.protocolId && !protIds.has(r.protocolId))
+      .map((r) => `${m.id} -> ${r.protocolId}`)
+  );
+  assert.deepEqual(quebrados, []);
+});
+
+test('dipirona oral fora de protocolo GO, inclusive regime ligado', () => {
+  const goIds = new Set(
+    INITIAL_CLINICAL_DATABASE.protocols.filter((p) => p.area === 'go').map((p) => p.id)
+  );
+  const dip = INITIAL_CLINICAL_DATABASE.medications.find((m) => m.id === 'med-dipirona');
+  assert.ok(dip?.pregnancyAlert);
+  for (const r of dip?.regimens ?? []) {
+    if (r.protocolId && goIds.has(r.protocolId)) {
+      assert.doesNotMatch(r.dose + (r.preset?.route ?? ''), /oral|comprimido/i);
+    }
+  }
 });
 
 test('every bundled item carries a clinical reference (sem dose sem lastro)', () => {
@@ -272,7 +295,7 @@ test('base oficial atualiza a salva sem apagar itens do usuário', () => {
     evolutions: [],
   };
   const merged = applyBundledBaseline(saved, INITIAL_CLINICAL_DATABASE);
-  assert.equal(merged.medications.length, 91);
+  assert.equal(merged.medications.length, INITIAL_CLINICAL_DATABASE.medications.length + 1);
   assert.ok(merged.medications.some((m) => m.id === 'med-minha'));
   assert.ok(!merged.medications.some((m) => m.name === 'Dipirona antiga'));
 });

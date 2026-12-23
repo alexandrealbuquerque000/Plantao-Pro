@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/alexandrealbuquerque000/Plantao-Pro/actions/workflows/ci.yml/badge.svg)](https://github.com/alexandrealbuquerque000/Plantao-Pro/actions/workflows/ci.yml)
 [![Deploy](https://github.com/alexandrealbuquerque000/Plantao-Pro/actions/workflows/deploy-pages.yml/badge.svg)](https://github.com/alexandrealbuquerque000/Plantao-Pro/actions/workflows/deploy-pages.yml)
-![Versão](https://img.shields.io/badge/vers%C3%A3o-1.0.0-blue)
+![Versão](https://img.shields.io/badge/vers%C3%A3o-1.5.0-blue)
 ![Licença](https://img.shields.io/badge/licen%C3%A7a-MIT-green)
 
 Site rápido de apoio ao plantão, para abrir em **qualquer computador do hospital, sem login e sem instalar nada**: guia de medicamentos com dose por peso e BIC, protocolos, modelos de evolução, calculadoras clínicas, prancheta de prescrição e receituário SUS em folha inteira (2 vias = 2 cópias) — com texto pronto para copiar e colar no MV/G2i.
@@ -32,7 +32,9 @@ Pré-requisito: Node.js 20+.
 ```bash
 npm install
 npm run dev      # desenvolvimento
-npm test         # testes da lógica clínica
+npm test         # travas da base + testes da lógica clínica
+npm run guia:validar  # valida a base do Guia Master
+npm run guia:dontpad  # gera a versão enxuta do Dontpad MedMuse
 npm run lint     # checagem de tipos (TypeScript)
 npm run build    # build de produção em dist/
 ```

@@ -15,9 +15,9 @@
   silenciosa.
 - A referência **não vai no texto copiado** para o MV/G2i nem no receituário:
   ela é lastro de consulta no aplicativo, não parte da prescrição.
-- **Revisão periódica:** revalidar a base a cada **6 meses** e sempre que uma
-  diretriz citada publicar edição nova. Última revisão: **12/12/2026**.
-  Próxima revisão programada: **junho/2027**.
+- **Revisão clínica mensal, todo dia 1º** (regra permanente do projeto), e
+  sempre que uma diretriz citada publicar edição nova. Última revisão:
+  **22/12/2026** (Guia Master MedMuse v2026.12.22). Próxima: **01/01/2027**.
 - Este aplicativo é apoio rápido de plantão: **confira sempre dose, via e
   contraindicações em fonte oficial e adapte ao paciente** (peso, função
   renal, idade gestacional, alergias e protocolo institucional).

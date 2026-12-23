@@ -2,6 +2,18 @@
 
 Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/); versionamento semântico.
 
+## [1.5.0] - 2026-12-22
+
+### Adicionado
+- **Guia Master MedMuse**: guia médico único a partir das fontes da pasta Plantão PS/Base de Conhecimento NotebookLM do Drive, com cada dose reconferida contra diretrizes e erros das fontes corrigidos (não propagados). Vive em `docs/guia-master/GUIA-MASTER.md`, com cópia em Google Docs no Drive e versão enxuta no Dontpad MedMuse gerada da mesma base (`npm run guia:dontpad`).
+- **Base ampliada de 90/27/8 para 120 medicações, 56 protocolos e 15 modelos**: entraram os 23 protocolos que faltavam (AVCi, HDA/HDB, hiperêmese, DIP, cólica nefrética, celulite, delirium, abstinência, intoxicações, ascite/PBE, hipocalemia, HAS puerpério, síndrome gripal, RPMO/GBS, SUA, abortamento/ectópica, alta parto normal etc.), bronquiectasia, crise hipertensiva, hipoglicemia, pancreatite, PCR não chocável e 30 medicações (tenecteplase, ticagrelor, terlipressina, naloxona, glucagon, vitamina K, protamina, esmolol, nitroprussiato, valproato, fluconazol, tiamina, enalapril puerpério etc.), todos com referência visível.
+- **Travas de fonte única** (`scripts/validar-base.mjs`, roda no `npm test`): duplicidade por nome/princípio ativo, referência obrigatória, regime apontando para protocolo inexistente e dipirona oral fora de protocolo GO inclusive via regime ligado.
+
+### Corrigido
+- **Importação perdia lastro**: itens importados pelo app agora preservam `reference` e `pregnancyAlert`; sem referência, entram marcados para conferir em fonte oficial.
+- **Dipirona/escopolamina ligadas à alta cesárea**: regime oral não-obstétrico desvinculado do protocolo GO.
+- **Revisão clínica**: `docs/FONTES-CLINICAS.md` alinhado à regra vigente — mensal, todo dia 1º (antes dizia semestral).
+
 ## [1.4.0] - 2026-12-15
 
 ### Corrigido
