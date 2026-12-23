@@ -14,6 +14,13 @@ import { ProtocolCard } from './components/ProtocolCard';
 import { ProtocolModal } from './components/ProtocolModal';
 import { SearchAndFilters } from './components/SearchAndFilters';
 import { SmartToast } from './components/SmartToast';
+import { CopyPreviewModal } from './components/CopyPreviewModal';
+import { QuickCalculatorsFab } from './components/QuickCalculatorsFab';
+import { useFavorites, useSelection, type FavoriteKind } from './utils/favorites';
+// Áreas novas sob demanda (PCR, escores e calculadoras ampliadas).
+const PcrTimerView = lazy(() => import('./components/PcrTimerView').then((m) => ({ default: m.PcrTimerView })));
+const ScoresView = lazy(() => import('./components/ScoresView').then((m) => ({ default: m.ScoresView })));
+const CalculatorsView = lazy(() => import('./components/CalculatorsView').then((m) => ({ default: m.CalculatorsView })));
 import { SusPrintSheet } from './components/SusPrintSheet';
 // Base clínica oficial embutida no site: somente consulta para o usuário.
 // Qualquer alteração é feita pelo dono no código-fonte, nunca pela tela.
@@ -96,6 +103,10 @@ export default function App() {
   const [calcInitialTab, setCalcInitialTab] = useState<CalculatorTab>('ob');
 
   const [printText, setPrintText] = useState<string>('');
+  const [onlyFavorites, setOnlyFavorites] = useState<boolean>(false);
+  const [copyPreview, setCopyPreview] = useState<{ title: string; text: string } | null>(null);
+  const favorites = useFavorites();
+  const selection = useSelection();
   const [toast, setToast] = useState<ToastData | null>(null);
 
   const searchInputRef = useRef<HTMLInputElement | null>(null);
@@ -194,20 +205,20 @@ export default function App() {
     setActiveTab('medications');
   }, []);
 
-  const filteredMeds = useMemo(
-    () => filterMedications(db.medications, searchQuery, activeFilter),
-    [db.medications, searchQuery, activeFilter]
-  );
+  const filteredMeds = useMemo(() => {
+    const base = filterMedications(db.medications, searchQuery, activeFilter);
+    return onlyFavorites ? base.filter((m) => favorites.medicationIds.includes(m.id)) : base;
+  }, [db.medications, searchQuery, activeFilter, onlyFavorites, favorites.medicationIds]);
 
-  const filteredProtocols = useMemo(
-    () => filterProtocols(db.protocols, searchQuery, activeFilter),
-    [db.protocols, searchQuery, activeFilter]
-  );
+  const filteredProtocols = useMemo(() => {
+    const base = filterProtocols(db.protocols, searchQuery, activeFilter);
+    return onlyFavorites ? base.filter((x) => favorites.protocolIds.includes(x.id)) : base;
+  }, [db.protocols, searchQuery, activeFilter, onlyFavorites, favorites.protocolIds]);
 
-  const filteredEvolutions = useMemo(
-    () => filterEvolutions(db.evolutions, searchQuery, activeFilter),
-    [db.evolutions, searchQuery, activeFilter]
-  );
+  const filteredEvolutions = useMemo(() => {
+    const base = filterEvolutions(db.evolutions, searchQuery, activeFilter);
+    return onlyFavorites ? base.filter((x) => favorites.evolutionIds.includes(x.id)) : base;
+  }, [db.evolutions, searchQuery, activeFilter, onlyFavorites, favorites.evolutionIds]);
 
   const currentPrescriberMed = useMemo(
     () =>
@@ -460,6 +471,43 @@ export default function App() {
     [showToast]
   );
 
+  // Favorito (estrela) e seleção múltipla sobrepostos ao card, sem editar a base.
+  const cardActions = (kind: FavoriteKind, id: string) => (
+    <div className="absolute top-14 right-2 z-10 flex gap-1 no-print">
+      <button type="button" aria-label={favorites.isFavorite(kind, id) ? 'Desfavoritar' : 'Favoritar'}
+        title={favorites.isFavorite(kind, id) ? 'Desfavoritar' : 'Favoritar'}
+        onClick={(e) => { e.stopPropagation(); favorites.toggleFavorite(kind, id); }}
+        className={`w-8 h-8 rounded-full border text-sm leading-none shadow-sm ${favorites.isFavorite(kind, id) ? 'bg-amber-400 border-amber-500 text-white' : 'bg-white/90 dark:bg-clinical-darkSurface border-clinical-border dark:border-clinical-darkBorder text-slate-400'}`}>
+        ★
+      </button>
+      <button type="button" aria-label={selection.isSelected(kind, id) ? 'Desmarcar' : 'Selecionar para copiar em lote'}
+        title="Selecionar para copiar em lote"
+        onClick={(e) => { e.stopPropagation(); selection.toggleSelected(kind, id); }}
+        className={`w-8 h-8 rounded-full border text-xs font-extrabold shadow-sm ${selection.isSelected(kind, id) ? 'bg-brand-600 border-brand-700 text-white' : 'bg-white/90 dark:bg-clinical-darkSurface border-clinical-border dark:border-clinical-darkBorder text-slate-400'}`}>
+        {selection.isSelected(kind, id) ? '✓' : '+'}
+      </button>
+    </div>
+  );
+
+  // Cópia em lote dos selecionados, com prévia editável antes de copiar.
+  const handleCopySelection = useCallback(() => {
+    const parts: string[] = [];
+    for (const ref of selection.selection) {
+      if (ref.kind === 'medication') {
+        const med = db.medications.find((m) => m.id === ref.id);
+        if (med) { const it = createQuickMedicationPadItem(med); parts.push(`${it.route}\n${it.name}\n${it.posology}`); }
+      } else if (ref.kind === 'protocol') {
+        const prot = db.protocols.find((x) => x.id === ref.id);
+        if (prot) parts.push(formatProtocolText(prot, prot.items.filter((i) => i.core).length ? prot.items.filter((i) => i.core) : prot.items));
+      } else {
+        const evo = db.evolutions.find((x) => x.id === ref.id);
+        if (evo) parts.push(evo.content);
+      }
+    }
+    if (!parts.length) { showToast('Nada selecionado', 'Marque itens com o botão + para copiar em lote.'); return; }
+    setCopyPreview({ title: `Copiar ${parts.length} itens selecionados`, text: parts.join('\n\n') });
+  }, [selection, db, showToast]);
+
   const activeItemCount =
     activeTab === 'medications'
       ? filteredMeds.length
@@ -493,7 +541,11 @@ export default function App() {
         />
 
         <main className="flex-1 max-w-6xl w-full mx-auto px-4 pt-6 pb-28">
-          {activeTab === 'labs' ? (
+          {activeTab === 'pcr' || activeTab === 'scores' || activeTab === 'calculators' ? (
+            <Suspense fallback={<p className="text-sm text-slate-500">Carregando…</p>}>
+              {activeTab === 'pcr' ? <PcrTimerView /> : activeTab === 'scores' ? <ScoresView /> : <CalculatorsView />}
+            </Suspense>
+          ) : activeTab === 'labs' ? (
             <Suspense fallback={<p className="text-sm text-slate-500">Carregando Exames…</p>}>
               <LabTranscriberView
                 onNotify={(title, subtitle, copiedText) =>
@@ -520,6 +572,25 @@ export default function App() {
                 }}
                 searchInputRef={searchInputRef}
               />
+
+              <div className="flex flex-wrap items-center gap-2 mb-3 no-print">
+                <button type="button" onClick={() => setOnlyFavorites((v) => !v)}
+                  className={`px-3 py-1.5 rounded-xl text-xs font-bold border transition ${onlyFavorites ? 'bg-amber-400 border-amber-500 text-white' : 'bg-white dark:bg-clinical-darkSurface border-clinical-border dark:border-clinical-darkBorder text-slate-600 dark:text-slate-300'}`}>
+                  ★ Favoritos
+                </button>
+                {selection.count > 0 && (
+                  <>
+                    <button type="button" onClick={handleCopySelection}
+                      className="px-3 py-1.5 rounded-xl text-xs font-extrabold bg-brand-600 hover:bg-brand-700 text-white transition">
+                      Copiar selecionados ({selection.count})
+                    </button>
+                    <button type="button" onClick={() => selection.clearSelection()}
+                      className="px-3 py-1.5 rounded-xl text-xs font-bold bg-white dark:bg-clinical-darkSurface border border-clinical-border dark:border-clinical-darkBorder text-slate-600 dark:text-slate-300">
+                      Limpar seleção
+                    </button>
+                  </>
+                )}
+              </div>
 
               {activeItemCount === 0 ? (
                 <div
@@ -550,34 +621,40 @@ export default function App() {
                 >
                   {activeTab === 'medications' &&
                     filteredMeds.map((med) => (
+                      <div key={med.id} className="relative">
+                      {cardActions('medication', med.id)}
                       <MedicationCard
-                        key={med.id}
                         medication={med}
                         currentClCr={currentClCr}
                         onOpenPrescriber={(id) => setPrescriberMedId(id)}
                         onQuickAdd={handleQuickAddMed}
                         onQuickCopy={handleQuickCopyMed}
                       />
+                      </div>
                     ))}
 
                   {activeTab === 'protocols' &&
                     filteredProtocols.map((prot) => (
+                      <div key={prot.id} className="relative">
+                      {cardActions('protocol', prot.id)}
                       <ProtocolCard
-                        key={prot.id}
                         protocol={prot}
                         onOpenProtocol={(id) => setProtocolModalId(id)}
                         onQuickAdd={handleQuickAddProtocol}
                         onQuickCopy={handleQuickCopyProtocol}
                       />
+                      </div>
                     ))}
 
                   {activeTab === 'evolutions' &&
                     filteredEvolutions.map((evo) => (
+                      <div key={evo.id} className="relative">
+                      {cardActions('evolution', evo.id)}
                       <EvolutionCard
-                        key={evo.id}
                         evolution={evo}
                         onCopy={handleCopyEvolution}
                       />
+                      </div>
                     ))}
                 </div>
               )}
@@ -667,6 +744,17 @@ export default function App() {
           }}
         />
 
+        <QuickCalculatorsFab
+          className={activePad.length ? 'fixed bottom-24 right-4 sm:right-6 z-40 no-print' : undefined}
+          onOpenCalculator={() => setActiveTab('calculators')}
+        />
+        <CopyPreviewModal
+          open={!!copyPreview}
+          title={copyPreview?.title || ''}
+          initialText={copyPreview?.text || ''}
+          onClose={() => setCopyPreview(null)}
+          onCopied={() => showToast('Seleção copiada!', 'Texto pronto para colar no prontuário')}
+        />
         <SmartToast toast={toast} onDismiss={() => setToast(null)} />
       </div>
 

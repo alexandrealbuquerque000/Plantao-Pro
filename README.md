@@ -45,7 +45,7 @@ npm run build    # build de produção em dist/
 src/
   App.tsx                  # tela principal e estado do aplicativo
   components/              # cartões, modais, prancheta, receituário, calculadoras
-  data/clinicalDatabase.*  # base clínica oficial, somente consulta (120 medicações, 56 protocolos, 15 modelos, todos com referência clínica)
+  data/clinicalDatabase.*  # base clínica oficial, somente consulta (313 medicações, 83 protocolos, 36 modelos, todos com referência clínica)
   types/clinical.ts        # tipos compartilhados
   utils/clinicalLogic.ts   # cálculos, filtros e textos (com testes)
   utils/clipboard.ts       # cópia com fallback para navegadores antigos

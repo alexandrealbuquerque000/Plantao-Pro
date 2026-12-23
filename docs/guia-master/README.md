@@ -6,7 +6,7 @@ Um guia, três superfícies, uma fonte. Atualizar uma vez propaga para tudo.
 
 | Peça | Onde | Papel |
 |---|---|---|
-| Base estruturada (fonte única) | `src/data/clinicalDatabase.json` | 120 medicações, 56 protocolos, 15 modelos que o site consome |
+| Base estruturada (fonte única) | `src/data/clinicalDatabase.json` | 313 medicações, 83 protocolos, 36 modelos que o site consome |
 | Guia narrativo completo | `docs/guia-master/GUIA-MASTER.md` | Condutas por síndrome, doses, referências, auditoria das fontes |
 | Versão enxuta Dontpad | `docs/guia-master/dontpad-medmuse.txt` (gerado) | Texto puro para colar em dontpad.com/MedMuse |
 | Cópia online | Google Docs na pasta Drive **Plantão PS** | Leitura rápida e fonte acessível para o agente |

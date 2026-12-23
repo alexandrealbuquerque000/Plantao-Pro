@@ -1,5 +1,5 @@
 GUIA MASTER DE PLANTAO — MedMuse (versao enxuta p/ acesso rapido)
-Versao 2026.12.23 | 120 medicacoes, 56 protocolos, 15 modelos
+Versao 1.7.0 | 313 medicacoes, 83 protocolos, 36 modelos
 Completo e atualizado: https://alexandrealbuquerque000.github.io/Plantao-Pro/
 AVISO: apoio de plantao. Conferir dose/via/contraindicacao em fonte oficial e adaptar ao paciente (peso, rim, gestacao, alergia, protocolo local). Pagina publica para quem tem o link — sem dado de paciente.
 Regra GO: gestante sem dipirona oral de rotina; paracetamol e a 1a escolha.
@@ -398,6 +398,286 @@ Ref: ACG, Acute Pancreatitis Guideline (2024); IAP/APA
 Orientacoes: • UTI pós-ROSC; comunicação com família e registro de tempos/intervenções.
 Ref: AHA, Adult Advanced Life Support (2020, atualizações)
 
+## Kit IVAS — Resfriado Comum e Síndrome Gripal Leve (sem sinais de gravidade) [CID J06.9] (Ambulatório / Alta)
+- Sintomático 1ª escolha: Paracetamol 500–750 mg VO 6/6h se dor/febre (máx. 3–4 g/dia; 3 g/dia se hepatopatia/idoso/gestante) — Antitérmico/analgésico de escolha, inclusive gestante.
+- Sintomático alternativo (não gestante): Ibuprofeno 400 mg VO 8/8h após refeição, por até 3–5 dias — Evitar se DRC, úlcera, anticoagulado, dengue suspeita ou gestação ≥20 sem.
+- Congestão / coriza: Soro fisiológico 0,9% nasal (lavagem) várias vezes ao dia — Descongestionante tópico (oximetazolina) só ≤3 dias pelo rebote; evitar em HAS/gestante sem orientação.
+- Tosse / alergia associada: Loratadina 10 mg VO 1x/dia se componente alérgico (espirros, prurido, rinorreia clara) — Anti-histamínico não trata resfriado viral puro; sem antibiótico, sem corticoide de rotina.
+- Influenza confirmada/suspeita com risco: Oseltamivir 75 mg VO 12/12h por 5 dias (iniciar o quanto antes, ideal <48 h) — Indicado em gestante, idoso, comorbidade, imunossuprimido ou quadro grave — ver protocolo Síndrome Gripal.
+• Avaliação: tempo de sintomas, febre, dispneia, SpO2, FR, ausculta, comorbidades, gestação, vacinação influenza/COVID; teste rápido influenza/COVID se disponível e mudar conduta/isolamento.
+• Sem exames de rotina no quadro leve; Rx tórax/labs só se dispneia, hipoxemia, dor torácica, febre >3 dias ou piora após melhora.
+• NÃO prescrever antibiótico para IVAS viral; explicar evolução natural de 7–10 dias (tosse pode durar 2–3 semanas).
+• Diferenciar: sinusite bacteriana, otite, amigdalite estreptocócica, PAC, dengue (febre + mialgia/exantema sem coriza predominante).
+Orientacoes: • Repouso, hidratação oral, lavagem nasal com soro, mel (adultos/crianças >1 ano) para tosse. • Retornar se: falta de ar, lábios roxos, febre >3 dias ou que volta após melhorar, dor no peito, confusão, vômitos persistentes, não conseguir beber líquidos. • Atestado/isolamento conforme agente e norma local; etiqueta respiratória e máscara se sintomático em ambiente fechado.
+Ref: MS, Protocolo de Tratamento de Influenza e manejo da síndrome gripal; IDSA, influenza; Choosing Wisely/ABIM (não usar ATB em IVAS viral)
+
+## Kit Rinossinusite Aguda — Viral x Bacteriana [CID J01.9] (Ambulatório / Alta)
+- Base para todos: Lavagem nasal com soro fisiológico 0,9% + corticoide nasal (mometasona 50 mcg, 2 jatos/narina 1x/dia) — Principal tratamento sintomático; técnica correta e uso por 7–14 dias.
+- Dor/febre: Paracetamol 750 mg VO 6/6h se dor/febre OU ibuprofeno 400 mg VO 8/8h (não gestante) — Analgesia escalonada; evitar AINE se dengue/DRC/úlcera.
+- Bacteriana — 1ª linha (se critério): Amoxicilina 500 mg VO 8/8h (ou 875 mg 12/12h) por 5–7 dias — Só se: sintomas ≥10 dias sem melhora, piora após melhora inicial ('dupla piora') ou início grave (febre ≥39 °C + secreção purulenta + dor facial ≥3 dias).
+- Bacteriana — risco de resistência/falha: Amoxicilina + clavulanato 875/125 mg VO 12/12h por 5–7 dias — Uso recente de ATB, comorbidade, imunossupressão ou falha em 48–72 h.
+- Alérgico a beta-lactâmico: Doxiciclina 100 mg VO 12/12h por 5–7 dias (não gestante) OU levofloxacino 500 mg VO 1x/dia — Quinolona só quando alternativa não serve (efeitos adversos). Gestante: preferir beta-lactâmico; cefuroxima se alergia não grave, conforme avaliação.
+• Avaliação: duração e trajetória (melhora/piora), febre, dor facial unilateral, secreção purulenta, anosmia, edema periorbitário, visão, estado neurológico.
+• Sem imagem de rotina; TC se complicação suspeita, imunossuprimido, recorrência ou pré-operatório.
+• Sinais de complicação: edema/eritema periorbitário, proptose, diplopia, cefaleia intensa, rigidez de nuca, alteração de consciência → emergência + imagem + ATB IV + ORL/oftalmo.
+• Reavaliar em 48–72 h se ATB iniciado e sem melhora.
+Orientacoes: • Lavagem nasal diária, corticoide nasal com técnica correta, hidratação. • Retornar se inchaço no olho, visão dupla/embaçada, febre alta persistente, dor de cabeça forte, vômitos ou piora após 3 dias de antibiótico. • Descongestionante nasal tópico no máximo 3 dias.
+Ref: IDSA, Acute Bacterial Rhinosinusitis (2012, reafirmada); EPOS 2020 (European Position Paper on Rhinosinusitis); MS, Cadernos de Atenção Básica
+
+## Kit Otite Média Aguda — Criança e Adulto [CID H66.9] (Ambulatório / Alta)
+- Analgesia (sempre): Paracetamol 15 mg/kg/dose VO 6/6h (criança) ou 750 mg VO 6/6h (adulto); ibuprofeno 10 mg/kg/dose VO 8/8h se ≥6 meses e sem contraindicação — Dor é o sintoma principal nas primeiras 48 h; não usar AAS em criança.
+- ATB imediato — 1ª linha: Amoxicilina 80–90 mg/kg/dia VO dividida 12/12h (criança) ou 875 mg VO 12/12h (adulto), 5–7 dias (10 dias se <2 anos ou grave) — Indicar já se: <6 meses, otorreia, bilateral <2 anos, febre ≥39 °C/dor intensa, imunossuprimido.
+- Alternativa / conjuntivite associada: Amoxicilina + clavulanato (dose de amoxicilina 80–90 mg/kg/dia) 12/12h — Se uso de amoxicilina nos últimos 30 dias, conjuntivite purulenta ou falha em 48–72 h.
+- Alérgico a penicilina: Cefuroxima VO ou claritromicina/azitromicina conforme gravidade da alergia — Anafilaxia prévia a beta-lactâmico: macrolídeo e reavaliar de perto (resistência do pneumococo).
+- Observação sem ATB (selecionados): Conduta expectante 48–72 h com analgesia e retorno garantido — ≥2 anos, unilateral, sem otorreia, dor leve e febre <39 °C, com acesso fácil a reavaliação; prescrever ATB se piorar/não melhorar.
+• Diagnóstico: otoscopia — abaulamento da membrana timpânica é o achado-chave; hiperemia isolada por choro/febre não basta. Otite média com efusão (sem sinais agudos) não recebe ATB.
+• Avaliar mastoidite (dor/edema retroauricular, pavilhão deslocado), meningismo, desidratação.
+• Sem exames de rotina; cultura só em otorreia recorrente/imunossuprimido/complicação.
+• Adulto com OMA recorrente/unilateral persistente: investigar nasofaringe (ORL).
+Orientacoes: • Analgésico nos horários, não pingar nada no ouvido sem orientação, não molhar se houver otorreia/perfuração. • Retornar em 48–72 h se dor/febre persistirem, sair secreção, inchaço atrás da orelha, sonolência ou vômitos. • Vacinas em dia (pneumocócica, Hib, influenza) e evitar fumaça de cigarro.
+Ref: AAP, Acute Otitis Media guideline (2013); SBP, otite média aguda; IDSA/ABORL-CCF conforme quadro
+
+## Kit Faringoamigdalite Aguda — Viral x Estreptocócica (Centor) [CID J03.9] (Ambulatório / Alta)
+- Sintomático: Paracetamol 750 mg VO 6/6h se dor/febre OU ibuprofeno 400 mg VO 8/8h (não gestante) — Hidratação, alimentos frios/mornos; corticoide não é rotina.
+- Estreptocócica provável/confirmada — 1ª linha: Amoxicilina 500 mg VO 8/8h (criança 50 mg/kg/dia 12/12h) por 10 dias — Penicilina V 500 mg VO 12/12h por 10 dias é alternativa clássica; completar 10 dias previne febre reumática.
+- Alternativa dose única (adesão difícil): Penicilina G benzatina 1.200.000 UI IM dose única (criança <27 kg: 600.000 UI) — Observar 30 min pós-aplicação (anafilaxia); não usar se alergia a penicilina.
+- Alérgico a penicilina: Azitromicina 500 mg VO 1x/dia por 5 dias (criança 12 mg/kg/dia) ou claritromicina 500 mg VO 12/12h por 10 dias — Considerar resistência local do S. pyogenes a macrolídeos.
+• Escore de Centor modificado (febre, exsudato, adenopatia cervical anterior dolorosa, ausência de tosse, idade): 0–1 viral provável — sem teste/ATB; 2–3 teste rápido/cultura se disponível; ≥4 alta probabilidade.
+• Sinais de alerta: trismo, voz abafada, desvio de úvula, edema unilateral (abscesso peritonsilar), estridor, sialorreia, desidratação → emergência/ORL.
+• Mononucleose (linfadenopatia generalizada, esplenomegalia, fadiga): evitar amoxicilina (rash) e esporte de contato.
+• Sem hemograma de rotina.
+Orientacoes: • Completar os 10 dias mesmo melhorando; trocar escova de dentes após 24–48 h de ATB. • Retornar se dificuldade para abrir a boca/respirar/engolir saliva, inchaço de um lado só, febre >3 dias ou urina escura/inchaço nas semanas seguintes. • Afastar escola/trabalho até 24 h de antibiótico e afebril.
+Ref: IDSA, Group A Streptococcal Pharyngitis (2012); MS/SBP, faringoamigdalite e prevenção de febre reumática
+
+## Kit Gastroenterite Aguda / Diarreia Aguda — Adulto [CID A09] (Emergência + Alta)
+- Reidratação (pilar): Sais de reidratação oral (SRO) após cada evacuação líquida/vômito, em pequenos goles frequentes — Plano A/B da OMS-MS conforme desidratação; dieta habitual precoce, sem jejum prolongado.
+- Desidratação moderada/grave ou vômitos incoercíveis: Ringer com lactato ou SF 0,9% IV conforme grau de desidratação e eletrólitos — Reavaliar perfusão, diurese, Na/K, função renal; corrigir distúrbios.
+- Antiemético se necessário: Ondansetrona 4–8 mg VO/IV 8/8h se vômitos (curto prazo) — Facilita TRO; cautela QT longo/constipação.
+- Antidiarreico (selecionado): Loperamida 4 mg VO inicial, depois 2 mg após cada evacuação líquida (máx. 16 mg/dia), ≤48 h — NÃO usar se febre alta, sangue/muco nas fezes, suspeita de C. difficile ou megacólon.
+- ATB só se indicado: Disenteria febril/grave: ciprofloxacino 500 mg VO 12/12h por 3 dias OU azitromicina 500 mg VO 1x/dia por 3 dias — Não usar ATB em diarreia aquosa viral; coletar coprocultura antes se grave/imunossuprimido/surto. Gestante: azitromicina preferida.
+• Avaliação: nº evacuações, sangue/muco, febre, vômitos, diurese, sede, turgor, PA/FC ortostática, comorbidades, uso recente de ATB (C. difficile), alimentos/viagem/contatos, medicações (metformina, iSGLT2 — pausar se desidratado/jejum).
+• Exames se grave: hemograma, Na/K, ureia/creatinina, gasometria; coprocultura/parasitológico conforme epidemiologia.
+• Internar se desidratação grave, choque, íleo, imunossupressão, idoso frágil ou falha da TRO.
+• Notificar surto/óbito conforme vigilância local.
+Orientacoes: • Soro oral após cada evacuação, manter alimentação leve, evitar álcool, fritura e leite em excesso nos primeiros dias se piorar. • Higiene das mãos e dos alimentos; não preparar comida para outros enquanto sintomático. • Retornar se sangue nas fezes, febre alta, vômitos que impedem beber, pouca urina, tontura ao levantar ou piora após 48 h.
+Ref: MS, Manejo da diarreia aguda / TRO (planos A, B e C); IDSA, Infectious Diarrhea (2017); OMS, diarreia aguda
+
+## Kit Cistite Aguda Não Complicada — Mulher Não Gestante (ITU Baixa) [CID N30.0] (Ambulatório / Alta)
+- 1ª linha: Nitrofurantoína 100 mg VO 6/6h por 5 dias (com alimento) — Evitar se ClCr <30, suspeita de pielonefrite ou termo de gestação. Não cobre Proteus/Pseudomonas.
+- 1ª linha alternativa: Fosfomicina trometamol 3 g VO dose única (à noite, bexiga vazia) — Boa opção em ESBL; eficácia um pouco menor que nitrofurantoína — reavaliar se persistir.
+- Alternativas conforme cultura/local: SMX-TMP 800/160 mg VO 12/12h por 3 dias (se resistência local <20%) OU cefalexina 500 mg VO 6/6h por 5–7 dias — Evitar quinolona de rotina em cistite simples (efeitos adversos/resistência).
+- Sintomático: Paracetamol 750 mg VO 6/6h se dor; fenazopiridina 200 mg VO 8/8h por até 2 dias se disúria intensa — Fenazopiridina tinge urina de laranja e mascara evolução — não prolongar.
+• Diagnóstico clínico típico (disúria, polaciúria, urgência, dor suprapúbica, sem corrimento/febre): tratar sem urocultura de rotina; fita urinária só se dúvida.
+• Urocultura antes do ATB se: recorrência, falha prévia, ATB recente, gestação, homem, criança, imunossuprimido, anormalidade urológica.
+• Febre, dor lombar, calafrios ou vômitos = pielonefrite (protocolo próprio), não cistite.
+• Bacteriúria assintomática: NÃO tratar (exceto gestante e pré-procedimento urológico invasivo). Homem com ITU: sempre cultura e investigar próstata/obstrução, tratar 7 dias.
+Orientacoes: • Beber líquidos conforme sede, urinar após relação sexual, não segurar urina. • Retornar se febre, dor nas costas, vômitos, sangue persistente na urina ou sintomas >48 h de antibiótico. • Se recorrente (≥2 em 6 meses), trazer exames anteriores para plano de prevenção.
+Ref: IDSA, Uncomplicated Cystitis/Pyelonefritis in Women (2011) e atualizações; FEBRASGO/MS, infecção urinária
+
+## Kit Lombalgia Aguda Inespecífica — Sem Sinais de Alerta [CID M54.5] (Emergência + Alta)
+- Analgesia 1ª linha: Paracetamol 750 mg VO 6/6h (máx. 3–4 g/dia) e/ou ibuprofeno 400 mg VO 8/8h após refeição por 5–7 dias — AINE curto prazo se sem contraindicação (DRC, úlcera, HAS descompensada, anticoagulante, gestação).
+- Tópico / calor local: Diclofenaco gel 1% aplicar na região 3–4x/dia + calor superficial — Adjuvante com bom perfil de segurança.
+- Espasmo muscular: Ciclobenzaprina 5–10 mg VO à noite por até 5–7 dias — Sedação: não dirigir; evitar em idoso/glaucoma/retenção urinária.
+- Dor intensa refratária (curto prazo): Tramadol 50 mg VO 8/8h se dor intensa, por poucos dias — Evitar opioide de rotina; sem benefício funcional em lombalgia inespecífica.
+• Triagem de bandeiras vermelhas: trauma, febre, perda de peso, câncer prévio, imunossupressão, uso de corticoide, dor noturna progressiva, déficit neurológico, anestesia em sela, retenção/incontinência (cauda equina → emergência + RM).
+• Sem imagem/labs de rotina nas primeiras 6 semanas sem alerta; explicar prognóstico favorável.
+• Manter atividade conforme tolerado — repouso no leito piora; fisioterapia/exercício precoce, higiene postural, retorno gradual ao trabalho.
+• Dor radicular: exame neurológico completo, Lasègue, força/reflexos/sensibilidade; encaminhar se déficit progressivo ou dor incapacitante >6 semanas.
+Orientacoes: • Continuar se movimentando dentro do tolerável, calor local, evitar carregar peso e torção do tronco nos primeiros dias. • Retornar imediatamente se fraqueza na perna, perda de controle da urina/fezes, dormência na região genital, febre ou dor que piora muito. • Se não melhorar em 2–4 semanas, reavaliação para fisioterapia e investigação.
+Ref: ACP, Noninvasive Treatments for Low Back Pain (2017); MS, Cadernos de Atenção Básica — dor lombar; NICE NG59
+
+## Kit Cefaleia Primária e Crise de Enxaqueca — Adulto [CID G43.9] (Emergência + Alta)
+- Crise leve-moderada: Paracetamol 750–1000 mg VO ou ibuprofeno 400–600 mg VO / naproxeno 500 mg VO, dose única precoce — Tratar cedo na crise; associar antiemético se náusea.
+- Enxaqueca moderada-grave: Sumatriptano 50–100 mg VO dose única (pode repetir 1x após 2 h; máx. 200 mg/dia) — Contraindicado em doença coronariana/AVC prévio, HAS não controlada, uso de ergotamínico/IMAO; não usar em enxaqueca hemiplégica/basilar sem avaliação especializada.
+- Antiemético / adjuvante na emergência: Metoclopramida 10 mg IV lento + hidratação se vômitos/desidratação — Alternativas hospitalares conforme protocolo local: dipirona IV (não gestante), cetoprofeno IV, dexametasona 10 mg IV para recorrência.
+- Profilaxia (se crises frequentes/incapacitantes): Encaminhar/planejar: propranolol, amitriptilina ou topiramato conforme perfil e comorbidades — Indicar se ≥4 dias de enxaqueca/mês ou falha do agudo; diário de cefaleia.
+• Bandeiras vermelhas (SNOOP): início súbito 'pior da vida', febre/rigidez de nuca, déficit focal, papiledema, câncer/imunossupressão, >50 anos nova, gestação/puerpério com HAS, trauma, piora progressiva, desencadeada por esforço/Valsalva → TC e/ou punção lombar conforme caso.
+• Medir PA, exame neurológico e fundo de olho; glicemia se confusão.
+• Evitar opioide e uso excessivo de analgésico (>10–15 dias/mês = cefaleia por abuso medicamentoso).
+• Gestante com cefaleia: descartar pré-eclâmpsia; paracetamol 1ª escolha, sem dipirona oral de rotina, triptano só com avaliação especializada.
+Orientacoes: • Ambiente escuro e silencioso, hidratação, tratar a crise no início. • Diário de crises: duração, gatilhos, medicação usada e resposta. • Retornar se cefaleia súbita e muito intensa, fraqueza, fala enrolada, visão dupla, febre com rigidez de nuca ou vômitos persistentes.
+Ref: ABN/SBCefaleia, consensos de enxaqueca; AHS/AAN, acute migraine treatment; MS, Cadernos de Atenção Básica — cefaleia
+
+## Kit Hiperglicemia sem CAD/EHH — DM Descompensado no PS e Alta [CID E11.65] (Emergência + Alta)
+- Confirmar e excluir emergência: Glicemia capilar + cetonemia/cetonúria, eletrólitos, função renal, gasometria se indicado — CAD/EHH, infecção grave ou desidratação importante seguem protocolos próprios/internação.
+- Hidratação: Hidratação oral se tolera; SF 0,9% IV se desidratado/vomitando, conforme Na e função renal/cardíaca — Corrigir o desencadeante: infecção, corticoide, omissão de insulina/medicação, IAM, AVC.
+- Correção cautelosa (hospital): Insulina regular SC conforme esquema de correção local, com rechecagem de glicemia em 2–4 h — Evitar queda rápida e hipoglicemia; não 'zerar' glicemia no PS em paciente que terá alta.
+- Ajuste para casa (DM2): Revisar adesão e intensificar esquema oral/insulina basal conforme HbA1c, função renal e risco de hipoglicemia — Metformina se TFGe adequada; sulfonilureia/iSGLT2/insulina conforme PCDT — agendar retorno em 7–14 dias.
+• Avaliação: sintomas (poliúria, sede, perda de peso, visão turva), sinais de infecção, pé diabético, medicações, última HbA1c, função renal, potássio.
+• Internar se: cetose/acidose, osmolaridade alta, desidratação grave, alteração de consciência, infecção grave, glicemia persistentemente >400–500 mg/dL com sintomas ou sem suporte domiciliar.
+• Alta só com glicemia em queda, hidratado, sem cetose, orientado, com medicação/insulina e retorno marcado.
+• Educar: automonitorização se usa insulina/sulfonilureia, sinais de hipoglicemia e regra dos 15, dias de doença (não suspender insulina basal).
+Orientacoes: • Tomar medicação/insulina nos horários, monitorar glicemia conforme orientado, hidratar-se. • Retornar se vômitos, dor abdominal, respiração rápida, sonolência, febre, ferida no pé ou glicemia persistentemente alta com mal-estar. • Trazer caderneta de glicemias e todas as medicações no retorno em 7–14 dias.
+Ref: ADA, Standards of Care — hyperglycemia in hospital e DKA/HHS; SBD, Diretriz; MS, PCDT DM2
+
+## Kit DM2 na APS — Início e Ajuste de Tratamento (Para Casa) [CID E11.9] (Ambulatório / Alta)
+- Base para todos: Estilo de vida: alimentação, atividade física ≥150 min/semana, cessar tabagismo, peso — Meta HbA1c <7% para maioria dos adultos (individualizar em idoso/frágil).
+- 1ª linha: Metformina 500 mg VO 1x/dia com alimento, titular até 500–850 mg 2–3x/dia (máx. usual 2.000–2.550 mg/dia) — Ajustar por TFGe: reduzir se 30–45, suspender se <30 ou doença aguda com risco de acidose lática; dosar B12 periodicamente.
+- Se HbA1c acima da meta em 3 meses: Associar sulfonilureia (gliclazida 30–60 mg VO 1x/dia) OU iSGLT2 (dapagliflozina 10 mg VO 1x/dia) conforme perfil — iSGLT2 preferido se doença cardiovascular/renal; sulfonilureia exige cuidado com hipoglicemia (idoso, refeição irregular).
+- Insulinização quando indicada: Insulina NPH 10 UI ou 0,1–0,2 UI/kg SC à noite, titular por glicemia de jejum — Indicar se sintomas catabólicos, HbA1c muito alta (≥9–10%) ou falha de orais; ensinar técnica e hipoglicemia.
+- Proteção cardiorrenal: Estatina, IECA/BRA se HAS/albuminúria, AAS só em prevenção secundária — Rastrear retinopatia, nefropatia (creatinina/TFGe + albuminúria), pé diabético e neuropatia anualmente.
+• Confirmar diagnóstico (glicemia jejum ≥126, HbA1c ≥6,5%, TOTG ou glicemia aleatória ≥200 com sintomas — repetir se assintomático).
+• Exames basais: HbA1c, glicemia, perfil lipídico, creatinina/TFGe, relação albumina/creatinina urinária, TSH se indicado, ECG conforme risco.
+• Vacinas: influenza anual, pneumocócica, hepatite B, COVID e dT conforme calendário.
+• Encaminhar: endócrino (controle difícil), oftalmo, nefro, nutrição, educação em diabetes; gestante com DM segue pré-natal de alto risco.
+Orientacoes: • Tomar metformina com alimento; se diarreia persistente, avisar (existe forma XR). • Sinais de hipoglicemia (suor frio, tremor, confusão): 15 g de carboidrato rápido e rechecar em 15 min. • Cuidar dos pés diariamente, não andar descalço, procurar atendimento se ferida. • Retorno com HbA1c em 3 meses até atingir meta, depois 6/6 meses.
+Ref: MS, PCDT Diabetes Mellitus Tipo 2; SBD, Diretriz; ADA, Standards of Care
+
+## Kit HAS Crônica na APS — Início e Ajuste (Para Casa) [CID I10] (Ambulatório / Alta)
+- Medida correta e risco: PA com técnica correta em 2 ocasiões / MAPA ou MRPA se dúvida; estratificar risco cardiovascular — Meta geral <130/80 mmHg se tolerado (individualizar idoso/frágil/diabético/DRC).
+- 1ª linha (escolher classe): Losartana 50 mg VO 1x/dia OU enalapril 10 mg VO 12/12h OU anlodipino 5 mg VO 1x/dia OU hidroclorotiazida/clortalidona — BRA/IECA preferidos se DM com albuminúria/DRC; tiazídico/bloqueador de cálcio muito eficazes em idoso e população negra.
+- Combinação (maioria precisa): Associar 2 classes em doses baixas (ex.: losartana 50 mg + anlodipino 5 mg, ou losartana + HCTZ 25 mg) 1x/dia — Preferir comprimido único combinado para adesão quando disponível.
+- Se PA não controlada com 3 drogas: Adicionar espironolactona 25 mg VO 1x/dia (HAS resistente) e investigar adesão/causas secundárias — Monitorar K e creatinina 1–2 semanas após IECA/BRA/diurético/espironolactona.
+• Exames basais: creatinina/TFGe, K, glicemia/HbA1c, perfil lipídico, urina/albuminúria, ECG; fundo de olho conforme risco.
+• Estilo de vida: reduzir sal (<5 g/dia), peso, atividade física, álcool, tabagismo, apneia do sono.
+• Evitar AINE crônico, descongestionante e corticoide sem necessidade (elevam PA).
+• Gestante: NÃO usar IECA/BRA — metildopa, nifedipina de liberação prolongada ou hidralazina conforme protocolo GO. Crise hipertensiva segue protocolo próprio.
+Orientacoes: • Tomar todo dia no mesmo horário, mesmo com PA normal; não suspender por conta própria. • Medir PA em casa sentado, após 5 min de repouso, e anotar. • Retornar se PA repetidamente ≥180/110, dor no peito, falta de ar, fraqueza ou fala enrolada (emergência).
+Ref: SBC/SBH/SBN, Diretriz Brasileira de Hipertensão Arterial; MS, PCDT HAS; ESC, Hypertension Guidelines
+
+## Kit Ansiedade — TAG, Crise de Pânico e Ansiedade Aguda [CID F41.1] (Ambulatório / Alta)
+- Crise aguda no PS (descartar orgânico): Acolhimento, respiração lenta, ambiente calmo; se necessário hidroxizina 25 mg VO ou clonazepam 0,5 mg VO dose única — Descartar IAM, TEP, tireotoxicose, hipoglicemia, abstinência e substâncias antes de rotular pânico.
+- Tratamento de base TAG/pânico: Sertralina 25–50 mg VO 1x/dia, titular até 50–200 mg/dia conforme resposta em 4–6 semanas — ISRS é 1ª linha; avisar náusea inicial e piora transitória da ansiedade na 1ª semana.
+- Alternativa / adjuvante: Buspirona 5 mg VO 2–3x/dia (titular) para TAG; psicoterapia (TCC) sempre que possível — Buspirona não serve para crise aguda nem dependência de benzo.
+- Benzo só curto prazo e selecionado: Clonazepam 0,5 mg VO 12/12h por poucos dias, com plano de retirada — Evitar em idoso, apneia do sono, uso de álcool/opioide e histórico de dependência; nunca como tratamento único crônico.
+• Avaliação: padrão dos sintomas, gatilhos, sono, cafeína/álcool/cannabis/estimulantes, medicações, tireoide, risco suicida, depressão associada (PHQ-2/9, GAD-7).
+• Exames dirigidos: TSH, glicemia, ECG se dor torácica/palpitação ou antes de medicação que prolonga QT.
+• Psicoeducação: ansiedade é tratável, ISRS demora 4–6 semanas, não suspender abruptamente.
+• Encaminhar psicologia/psiquiatria se grave, refratário, comorbidade ou risco.
+Orientacoes: • Higiene do sono, exercício regular, reduzir cafeína e álcool, técnicas de respiração. • Tomar ISRS todo dia; efeito completo em 4–6 semanas. • Retornar antes se piora importante, insônia total, pensamentos de se machucar ou efeito adverso intolerável.
+Ref: MS, Cadernos de Atenção Básica — saúde mental; APA/NICE, anxiety disorders (TAG e pânico); CANMAT
+
+## Kit Depressão na APS — Início de Tratamento e Segurança [CID F32.9] (Ambulatório / Alta)
+- 1ª linha: Sertralina 50 mg VO 1x/dia (iniciar 25 mg se muito ansioso/idoso), titular até 200 mg/dia — Alternativas: escitalopram 10 mg/dia, fluoxetina 20 mg/dia — escolher por interações, gestação, peso e função sexual.
+- Se insônia/apetite baixo predominam: Mirtazapina 15 mg VO à noite (titular 15–45 mg) ou trazodona 50 mg VO à noite como adjuvante — Sedação e ganho de peso com mirtazapina; cuidado em idoso (queda).
+- Dor crônica / tabagismo associados: Duloxetina 30–60 mg VO 1x/dia (dor) ou bupropiona 150 mg VO 1x/dia (tabagismo, sem convulsão/transtorno alimentar) — Evitar bupropiona em epilepsia e bulimia/anorexia.
+- Segurança (sempre): Plano de segurança, rede de apoio, retorno em 1–2 semanas no início — Perguntar diretamente sobre ideação suicida, plano, meios e fatores protetores.
+• Diagnóstico: ≥2 semanas de humor deprimido/anedonia + sintomas associados e prejuízo funcional; PHQ-9 para gravidade e seguimento.
+• Descartar hipotireoidismo, anemia, B12, substâncias, luto, transtorno bipolar (perguntar mania/hipomania antes de antidepressivo).
+• Psicoterapia, atividade física, sono e ativação comportamental fazem parte do tratamento, não são 'extras'.
+• Risco suicida alto, psicose, catatonia ou recusa alimentar grave: emergência psiquiátrica/internação. Manter 6–12 meses após remissão do 1º episódio.
+Orientacoes: • Antidepressivo demora 4–6 semanas para efeito completo; não suspender de repente. • Retorno em 1–2 semanas, depois mensal até estabilizar. • Procurar ajuda imediata (CAPS, UPA, CVV 188) se pensamentos de se machucar se intensificarem.
+Ref: MS, Cadernos de Atenção Básica — saúde mental; CANMAT, depression; NICE NG222 (depression in adults)
+
+## Kit Dermatites — Atópica, de Contato e Seborreica [CID L30.9] (Ambulatório / Alta)
+- Base: hidratação e barreira: Emoliente sem perfume (ureia 10% ou vaselina/creme hidratante) 2–3x/dia, logo após banho morno curto — Evitar sabonete agressivo, água quente, lã e fragrância no local.
+- Crise inflamatória — corpo: Betametasona creme 0,1% ou mometasona creme 0,1% camada fina 1–2x/dia por 7–14 dias — Não usar corticoide potente prolongado em face, dobras e genitais.
+- Face/dobras/criança: Hidrocortisona creme 1% 1–2x/dia por até 7 dias — Reavaliar se não melhorar — pensar micose, escabiose ou contato persistente.
+- Seborreica (couro cabeludo/face): Cetoconazol shampoo 2% 2–3x/semana (deixar 3–5 min) + hidrocortisona curta se inflamação — Manutenção semanal após controle.
+- Prurido intenso / infecção secundária: Loratadina 10 mg VO 1x/dia se prurido; cefalexina 500 mg VO 6/6h por 7 dias se impetiginização — Crosta melicérica, dor e pus sugerem infecção bacteriana associada.
+• História: atopia, produtos novos, medicamentos, ocupação, distribuição das lesões, contatos com prurido (escabiose), febre.
+• Dermatite de contato: remover o agente é o tratamento; teste de contato se recorrente/ocupacional.
+• Encaminhar dermato se extenso, refratário, dúvida diagnóstica ou necessidade de fototerapia/imunossupressor.
+• Gestante: emoliente e hidrocortisona tópica são preferidos; evitar corticoide potente extenso/prolongado.
+Orientacoes: • Hidratar todo dia mesmo sem crise, banho morno e curto, roupas de algodão. • Corticoide tópico só pelo tempo orientado, camada fina. • Retornar se pus, dor crescente, febre, bolhas ou piora apesar de 7 dias.
+Ref: SBD, Sociedade Brasileira de Dermatologia — dermatite atópica/seborreica; AAD, atopic dermatitis guidelines
+
+## Kit Conjuntivite Aguda — Viral, Bacteriana e Alérgica [CID H10.9] (Ambulatório / Alta)
+- Viral (mais comum) / alívio: Lágrima artificial (hipromelose) 1 gota 4–6x/dia + compressa fria — Sem antibiótico; higiene rigorosa, não compartilhar toalha/maquiagem.
+- Bacteriana provável: Tobramicina colírio 0,3% 1 gota 4/4h por 5–7 dias (ou ciprofloxacino colírio se lente de contato) — Secreção purulenta, pálpebras coladas ao acordar; suspender lente até resolução completa.
+- Alérgica: Loratadina 10 mg VO 1x/dia + lágrima artificial; evitar coçar — Prurido intenso bilateral, rinite associada; corticoide ocular só com oftalmo.
+- Não usar: NÃO prescrever colírio com corticoide sem avaliação oftalmológica — Risco de herpes ocular, glaucoma e piora de infecção.
+• Bandeiras vermelhas: dor ocular importante, fotofobia, baixa de visão, pupila irregular, opacidade corneana, trauma, corpo estranho, usuário de lente com dor, recém-nascido com secreção → oftalmologia urgente.
+• Medir acuidade visual e examinar com fluoresceína se dor/lente/trauma.
+• Conjuntivite neonatal e gonocócica/clamídia: emergência e tratamento sistêmico específico.
+• Afastamento escolar/trabalho conforme secreção e norma local (viral é muito contagiosa).
+Orientacoes: • Lavar as mãos, não coçar, trocar fronha/toalha, descartar maquiagem contaminada. • Suspender lente de contato até o olho normalizar e trocar o estojo. • Retornar se dor, sensibilidade à luz, visão embaçada ou piora em 48 h.
+Ref: AAO, Conjunctivitis Preferred Practice Pattern; MS, Cadernos de Atenção Básica — saúde ocular
+
+## Kit Escabiose e Pediculose [CID B86] (Ambulatório / Alta)
+- Escabiose — tópico 1ª linha: Permetrina creme 5% aplicar no corpo todo (pescoço para baixo; criança incluir couro cabeludo) à noite, lavar após 8–14 h; repetir em 7 dias — Tratar TODOS os contatos próximos ao mesmo tempo, mesmo sem sintomas.
+- Escabiose — oral alternativo: Ivermectina 200 mcg/kg VO dose única, repetir em 7–14 dias — Útil em surto, extenso ou falha tópica; evitar em gestante e criança <15 kg sem avaliação especializada.
+- Prurido pós-tratamento: Loratadina 10 mg VO 1x/dia + emoliente; hidrocortisona creme curta se eczema — Coceira pode persistir 2–4 semanas após matar o ácaro — não significa falha imediata.
+- Pediculose (piolho): Permetrina loção 1% no couro cabeludo conforme bula + pente fino diário por 7–10 dias; repetir em 7–9 dias — Examinar contatos; lavar roupa de cama/escovas em água quente.
+• Diagnóstico clínico: prurido noturno intenso, lesões em interdígitos, punhos, cintura, genitais; contatos coçando.
+• Lavar roupas, lençóis e toalhas usados nos últimos 3 dias em água quente e secar ao sol/calor; itens não laváveis em saco fechado por 72 h.
+• Infecção secundária (impetigo): tratar com cefalexina se indicado.
+• Escabiose crostosa/imunossuprimido: manejo especializado e isolamento.
+Orientacoes: • Aplicar o creme em todo o corpo e repetir em 7 dias; tratar a família toda no mesmo dia. • Lavar roupas de cama e toalhas em água quente. • Retornar se pus, dor, febre ou lesões novas após 2 semanas do tratamento correto.
+Ref: SBD, escabiose; CDC, scabies/pediculosis guidelines; MS, doenças dermatológicas na APS
+
+## Kit Herpes-Zóster — Antiviral Precoce e Dor [CID B02.9] (Ambulatório / Alta)
+- Antiviral (iniciar ≤72 h; depois se olho/imunossuprimido): Valaciclovir 1 g VO 8/8h por 7 dias OU aciclovir 800 mg VO 5x/dia por 7 dias — Ajustar por função renal; hidratar. Benefício maior quanto mais precoce.
+- Analgesia: Paracetamol 750 mg VO 6/6h e/ou ibuprofeno 400 mg VO 8/8h (não gestante); tramadol curto se dor intensa — Dor neuropática persistente: amitriptilina ou gabapentina/pregabalina com titulação.
+- Lesão cutânea: Manter limpa e coberta, compressa; aciclovir creme NÃO substitui antiviral oral no zóster — Evitar contato com gestante, recém-nascido e imunossuprimido até crostas.
+- Oftálmico / disseminado: Aciclovir IV e internação se acometimento ocular, disseminado ou imunossupressão grave — Sinal de Hutchinson (ponta do nariz) e dor ocular: oftalmo urgente.
+• Diagnóstico clínico: vesículas agrupadas em dermátomo, dor/ardor precedendo lesões.
+• Avaliar imunossupressão, idade, acometimento de face/olho/orelha (Ramsay Hunt: paralisia facial + vesículas no ouvido → ORL/neuro).
+• Corticoide não é rotina; só em situações selecionadas com antiviral e avaliação especializada.
+• Vacina recombinante contra zóster após episódio, conforme idade/calendário (SBIm/MS).
+Orientacoes: • Não estourar as bolhas, manter cobertas, lavar as mãos. • Evitar contato próximo com gestante, bebê e pessoa com imunidade baixa até formar crosta. • Retornar se lesão no olho/ponta do nariz, fraqueza na face, dor insuportável ou piora após 7 dias.
+Ref: IDSA/CDC, herpes zoster; SBD/SBIm, vacina herpes-zóster; bula ANVISA valaciclovir/aciclovir
+
+## Kit DRGE e Dispepsia — Sem Sinais de Alarme [CID K21.9] (Ambulatório / Alta)
+- 1ª linha: Omeprazol 20 mg VO 1x/dia em jejum por 4–8 semanas (ou pantoprazol 40 mg VO 1x/dia) — Tomar 30–60 min antes do café da manhã; reavaliar e tentar menor dose/manutenção sob demanda.
+- Sintomático / resgate: Hidróxido de alumínio + magnésio 10 mL VO após refeições e ao deitar se azia — Antiácido alivia, não cicatriza; espaçar de outros medicamentos.
+- Se H. pylori positivo: Esquema de erradicação conforme consenso brasileiro (IBP + claritromicina + amoxicilina por 14 dias, se sem resistência prévia) — Testar e tratar em dispepsia, úlcera, linfoma MALT e outras indicações; confirmar erradicação quando indicado.
+• Sinais de alarme: disfagia progressiva, perda de peso, vômitos persistentes, hematêmese/melena, anemia, massa, idade >60 com início recente → endoscopia.
+• Medidas: perda de peso, elevar cabeceira, não deitar 2–3 h após comer, reduzir álcool, tabaco, refeições gordurosas/tardias; revisar AINE, AAS, bifosfonato.
+• Dor torácica: descartar causa cardíaca antes de atribuir a refluxo.
+• IBP longo prazo: revisar indicação periodicamente (Mg, B12, osso, interações). Gestante: medidas + antiácido/alginato; omeprazol quando indicado.
+Orientacoes: • Comer porções menores, não deitar logo após comer, elevar a cabeceira da cama. • Tomar o IBP em jejum, antes do café. • Retornar se dificuldade para engolir, vômito com sangue, fezes pretas, perda de peso ou dor no peito.
+Ref: FBG, consenso DRGE/H. pylori; ACG, GERD guideline; MS, Cadernos de Atenção Básica
+
+## Kit Constipação Intestinal — Adulto [CID K59.0] (Ambulatório / Alta)
+- Base: Fibra alimentar + hidratação + atividade física; psyllium 1 sachê VO 1–2x/dia com água — Responder ao reflexo evacuatório, rotina pós-refeição, apoio para os pés.
+- Laxante osmótico 1ª linha: Polietilenoglicol (PEG/macrogol) 17 g VO 1x/dia dissolvido em água, ajustar conforme resposta — Seguro para uso prolongado; alternativa lactulose 15 mL VO 1–2x/dia.
+- Resgate: Bisacodil 5–10 mg VO à noite por poucos dias se sem evacuar e desconforto — Evitar uso diário crônico sem investigação; supositório/enema se impactação retal.
+- Opioide associado: Manter laxante osmótico enquanto usar opioide; reduzir opioide quando possível — Constipação por opioide não melhora só com fibra.
+• Sinais de alarme: sangue nas fezes, perda de peso, anemia, mudança recente do hábito em >50 anos, vômitos, dor/distensão importante, massa → investigar (colonoscopia conforme idade/risco).
+• Revisar causas: hipotireoidismo, hipercalcemia, DM, Parkinson, medicações (opioide, anticolinérgico, ferro, bloqueador de cálcio).
+• Toque retal se impactação, sangramento ou suspeita de massa; Rx abdome só se obstrução/impactação duvidosa.
+• Gestante: fibra, hidratação, PEG/lactulose preferidos; evitar óleo mineral e estimulante crônico sem orientação.
+Orientacoes: • Água, fibra e caminhada todos os dias; não segurar a vontade de evacuar. • PEG pode ser ajustado para fezes macias sem diarreia. • Retornar se sangue, dor forte, vômitos, barriga muito inchada ou >7 dias sem evacuar apesar do laxante.
+Ref: AGA/ACG, chronic idiopathic constipation; MS, Cadernos de Atenção Básica; FEBRASGO (gestação)
+
+## Kit Febre na Criança — Avaliação por Idade e Sinais de Alerta [CID R50.9] (Emergência + Alta)
+- Antitérmico por peso: Paracetamol 15 mg/kg/dose VO 6/6h OU ibuprofeno 10 mg/kg/dose VO 8/8h (≥6 meses), se desconforto — Objetivo é conforto, não 'normalizar' a temperatura; NÃO usar AAS (Reye) nem alternar antitérmicos de rotina.
+- Hidratação e observação: Líquidos conforme aceitação, manter amamentação, roupas leves — Não usar banho frio/álcool; antitérmico não previne convulsão febril.
+- <3 meses ou aspecto toxemiado: Avaliação hospitalar imediata, exames e ATB empírico conforme protocolo neonatal/pediátrico local — Febre ≥38 °C em <28 dias é emergência; 29–90 dias exige estratificação e observação de perto.
+• Avaliar estado geral (alerta, choro, perfusão, respiração, hidratação), foco (ouvido, garganta, pulmão, urina, pele, meningismo), vacinas, contatos e idade — idade muda tudo.
+• Sinais de alerta: sonolência/irritabilidade importante, gemência, tiragem, cianose, petéquias/púrpura, fontanela abaulada, convulsão, vômitos persistentes, pouca urina, febre >5 dias (Kawasaki).
+• Exames dirigidos: urina/urocultura em lactente sem foco, hemograma/PCR conforme idade e aspecto, Rx tórax se sinais respiratórios, punção lombar se meningismo/<3 meses conforme protocolo.
+• Convulsão febril simples: proteger, lateralizar, cronometrar, não colocar objeto na boca; antitérmico não previne recorrência.
+Orientacoes: • Oferecer líquidos e antitérmico se a criança estiver incomodada, na dose pelo peso. • Retornar imediatamente se sonolência, dificuldade para respirar, manchas roxas, convulsão, vômitos repetidos, pouca urina ou febre em bebê <3 meses. • Reavaliar em 24–48 h se febre persistir sem foco claro.
+Ref: SBP, febre aguda e manejo do lactente febril; AAP, febrile infant 8–60 days; NICE NG143 (fever in under 5s)
+
+## Kit Bronquiolite Viral Aguda — Lactente [CID J21.9] (Emergência / Observação)
+- Suporte (pilar): Oxigênio se SpO2 baixa conforme meta local, aspiração nasal suave com soro, hidratação/amamentação fracionada — Monitorar FR, tiragem, apneia (principalmente <2 meses e prematuro) e aceitação alimentar.
+- Não usar de rotina: Sem antibiótico, corticoide, salbutamol ou adrenalina inalatória de rotina — Bronquiolite é viral (VSR predominante); broncodilatador só em prova selecionada com reavaliação objetiva.
+- Hidratação se não mama: Sonda nasogástrica ou hidratação IV se ingestão insuficiente/desidratação — Evitar excesso de líquido (SIADH); balanço e eletrólitos se grave.
+- Suporte avançado: CPAP/alto fluxo e UTI pediátrica se hipoxemia refratária, apneia ou fadiga — Escalonar cedo em lactente pequeno, cardiopata, pneumopata ou imunossuprimido.
+• Diagnóstico clínico: lactente (geralmente <2 anos, pico <6 meses) com coriza, tosse, sibilos/crepitações, taquipneia e tiragem após IVAS; Rx e labs não são rotina.
+• Internar se hipoxemia, tiragem importante, apneia, desidratação/recusa alimentar, idade <6–8 semanas, prematuridade ou comorbidade.
+• Diferencial: pneumonia bacteriana, asma (criança maior/recorrente), corpo estranho, cardiopatia.
+• Isolamento de contato/gotículas e higiene das mãos; palivizumabe/nirsevimabe são prevenção em grupos elegíveis, não tratamento.
+Orientacoes: • Lavagem nasal com soro antes de mamar, mamadas menores e mais frequentes, ambiente sem fumaça. • Retornar se respiração rápida/com esforço, lábios roxos, pausa na respiração, não mamar, pouca urina ou sonolência. • Tosse pode durar 2–3 semanas mesmo melhorando.
+Ref: SBP, bronquiolite viral aguda; AAP, Bronchiolitis guideline (2014, reafirmada); MS, manejo de infecções respiratórias na criança
+
+## Kit Diarreia Aguda na Criança — TRO e Zinco [CID A09] (Emergência + Alta)
+- TRO (pilar): Sais de reidratação oral após cada evacuação/vômito: <2 anos 50–100 mL, 2–10 anos 100–200 mL, >10 anos conforme sede — Plano A (casa), B (observação com TRO) ou C (IV) conforme desidratação — MS/OMS.
+- Zinco: Zinco elementar 10 mg/dia VO (<6 meses) ou 20 mg/dia VO (≥6 meses) por 10–14 dias — Reduz duração/gravidade; manter alimentação e amamentação.
+- Desidratação grave: Expansão IV com Ringer/SF conforme plano C e peso, com reavaliação frequente — Choque, letargia, pulso fraco ou incapacidade de beber = emergência.
+- Não usar de rotina: Sem antidiarreico, sem ATB em diarreia aquosa viral, sem antiemético de rotina — Ondansetrona pode facilitar TRO em vômitos selecionados no PS; ATB só disenteria/cólera/grave conforme protocolo.
+• Avaliar desidratação (sede, olhos, lágrima, boca, turgor, diurese, consciência), sangue nas fezes, febre, vômitos, estado nutricional e vacinas (rotavírus).
+• Pesar a criança e registrar; eletrólitos/renal se grave, desnutrido ou IV.
+• Disenteria febril, imunossupressão ou suspeita de cólera/surto: coletar exame e ATB conforme protocolo local/MS.
+• Orientar preparo correto do SRO (água tratada, não adoçar, usar em 24 h).
+Orientacoes: • Soro oral após cada evacuação, manter comida e peito, oferecer líquidos extras. • Retornar se sangue nas fezes, vômitos repetidos, muita sede/boca seca, pouca urina, sonolência ou piora em 2 dias. • Lavar mãos, água tratada e higiene dos alimentos.
+Ref: MS, Manejo da diarreia aguda na criança (planos A, B e C); OMS/UNICEF, diarreia e zinco; SBP, diarreia aguda
+
+## Kit Asma — Manutenção e Plano de Ação (Para Casa) [CID J45.9] (Ambulatório / Alta)
+- Controle 1ª linha (adulto/adolescente): Corticoide inalatório + formoterol sob demanda ou manutenção conforme degrau GINA (ex.: budesonida+formoterol 200/6 mcg) — Evitar SABA isolado como único tratamento; técnica inalatória e adesão em toda consulta.
+- Resgate: Salbutamol spray 100 mcg, 2 jatos com espaçador se sintomas (ou CI-formoterol se esse for o esquema prescrito) — Uso crescente de resgate = asma não controlada, reavaliar.
+- Rinite associada: Mometasona nasal 50 mcg, 2 jatos/narina 1x/dia se rinite alérgica — Tratar via aérea superior melhora controle da asma.
+- Degraus seguintes: Associar LABA ao CI, tiotrópio ou biológico conforme gravidade e especialista — Nunca LABA sem corticoide inalatório na asma.
+• Avaliar controle (sintomas diurnos/noturnos, resgate, limitação, exacerbações), técnica, adesão, gatilhos, tabagismo/vaping, comorbidades e espirometria.
+• Plano de ação escrito: manutenção diária, o que fazer na piora, quando iniciar corticoide oral prescrito e quando procurar emergência.
+• Vacina influenza anual e pneumocócica conforme indicação; gestante: manter CI (asma não controlada é pior para o feto).
+• Crise aguda segue protocolo de crise asmática; alta com CI iniciado/ajustado e retorno em 2–7 dias.
+Orientacoes: • Usar o inalador de controle todo dia mesmo sem sintomas, com espaçador e enxaguar a boca depois. • Levar o resgate sempre junto; se precisar cada vez mais, procurar atendimento. • Retornar se acordar à noite com falta de ar, resgate não aliviar ou lábios roxos.
+Ref: GINA, Global Strategy for Asthma Management and Prevention; SBPT, diretrizes de asma
+
 ----- GINECOLOGIA E OBSTETRICIA -----
 
 ## Pré-Eclâmpsia Grave e Eclâmpsia (MgSO4 + Anti-HAS) [CID O14.1] (Sala Vermelha Obstétrica / UTI)
@@ -549,6 +829,55 @@ Ref: CDC STI Guidelines (2021); MS PCDT-IST (2022); FEBRASGO, DIP
 • Amamentação sob livre demanda; orientar pega e sinais de mastite.
 Orientacoes: • Urgência se sangramento aumentado, febre ≥38°C, lóquios fétidos, dor perineal intensa ou cefaleia/escotomas.
 Ref: MS, Caderneta da Gestante/puerpério; FEBRASGO, puerpério; ACOG, analgesia pós-parto
+
+## Kit Pré-Natal de Baixo Risco — Rotina, Exames e Suplementação [CID Z34.9] (Pré-Natal / Ambulatório)
+- Suplementação: Ácido fólico 0,4 mg VO 1x/dia (ideal desde antes da concepção até 12 semanas; 5 mg se alto risco para defeito de tubo neural) — Manter conforme protocolo local; sulfato ferroso 40 mg de ferro elementar VO 1x/dia a partir de 20 semanas (ou antes se anemia).
+- Profilaxia pré-eclâmpsia (alto risco): AAS 100 mg VO à noite da 12ª à 36ª semana + carbonato de cálcio conforme protocolo (ver protocolo específico) — Não usar IECA/BRA, estatina, varfarina; revisar todas as medicações na 1ª consulta.
+- Vacinas: dTpa a partir de 20 semanas, influenza, hepatite B e COVID conforme calendário da gestante — Evitar vacinas de vírus vivo (tríplice viral, febre amarela salvo risco epidemiológico avaliado).
+- Sintomáticos seguros: Paracetamol 500–750 mg VO 6/6h se dor/febre (máx. 3 g/dia) — Náusea: medidas dietéticas, piridoxina/doxilamina ou dimenidrinato+piridoxina conforme escada da hiperêmese.
+• Consultas: mínimo 6 (ideal mensal até 28 sem, quinzenal 28–36, semanal após 36), PA, peso, altura uterina, BCF, movimentos fetais, edema, queixas e sinais de alerta em toda visita.
+• Exames 1º trimestre: tipagem/Rh e Coombs indireto se Rh negativo, hemograma, glicemia jejum, VDRL/sífilis, anti-HIV, HBsAg, anti-HCV, toxoplasmose IgG/IgM, urina e urocultura, USG obstétrica (datação/translucência 11–14 sem conforme disponibilidade).
+• 2º/3º trimestre: TOTG 75 g entre 24–28 sem, repetir sífilis/HIV/hepatites conforme risco, hemograma, urocultura, USG morfológica 20–24 sem, cultura GBS 35–37 sem.
+• Rastrear: pré-eclâmpsia, DMG, anemia, ITU/bacteriúria assintomática (tratar na gestante), sífilis (tratar parceiro), depressão/violência, tabagismo/álcool.
+• Encaminhar alto risco se HAS, DM, doença renal/cardíaca, gemelar, restrição de crescimento, sangramento, trabalho de parto prematuro ou qualquer sinal de alerta.
+Orientacoes: • Cartão da gestante sempre junto; anotar movimentos do bebê após 28 semanas. • Procurar emergência se sangramento, perda de líquido, dor de cabeça forte com visão embaçada, inchaço súbito, dor abdominal intensa, febre ou bebê mexendo muito menos. • Não tomar remédio, chá ou suplemento sem perguntar; evitar álcool e cigarro.
+Ref: MS, Manual de Gestação de Alto Risco e Caderno de Atenção Básica — pré-natal de baixo risco; FEBRASGO, assistência pré-natal
+
+## Kit Puerpério — Consulta, Amamentação e Complicações [CID Z39.2] (Ambulatório / Alta)
+- Analgesia compatível com amamentação: Paracetamol 750 mg VO 6/6h e/ou ibuprofeno 400 mg VO 8/8h após refeição, pelo menor tempo — Evitar codeína/tramadol na amamentação; sem dipirona oral de rotina se alternativa serve (bula ANVISA: evitar e 48 h após).
+- Contracepção pós-parto: Desogestrel 75 mcg VO 1x/dia contínuo OU medroxiprogesterona 150 mg IM trimestral OU DIU/implante conforme desejo — Método só de progestagênio e DIU são compatíveis com amamentação; combinado com estrogênio aguardar ≥6 semanas (trombose/leite).
+- Suplementação / vacinas: Manter ferro se anemia/perda sanguínea; atualizar vacinas (dTpa se não fez, influenza, tríplice viral pós-parto se não imune) — Tríplice viral pode ser feita no puerpério mesmo amamentando.
+- Endometrite suspeita: Febre ≥38 °C após 24 h, dor uterina, lóquios fétidos: internação + ATB IV (clindamicina + gentamicina conforme protocolo local) — Descartar retenção de restos, infecção de ferida, mastite, ITU e trombose no diferencial da febre puerperal.
+• Consulta em 7–10 dias e revisão completa até 42 dias: PA, temperatura, lóquios, involução uterina, períneo/cesárea, mamas e amamentação, humor (blues x depressão pós-parto), contracepção, retorno à atividade sexual.
+• Amamentação: pega correta, livre demanda, esvaziar mama, tratar fissura com técnica e leite materno; ingurgitamento com ordenha e frio local entre mamadas.
+• Sinais de alerta: sangramento abundante/coágulos, febre, dor abdominal/perineal crescente, secreção fétida, cefaleia/visual (pré-eclâmpsia tardia), dor torácica/dispneia, dor/edema em panturrilha, tristeza intensa/ideação suicida.
+• Tromboprofilaxia conforme risco (cesárea, obesidade, imobilidade, trombofilia) — enoxaparina quando indicada.
+Orientacoes: • Lóquios diminuem e clareiam em 2–4 semanas; absorvente externo, higiene com água, sem ducha vaginal. • Amamentar em livre demanda; procurar banco de leite/UBS se dor, fissura ou bebê não ganhando peso. • Retornar imediatamente se sangramento forte, febre, dor de cabeça forte, falta de ar ou tristeza que não passa.
+Ref: MS, Manual de Gestação de Alto Risco e atenção ao puerpério; FEBRASGO, puerpério e amamentação; OMS, postnatal care
+
+## Kit Candidíase Vulvovaginal [CID B37.3] (Ambulatório / Alta)
+- Não gestante — 1ª linha: Fluconazol 150 mg VO dose única — Alternativa tópica se preferência, interação ou recorrência com espécie não albicans.
+- Gestante / tópico: Miconazol creme vaginal 2% 1 aplicador à noite por 7 dias (ou clotrimazol/nistatina conforme disponibilidade) — NÃO usar fluconazol oral na gestação.
+- Recorrente (≥3 episódios/ano): Fluconazol 150 mg VO a cada 72 h por 3 doses, depois manutenção semanal por 6 meses com acompanhamento — Investigar DM, imunossupressão, ATB/corticoide, espécie (cultura) e adesão.
+- Prurido/vulvite importante: Hidrocortisona creme 1% externa por poucos dias + medidas locais — Evitar corticoide intravaginal e produtos perfumados/ducha.
+• Quadro típico: prurido intenso, corrimento branco grumoso sem odor, eritema/edema vulvar, disúria externa; pH vaginal normal (<4,5) ajuda a diferenciar de vaginose/tricomoníase.
+• Exame especular e, se dúvida/recorrência, microscopia/cultura; testar DM se recorrente.
+• Parceiro só tratar se sintomático (balanite). Candidíase não é IST clássica.
+• Diferencial: vaginose bacteriana (odor, pH alto), tricomoníase (corrimento amarelo-esverdeado, colo em morango), dermatite/liquen, herpes.
+Orientacoes: • Roupa íntima de algodão, evitar ducha vaginal e produtos perfumados, secar bem a região. • Completar os 7 dias do creme mesmo melhorando (gestante). • Retornar se dor pélvica, febre, feridas, corrimento com odor forte ou recorrência frequente.
+Ref: FEBRASGO, vulvovaginites; CDC, STI Treatment Guidelines — vulvovaginal candidiasis; MS, PCDT IST
+
+## Kit Mastite Puerperal e Abscesso Mamário [CID O91.2] (Ambulatório / Alta)
+- Base: esvaziar a mama: Manter amamentação/ordenha frequente, inclusive da mama afetada; compressa fria após mamada para dor/edema — Interromper amamentação piora estase; corrigir pega e fissura.
+- Analgesia/antitérmico: Paracetamol 750 mg VO 6/6h e/ou ibuprofeno 400 mg VO 8/8h após refeição — Compatíveis com amamentação.
+- Antibiótico (mastite bacteriana): Cefalexina 500 mg VO 6/6h por 10–14 dias — Alternativa: amoxicilina+clavulanato ou clindamicina se alergia/MRSA conforme cultura e gravidade.
+- Abscesso suspeito: Flutuação, massa dolorosa persistente ou sem melhora em 48 h: USG mamária + drenagem (punção guiada/cirurgia) + ATB — Não atrasar drenagem; manter esvaziamento da mama.
+• Diferenciar ingurgitamento (bilateral, sem febre alta), ducto obstruído (nódulo doloroso sem febre), mastite (unilateral, eritema, dor, febre/mal-estar) e abscesso.
+• Cultura do leite se grave, recorrente, hospitalar ou sem resposta em 48 h.
+• Sinais de sepse, imunossupressão ou necrose: internação e ATB IV.
+• Avaliar bebê: ganho de peso, pega, freio lingual se fissura recorrente; encaminhar banco de leite.
+Orientacoes: • Continuar amamentando, começar pela mama afetada se tolerar, ordenhar se bebê não esvaziar. • Completar o antibiótico mesmo melhorando. • Retornar em 48 h se febre/dor não melhorarem, ou antes se inchaço aumentar, pele arroxeada ou mal-estar importante.
+Ref: FEBRASGO/MS, amamentação e mastite; ABM, Academy of Breastfeeding Medicine — mastitis protocol
 
 ================ MEDICACOES (dose principal) ================
 
@@ -1236,6 +1565,1146 @@ Preparo: Longe do ferro e da levotiroxina.
 - Profilaxia pré-eclâmpsia universal: 1.000 mg elementar VO/dia da 12ª semana até o parto.
 Ref: MS NT 251/2024
 
+## Cefuroxima — Cefalosporina 2ª Geração | USO ORAL / INTRAVENOSO | Comp. 250 mg ou 500 mg | Frasco-ampola 750 mg
+Preparo: VO com alimento; IV diluir conforme bula e infundir 30 min
+- Sinusite/otite bacteriana (alternativa): 500 mg VO 12/12h por 5–7 dias (adulto)
+- PAC/infecção hospitalar selecionada: 750 mg–1,5 g IV 8/8h, ajustar por função renal
+ALERTA GESTACAO: pode ser usada na gestação quando indicada (beta-lactâmico).
+Ref: IDSA, diretrizes de doenças infecciosas (idsociety.org); Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Cefadroxila — Cefalosporina 1ª Geração Oral | USO ORAL | Cápsula 500 mg | Suspensão 250 mg/5 mL
+Preparo: Uso oral direto
+- Celulite leve / ITU: 500 mg VO 12/12h por 5–7 dias (adulto)
+- Faringite estreptocócica (alternativa): 500 mg VO 12/12h por 10 dias
+ALERTA GESTACAO: pode ser usada na gestação quando indicada.
+Ref: IDSA, diretrizes de doenças infecciosas (idsociety.org); Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Ampicilina + Sulbactam — Beta-Lactâmico + Inibidor | USO INTRAVENOSO | Frasco-ampola 1,5 g ou 3 g
+Preparo: Diluir e infundir 30 min; ajustar por função renal
+- Infecção intra-abdominal / pele e partes moles: 1,5–3 g IV 6/6h conforme gravidade
+- Pé diabético / mordedura grave: 3 g IV 6/6h associado a cobertura conforme cultura
+ALERTA GESTACAO: pode ser usado na gestação quando indicado.
+Ref: IDSA, diretrizes de doenças infecciosas (idsociety.org); Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Ceftazidima — Cefalosporina Anti-Pseudomonas | USO INTRAVENOSO | Frasco-ampola 1 g
+Preparo: Diluir e infundir 30 min; ajustar por função renal
+- Infecção por Pseudomonas / neutropenia febril: 2 g IV 8/8h (dose grave), ajustar por ClCr
+Ref: IDSA, diretrizes de doenças infecciosas (idsociety.org); Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Ertapenem — Carbapenêmico | USO INTRAVENOSO / INTRAMUSCULAR | Frasco-ampola 1 g
+Preparo: Infundir 30 min; NÃO cobre Pseudomonas/Acinetobacter/Enterococcus
+- Infecção por ESBL sem Pseudomonas: 1 g IV 1x/dia, ajustar por função renal
+Ref: IDSA, diretrizes de doenças infecciosas (idsociety.org); Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Imipenem + Cilastatina — Carbapenêmico | USO INTRAVENOSO | Frasco-ampola 500 mg/500 mg
+Preparo: Infundir 30–60 min; risco de convulsão em dose alta/DRC
+- Infecção grave multirresistente: 500 mg IV 6/6h, ajustar por ClCr e peso
+Ref: IDSA, diretrizes de doenças infecciosas (idsociety.org); Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Amicacina — Aminoglicosídeo | USO INTRAVENOSO / INTRAMUSCULAR | Ampola 500 mg/2 mL
+Preparo: Dose por peso e função renal; monitorar nível, rim e audição
+- Sepse por Gram-negativo (associada): 15 mg/kg IV 1x/dia (dose única diária), ajustar por ClCr e nível sérico
+ALERTA GESTACAO: usar só com indicação clara (ototoxicidade fetal).
+Ref: IDSA, diretrizes de doenças infecciosas (idsociety.org); Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Linezolida — Oxazolidinona Anti-MRSA | USO ORAL / INTRAVENOSO | Comp. 600 mg | Bolsa IV 600 mg/300 mL
+Preparo: VO biodisponibilidade ~100%; monitorar plaquetas e interação serotoninérgica
+- Pneumonia/pele por MRSA: 600 mg VO/IV 12/12h; vigiar hemograma se >14 dias
+Ref: IDSA, diretrizes de doenças infecciosas (idsociety.org); Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Polimixina B — Polipeptídeo Anti-MDR | USO INTRAVENOSO | Frasco-ampola 500.000 UI
+Preparo: Infundir 60–90 min; nefro/neurotoxicidade — uso com infectologia
+- Infecção por Gram-negativo MDR: 25.000–30.000 UI/kg/dia IV dividida 12/12h, conforme protocolo local/infectologia
+Ref: IDSA, diretrizes de doenças infecciosas (idsociety.org); Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Moxifloxacino — Fluoroquinolona Respiratória | USO ORAL / INTRAVENOSO | Comp. 400 mg | Bolsa IV 400 mg/250 mL
+Preparo: QT longo, tendinite e dissecção aórtica: usar quando benefício supera risco
+- PAC grave/alternativa selecionada: 400 mg VO/IV 1x/dia
+ALERTA GESTACAO: evitar na gestação — usar alternativa.
+Ref: IDSA, diretrizes de doenças infecciosas (idsociety.org); Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Norfloxacino — Fluoroquinolona Urinária | USO ORAL | Comprimido 400 mg
+Preparo: Tomar longe de antiácido/ferro/cálcio; hidratar
+- ITU complicada selecionada / profilaxia PBE: 400 mg VO 12/12h (ITU) ou 400 mg VO 1x/dia (profilaxia PBE conforme hepatologia)
+ALERTA GESTACAO: evitar na gestação — usar alternativa.
+Ref: IDSA, diretrizes de doenças infecciosas (idsociety.org); Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Penicilina V (Fenoximetilpenicilina) — Penicilina Oral | USO ORAL | Comprimido 500.000 UI
+Preparo: Tomar 1 h antes ou 2 h após refeição
+- Faringoamigdalite estreptocócica: 500 mg (≈800.000 UI) VO 12/12h por 10 dias (adulto)
+ALERTA GESTACAO: pode ser usada na gestação quando indicada.
+Ref: IDSA, diretrizes de doenças infecciosas (idsociety.org); Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Eritromicina — Macrolídeo | USO ORAL | Comp. 500 mg | Suspensão 250 mg/5 mL
+Preparo: Intolerância GI e QT; muitas interações (CYP3A4)
+- Infecção respiratória/pele (alternativa): 500 mg VO 6/6h
+- Gastroparesia (uso curto, especialista): 250 mg VO 8/8h antes das refeições por curto prazo
+ALERTA GESTACAO: estolato contraindicado na gestação; outras formas só com indicação clara.
+Ref: IDSA, diretrizes de doenças infecciosas (idsociety.org); Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Espiramicina — Macrolídeo — Toxoplasmose na Gestação | USO ORAL | Comprimido 500 mg (1,5 MUI)
+Preparo: Uso oral direto
+- Toxoplasmose aguda na gestação (sem infecção fetal confirmada): 1 g (3 MUI) VO 8/8h até o parto, conforme referência fetal/MS
+ALERTA GESTACAO: indicada justamente na gestação para reduzir transmissão vertical; acompanhamento em referência.
+Ref: MS, Manual de Gestação de Alto Risco — toxoplasmose; FEBRASGO
+
+## Sulfadiazina — Sulfonamida — Toxoplasmose | USO ORAL | Comprimido 500 mg
+Preparo: Hidratar (cristalúria); associar ácido folínico com pirimetamina
+- Toxoplasmose fetal/cerebral (com pirimetamina): 1–1,5 g VO 6/6h conforme protocolo de referência
+ALERTA GESTACAO: só em protocolo de referência na gestação (risco fetal x benefício).
+Ref: MS, toxoplasmose; IDSA, toxoplasmosis
+
+## Pirimetamina — Antiprotozoário — Toxoplasmose | USO ORAL | Comprimido 25 mg
+Preparo: Sempre com ácido folínico; monitorar hemograma
+- Toxoplasmose (com sulfadiazina): 50–75 mg VO 1x/dia conforme protocolo de referência
+ALERTA GESTACAO: teratogênica no 1º trimestre; só em protocolo de referência.
+Ref: MS, toxoplasmose; IDSA, toxoplasmosis
+
+## Aciclovir — Antiviral Anti-Herpes | USO ORAL / INTRAVENOSO | Comp. 200 mg ou 400 mg | Frasco-ampola 250 mg
+Preparo: Hidratar e ajustar por função renal; IV infundir 60 min
+- Herpes-zóster: 800 mg VO 5x/dia por 7 dias
+- Herpes genital 1º episódio: 400 mg VO 8/8h por 7–10 dias
+- Encefalite herpética suspeita: 10 mg/kg IV 8/8h (peso ideal, ajustar rim) — não atrasar
+ALERTA GESTACAO: pode ser usado na gestação quando indicado (herpes genital/zóster grave).
+Ref: IDSA, diretrizes de doenças infecciosas (idsociety.org); Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Valaciclovir — Antiviral Anti-Herpes | USO ORAL | Comprimido 500 mg ou 1 g
+Preparo: Ajustar por função renal; hidratar
+- Herpes-zóster: 1 g VO 8/8h por 7 dias
+- Herpes genital recorrente: 500 mg VO 12/12h por 3 dias
+ALERTA GESTACAO: pode ser usado na gestação quando indicado.
+Ref: IDSA, diretrizes de doenças infecciosas (idsociety.org); Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Albendazol — Anti-helmíntico | USO ORAL | Comp. 400 mg | Suspensão 40 mg/mL
+Preparo: Tomar com alimento gorduroso se infecção tecidual
+- Helmintíase intestinal comum: 400 mg VO dose única (repetir em 14 dias se oxiuríase)
+ALERTA GESTACAO: evitar na gestação, sobretudo 1º trimestre.
+Ref: MS, parasitoses intestinais; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Mebendazol — Anti-helmíntico | USO ORAL | Comp. 100 mg | Suspensão 20 mg/mL
+Preparo: Uso oral direto
+- Helmintíase intestinal: 100 mg VO 12/12h por 3 dias ou 500 mg dose única conforme parasita
+ALERTA GESTACAO: evitar na gestação.
+Ref: MS, parasitoses intestinais; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Ivermectina — Antiparasitário | USO ORAL | Comprimido 6 mg
+Preparo: Tomar em jejum com água
+- Escabiose: 200 mcg/kg VO dose única, repetir em 7–14 dias
+- Estrongiloidíase: 200 mcg/kg VO 1x/dia por 2 dias (mais se hiperinfecção, com especialista)
+ALERTA GESTACAO: evitar na gestação.
+Ref: IDSA, diretrizes de doenças infecciosas (idsociety.org); SBD, escabiose; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Secnidazol — Nitroimidazólico | USO ORAL | Comprimido 1 g
+Preparo: Não ingerir álcool durante e 48 h após
+- Tricomoníase / giardíase: 2 g VO dose única (adulto)
+ALERTA GESTACAO: evitar na gestação, sobretudo 1º trimestre — preferir metronidazol quando indicado.
+Ref: MS, PCDT IST; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Nistatina — Antifúngico Tópico/Oral Não Absorvível | USO ORAL / VAGINAL | Suspensão 100.000 UI/mL | Creme vaginal 25.000 UI/g
+Preparo: Suspensão: bochechar e engolir; não absorvida sistemicamente
+- Candidíase oral: 5 mL VO 6/6h por 7–14 dias (bochechar 1 min)
+- Candidíase vulvovaginal (gestante, alternativa): 1 aplicador vaginal à noite por 14 dias
+ALERTA GESTACAO: pode ser usada na gestação (tópico/não absorvível).
+Ref: IDSA, diretrizes de doenças infecciosas (idsociety.org); FEBRASGO, vulvovaginites
+
+## Cetoconazol Tópico — Antifúngico Tópico | USO TÓPICO | Creme 20 mg/g | Shampoo 20 mg/mL
+Preparo: Evitar forma oral (hepatotoxicidade) salvo especialista
+- Dermatite seborreica: Shampoo 2–3x/semana, deixar 3–5 min
+- Tínea corporis/cruris: Creme camada fina 1–2x/dia por 2–4 semanas
+ALERTA GESTACAO: tópico pode ser usado na gestação em área limitada.
+Ref: SBD, micoses superficiais; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Terbinafina — Antifúngico Alilamina | USO ORAL / TÓPICO | Comp. 250 mg | Creme 10 mg/g
+Preparo: Oral: monitorar fígado e interações; confirmar micose ungueal antes
+- Onicomicose (confirmada): 250 mg VO 1x/dia por 6 semanas (mãos) a 12 semanas (pés)
+- Tínea corporis: Creme 1x/dia por 1–2 semanas
+ALERTA GESTACAO: adiar tratamento oral eletivo na gestação.
+Ref: SBD, onicomicose; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Itraconazol — Antifúngico Azólico | USO ORAL | Cápsula 100 mg
+Preparo: Muitas interações (CYP3A4), QT e insuficiência cardíaca
+- Esporotricose cutânea: 200 mg VO 1x/dia até 2–4 semanas após resolução (meses)
+- Onicomicose (pulso): 200 mg VO 12/12h por 7 dias/mês, 2–3 pulsos
+ALERTA GESTACAO: evitar na gestação.
+Ref: IDSA, diretrizes de doenças infecciosas (idsociety.org); SBD; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Anfotericina B — Antifúngico Poliênico | USO INTRAVENOSO | Frasco-ampola 50 mg (desoxicolato) / lipossomal 50 mg
+Preparo: Pré-hidratar, monitorar rim/K/Mg; formulação lipossomal menos nefrotóxica
+- Micose invasiva grave: Desoxicolato 0,7–1 mg/kg/dia IV ou lipossomal 3–5 mg/kg/dia IV, com infectologia
+ALERTA GESTACAO: pode ser usada na gestação em micose grave (preferir ao azólico).
+Ref: IDSA, diretrizes de doenças infecciosas (idsociety.org); Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Diclofenaco — AINE | USO ORAL / TÓPICO / INTRAMUSCULAR | Comp. 50 mg | Gel 10 mg/g | Ampola 75 mg/3 mL
+Preparo: Menor dose eficaz, menor tempo; com alimento (oral)
+- Dor musculoesquelética: 50 mg VO 8/8h por até 5 dias OU gel 1% 3–4x/dia no local
+ALERTA GESTACAO: evitar na gestação, sobretudo ≥20 semanas (oligoidrâmnio/fechamento do ducto); paracetamol é a 1ª escolha.
+Ref: ACP, low back pain; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Naproxeno — AINE | USO ORAL | Comprimido 250 mg ou 500 mg
+Preparo: Com alimento; risco GI/CV/renal de classe
+- Crise de enxaqueca / dor aguda: 500 mg VO dose única, podendo repetir 250 mg após 6–8 h
+- Dismenorreia / dor musculoesquelética: 250–500 mg VO 12/12h por poucos dias
+ALERTA GESTACAO: evitar na gestação, sobretudo ≥20 semanas (oligoidrâmnio/fechamento do ducto); paracetamol é a 1ª escolha.
+Ref: ABN, enxaqueca; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Nimesulida — AINE | USO ORAL | Comprimido 100 mg
+Preparo: Máx. 15 dias; hepatotoxicidade — evitar em hepatopatia/álcool
+- Dor aguda / dismenorreia: 100 mg VO 12/12h por até 5–7 dias
+ALERTA GESTACAO: evitar na gestação, sobretudo ≥20 semanas (oligoidrâmnio/fechamento do ducto); paracetamol é a 1ª escolha.
+Ref: Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Meloxicam — AINE Preferencial COX-2 | USO ORAL | Comprimido 7,5 mg ou 15 mg
+Preparo: 1x/dia com alimento; risco CV/GI/renal persiste
+- Dor musculoesquelética / artrose: 7,5–15 mg VO 1x/dia pelo menor tempo
+ALERTA GESTACAO: evitar na gestação, sobretudo ≥20 semanas (oligoidrâmnio/fechamento do ducto); paracetamol é a 1ª escolha.
+Ref: Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Celecoxibe — Inibidor COX-2 | USO ORAL | Cápsula 100 mg ou 200 mg
+Preparo: Evitar em doença CV estabelecida/DRC; sulfa alergia
+- Dor aguda / artrose: 200 mg VO 1–2x/dia pelo menor tempo
+ALERTA GESTACAO: evitar na gestação, sobretudo ≥20 semanas (oligoidrâmnio/fechamento do ducto); paracetamol é a 1ª escolha.
+Ref: Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Codeína + Paracetamol — Opioide Fraco + Analgésico | USO ORAL | Comp. 30 mg/500 mg
+Preparo: Constipação, sedação; metabolizador ultrarrápido CYP2D6
+- Dor moderada: 1 comp. VO 6/6h se dor, curto prazo (respeitar máx. de paracetamol)
+ALERTA GESTACAO: evitar na gestação e amamentação (risco neonatal, sobretudo metabolizador ultrarrápido).
+Ref: Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Oxicodona — Opioide Forte | USO ORAL | Comp. liberação imediata 5 mg ou 10 mg
+Preparo: Prescrever laxante junto; risco dependência/depressão respiratória
+- Dor intensa (hospitalar/oncológica): 5 mg VO 4/4–6/6h se dor, titular e reavaliar diariamente
+ALERTA GESTACAO: evitar na gestação/amamentação salvo indicação especializada.
+Ref: OMS, dor oncológica; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Pregabalina — Gabapentinoide | USO ORAL | Cápsula 25 mg, 75 mg ou 150 mg
+Preparo: Titular devagar; ajustar por função renal; não suspender abruptamente
+- Dor neuropática: 75 mg VO 12/12h, titular até 150 mg 12/12h conforme resposta/rim
+ALERTA GESTACAO: evitar na gestação salvo benefício claro (dados de malformação).
+Ref: NeuPSIG/IASP, dor neuropática; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Gabapentina — Gabapentinoide | USO ORAL | Cápsula 300 mg
+Preparo: Titular à noite; ajustar por função renal
+- Dor neuropática / neuralgia pós-herpética: 300 mg VO à noite D1, 300 mg 12/12h D2, 300 mg 8/8h D3, titular conforme resposta/rim
+ALERTA GESTACAO: evitar na gestação salvo benefício claro.
+Ref: NeuPSIG/IASP, dor neuropática; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Ciclobenzaprina — Relaxante Muscular | USO ORAL | Comprimido 5 mg ou 10 mg
+Preparo: Sedação/anticolinérgico; não dirigir
+- Espasmo muscular agudo: 5–10 mg VO à noite por até 5–7 dias
+ALERTA GESTACAO: dados limitados na gestação — preferir medidas não farmacológicas/paracetamol.
+Ref: ACP, low back pain; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Lidocaína Gel 2% — Anestésico Tópico | USO TÓPICO | Bisnaga gel 20 mg/g
+Preparo: Não exceder dose máxima por área/mucosa; cuidado em mucosa lesada
+- Cateterismo / procedimento mucoso: Aplicar gel lubrificante anestésico conforme técnica, aguardar 3–5 min
+ALERTA GESTACAO: uso tópico pontual pode ser usado na gestação quando indicado.
+Ref: Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Colchicina — Anti-inflamatório — Gota | USO ORAL | Comprimido 0,5 mg
+Preparo: Janela terapêutica estreita; interações CYP3A4/P-gp; ajustar rim/fígado
+- Crise de gota (precoce): 1 mg VO, depois 0,5 mg após 1 h; manutenção 0,5 mg 12/12h até resolução
+- Pericardite aguda: 0,5 mg VO 12/12h (0,5 mg/dia se <70 kg) por 3 meses, com AINE/AAS conforme cardiologia
+ALERTA GESTACAO: evitar na gestação salvo indicação especializada (pericardite/febre familiar).
+Ref: ACR, gout guideline; ESC, pericardial diseases
+
+## Alopurinol — Inibidor da Xantina Oxidase | USO ORAL | Comprimido 100 mg ou 300 mg
+Preparo: Iniciar baixo e titular por uricemia; rash grave (HLA-B*58:01 em risco)
+- Gota crônica / hiperuricemia com indicação: 100 mg VO 1x/dia, titular a cada 2–5 semanas até ácido úrico <6 mg/dL
+ALERTA GESTACAO: evitar na gestação salvo indicação especializada.
+Ref: ACR, gout guideline; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Pantoprazol — Inibidor da Bomba de Prótons | USO ORAL / INTRAVENOSO | Comp. 20 mg ou 40 mg | Frasco-ampola 40 mg
+Preparo: VO em jejum; IV para HDA conforme protocolo
+- DRGE / úlcera: 40 mg VO 1x/dia em jejum por 4–8 semanas
+- HDA pós-endoscopia (alto risco): 80 mg IV bolus + 8 mg/h BIC por 72 h, conforme endoscopia
+ALERTA GESTACAO: pode ser usado na gestação quando indicado (omeprazol tem mais dados).
+Ref: ACG, GERD e upper GI bleeding; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Esomeprazol — Inibidor da Bomba de Prótons | USO ORAL | Comprimido 20 mg ou 40 mg
+Preparo: Em jejum, 30–60 min antes do café
+- DRGE erosiva: 40 mg VO 1x/dia por 4–8 semanas
+ALERTA GESTACAO: pode ser usado na gestação quando indicado.
+Ref: ACG, GERD; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Famotidina — Antagonista H2 | USO ORAL | Comprimido 20 mg ou 40 mg
+Preparo: Ajustar por função renal
+- DRGE leve / dispepsia: 20 mg VO 12/12h ou 40 mg VO à noite por 4–8 semanas
+ALERTA GESTACAO: pode ser usada na gestação quando indicada.
+Ref: ACG, GERD; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Hidróxido de Alumínio + Magnésio — Antiácido | USO ORAL | Suspensão oral
+Preparo: Espaçar 2 h de outros medicamentos; Mg pode dar diarreia, Al constipação
+- Azia / dispepsia: 10 mL VO após refeições e ao deitar se sintomas
+ALERTA GESTACAO: pode ser usado na gestação para azia.
+Ref: ACG, GERD; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Sucralfato — Protetor de Mucosa | USO ORAL | Comp. 1 g | Suspensão 200 mg/mL
+Preparo: Tomar em jejum, espaçar de outros fármacos
+- Úlcera / mucosite: 1 g VO 6/6h em jejum e ao deitar
+ALERTA GESTACAO: pode ser usado na gestação quando indicado (absorção mínima).
+Ref: Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Domperidona — Antiemético / Pró-cinético | USO ORAL | Comprimido 10 mg
+Preparo: QT longo: menor dose/tempo; evitar com inibidores CYP3A4
+- Náusea / gastroparesia: 10 mg VO 8/8h antes das refeições, curto prazo
+ALERTA GESTACAO: evitar na gestação salvo indicação clara; uso para lactação só com avaliação (risco cardíaco).
+Ref: Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Loperamida — Antidiarreico | USO ORAL | Comprimido 2 mg
+Preparo: Não usar em disenteria febril/C. difficile
+- Diarreia aquosa aguda (adulto): 4 mg VO inicial, depois 2 mg após cada evacuação líquida (máx. 16 mg/dia), ≤48 h
+ALERTA GESTACAO: evitar na gestação salvo benefício claro.
+Ref: IDSA, infectious diarrhea; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Racecadotrila — Antissecretor Intestinal | USO ORAL | Cápsula 100 mg | Sachê pediátrico 10 mg/30 mg
+Preparo: Adjuvante à TRO, não substitui reidratação
+- Diarreia aguda: 100 mg VO 8/8h (adulto); criança por peso conforme bula, até 7 dias
+Ref: OMS/MS, diarreia aguda; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Sais de Reidratação Oral (SRO) — Reidratação Oral | USO ORAL | Envelope para 1 L de água tratada
+Preparo: Dissolver em 1 L de água tratada; usar em 24 h; não adoçar
+- Diarreia / dengue grupos A-B: Após cada evacuação/vômito e conforme plano A/B MS-OMS
+ALERTA GESTACAO: seguro na gestação e amamentação.
+Ref: MS/OMS, manejo da diarreia e dengue
+
+## Bisacodil — Laxante Estimulante | USO ORAL | Comprimido 5 mg
+Preparo: Efeito em 6–12 h; cólica
+- Constipação (resgate): 5–10 mg VO à noite por poucos dias
+ALERTA GESTACAO: uso ocasional pode ser aceito na gestação se PEG/lactulose falharem.
+Ref: AGA/ACG, constipation; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Polietilenoglicol 3350 (PEG/Macrogol) — Laxante Osmótico | USO ORAL | Sachê 17 g (ou frasco)
+Preparo: Dissolver em 240 mL de água; ajustar pela consistência das fezes
+- Constipação crônica: 17 g VO 1x/dia, ajustar conforme resposta
+ALERTA GESTACAO: preferido na gestação quando laxante é necessário.
+Ref: AGA/ACG, constipation; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Psyllium — Fibra Solúvel | USO ORAL | Sachê / pó
+Preparo: Tomar com copo cheio de água; espaçar de medicamentos
+- Constipação / fibra: 1 sachê VO 1–2x/dia com água
+ALERTA GESTACAO: seguro na gestação.
+Ref: AGA/ACG, constipation
+
+## Simeticona — Antiflatulento | USO ORAL | Comp. 40 mg | Gotas 75 mg/mL
+Preparo: Não absorvida
+- Flatulência / distensão: 40–80 mg VO 6/6–8/8h após refeições se sintomas
+ALERTA GESTACAO: pode ser usada na gestação (não absorvida).
+Ref: Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Loratadina — Anti-histamínico H1 2ª Geração | USO ORAL | Comp. 10 mg | Xarope 1 mg/mL
+Preparo: Pouco sedativa
+- Rinite alérgica / urticária: 10 mg VO 1x/dia
+ALERTA GESTACAO: pode ser usada na gestação quando indicada.
+Ref: ARIA, rinite alérgica; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Cetirizina — Anti-histamínico H1 2ª Geração | USO ORAL | Comp. 10 mg | Gotas 10 mg/mL
+Preparo: Pode sedar um pouco; ajustar rim
+- Rinite/urticária: 10 mg VO 1x/dia (criança por idade/peso conforme bula)
+ALERTA GESTACAO: pode ser usada na gestação quando indicada.
+Ref: ARIA; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Fexofenadina — Anti-histamínico H1 2ª Geração | USO ORAL | Comprimido 120 mg ou 180 mg
+Preparo: Evitar suco de frutas cítricas junto (reduz absorção)
+- Rinite alérgica / urticária: 120–180 mg VO 1x/dia
+Ref: ARIA; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Desloratadina — Anti-histamínico H1 2ª Geração | USO ORAL | Comp. 5 mg | Xarope 0,5 mg/mL
+Preparo: Pouco sedativa
+- Rinite/urticária: 5 mg VO 1x/dia (criança por idade conforme bula)
+Ref: ARIA; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Prometazina — Anti-histamínico H1 1ª Geração | USO ORAL / INTRAMUSCULAR | Comp. 25 mg | Ampola 50 mg/2 mL
+Preparo: Sedação intensa, anticolinérgico; IV pode necrosar — preferir IM/VO
+- Náusea / reação alérgica leve: 25 mg VO/IM 8/8h se necessário, curto prazo
+ALERTA GESTACAO: usar só com indicação clara na gestação; evitar próximo ao parto.
+Ref: Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Hidroxizina — Anti-histamínico Ansiolítico | USO ORAL | Comprimido 25 mg
+Preparo: Sedação, QT; evitar em idoso
+- Ansiedade aguda / prurido: 25 mg VO 8/8h se necessário, curto prazo
+ALERTA GESTACAO: evitar na gestação, sobretudo 1º trimestre e próximo ao parto.
+Ref: NICE, anxiety; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Montelucaste — Antagonista de Leucotrienos | USO ORAL | Comp. 10 mg | Sachê/comp. mastigável pediátrico
+Preparo: Alerta neuropsiquiátrico (FDA): orientar família
+- Asma/rinite (adjuvante selecionado): 10 mg VO à noite (adulto); criança por idade conforme bula
+Ref: GINA, Global Initiative for Asthma (estratégia atualizada); Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Budesonida Inalatória — Corticoide Inalatório | USO INALATÓRIO | Spray 200 mcg/jato | Suspensão para nebulização 0,25–0,5 mg/mL
+Preparo: Enxaguar boca após; espaçador em criança
+- Asma — manutenção: 200–400 mcg inalatório 12/12h conforme degrau GINA
+- Crupe (laringite) criança: 2 mg nebulizado dose única conforme avaliação pediátrica
+ALERTA GESTACAO: corticoide inalatório pode ser mantido na gestação (asma controlada protege o feto).
+Ref: GINA, Global Initiative for Asthma (estratégia atualizada); SBP, Sociedade Brasileira de Pediatria — documentos científicos
+
+## Beclometasona Nasal — Corticoide Nasal | USO NASAL TÓPICO | Spray nasal 50 mcg/jato
+Preparo: Apontar para lateral, não para o septo
+- Rinite alérgica: 1–2 jatos/narina 12/12h
+ALERTA GESTACAO: pode ser usada na gestação quando indicada.
+Ref: ARIA; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Mometasona Nasal — Corticoide Nasal | USO NASAL TÓPICO | Spray nasal 50 mcg/jato
+Preparo: Efeito em dias; uso regular
+- Rinite / rinossinusite: 2 jatos/narina 1x/dia
+ALERTA GESTACAO: pode ser usada na gestação quando indicada.
+Ref: ARIA/EPOS; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Fluticasona Nasal — Corticoide Nasal | USO NASAL TÓPICO | Spray nasal 50 mcg/jato
+Preparo: Técnica lateral, sem inspirar forte
+- Rinite alérgica: 2 jatos/narina 1x/dia
+Ref: ARIA; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Budesonida + Formoterol — Corticoide Inalatório + LABA | USO INALATÓRIO | Pó inalatório 200/6 mcg ou 400/12 mcg por dose
+Preparo: Enxaguar boca; esquema de manutenção e resgate só conforme prescrição GINA
+- Asma — manutenção/resgate (esquema prescrito): 1 inalação 12/12h e 1 inalação extra se sintomas, respeitando máx. diário da bula
+- DPOC com exacerbações/eosinofilia: Conforme degrau GOLD e espirometria
+ALERTA GESTACAO: pode ser mantido na gestação quando indicado.
+Ref: GINA, Global Initiative for Asthma (estratégia atualizada); GOLD, Global Initiative for Chronic Obstructive Lung Disease
+
+## Salmeterol + Fluticasona — LABA + Corticoide Inalatório | USO INALATÓRIO | Pó/spray 50/250 mcg ou 25/125 mcg
+Preparo: Não é resgate de crise (início lento); enxaguar boca
+- Asma/DPOC — manutenção: 1 inalação 12/12h conforme degrau
+Ref: GINA, Global Initiative for Asthma (estratégia atualizada); GOLD, Global Initiative for Chronic Obstructive Lung Disease
+
+## Tiotrópio — Anticolinérgico Inalatório LAMA | USO INALATÓRIO | Cápsula inalatória 18 mcg | Spray 2,5 mcg/jato
+Preparo: Boca seca, retenção urinária/glaucoma: cautela
+- DPOC — manutenção: 18 mcg inalatório 1x/dia (HandiHaler) ou 2 jatos 1x/dia (Respimat)
+Ref: GOLD, Global Initiative for Chronic Obstructive Lung Disease; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Prednisolona — Corticoide Oral (Pediatria) | USO ORAL | Solução 3 mg/mL | Comp. 5 mg ou 20 mg
+Preparo: Manhã, com alimento; curso curto geralmente sem desmame
+- Crise de asma criança: 1–2 mg/kg VO 1x/dia (máx. 40–60 mg) por 3–5 dias
+- Crupe leve-moderado: Dose única conforme peso/avaliação pediátrica
+Ref: GINA, Global Initiative for Asthma (estratégia atualizada); SBP, Sociedade Brasileira de Pediatria — documentos científicos
+
+## Metilprednisolona — Corticoide IV/Oral Potente | USO INTRAVENOSO / ORAL | Frasco-ampola 40 mg, 125 mg ou 500 mg | Comp. 4 mg/16 mg
+Preparo: Monitorar glicemia, PA, infecção; pulso só com especialista
+- Exacerbação grave asma/DPOC: 40–60 mg IV/VO 1x/dia por 5 dias (equivalente prednisona)
+- Pulso imunossupressor: 500 mg–1 g IV 1x/dia por 3 dias conforme doença/especialista
+Ref: GINA, Global Initiative for Asthma (estratégia atualizada); GOLD, Global Initiative for Chronic Obstructive Lung Disease; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Oximetazolina Nasal — Descongestionante Nasal Tópico | USO NASAL TÓPICO | Spray/gotas 0,5 mg/mL
+Preparo: Máx. 3 dias (rinite medicamentosa); cautela HAS/cardiopatia
+- Congestão nasal intensa: 1–2 jatos/narina 12/12h por até 3 dias
+ALERTA GESTACAO: evitar de rotina na gestação; preferir lavagem com soro.
+Ref: Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Losartana — Bloqueador do Receptor de Angiotensina | USO ORAL | Comprimido 50 mg ou 100 mg
+Preparo: Monitorar K/creatinina; tosse menos que IECA
+- HAS / nefropatia diabética: 50 mg VO 1x/dia, titular até 100 mg/dia
+ALERTA GESTACAO: CONTRAINDICADO na gestação (fetotoxicidade renal); trocar antes de engravidar.
+Ref: SBC/SBH/SBN, Diretriz Brasileira de Hipertensão Arterial; MS, PCDT HAS
+
+## Valsartana — Bloqueador do Receptor de Angiotensina | USO ORAL | Comprimido 80 mg, 160 mg ou 320 mg
+Preparo: Monitorar K/creatinina e PA
+- HAS / IC com FE reduzida: 80–160 mg VO 1x/dia (HAS) ou 12/12h (IC), titular
+ALERTA GESTACAO: CONTRAINDICADO na gestação (fetotoxicidade renal); trocar antes de engravidar.
+Ref: SBC/SBH/SBN, Diretriz Brasileira de Hipertensão Arterial; MS, PCDT HAS; SBC, insuficiência cardíaca
+
+## Hidroclorotiazida (HCTZ) — Diurético Tiazídico | USO ORAL | Comprimido 25 mg
+Preparo: Monitorar Na/K/Mg, glicemia, ácido úrico
+- HAS: 12,5–25 mg VO 1x/dia pela manhã
+ALERTA GESTACAO: não é tratamento de pré-eclâmpsia; uso crônico na gestação só com especialista.
+Ref: SBC/SBH/SBN, Diretriz Brasileira de Hipertensão Arterial; MS, PCDT HAS
+
+## Clortalidona — Diurético Tiazídico-like | USO ORAL | Comprimido 25 mg ou 50 mg
+Preparo: Meia-vida longa; hipocalemia/hiponatremia
+- HAS (incl. resistente): 12,5–25 mg VO 1x/dia pela manhã
+Ref: SBC/SBH/SBN, Diretriz Brasileira de Hipertensão Arterial; MS, PCDT HAS
+
+## Indapamida — Diurético Tiazídico-like | USO ORAL | Comp. liberação prolongada 1,5 mg
+Preparo: Monitorar eletrólitos
+- HAS: 1,5 mg VO 1x/dia pela manhã
+Ref: SBC/SBH/SBN, Diretriz Brasileira de Hipertensão Arterial; MS, PCDT HAS
+
+## Atenolol — Betabloqueador | USO ORAL | Comprimido 25 mg, 50 mg ou 100 mg
+Preparo: Ajustar por função renal; não suspender abruptamente
+- HAS / angina / controle de FC: 25–100 mg VO 1x/dia conforme FC/PA
+ALERTA GESTACAO: pode restringir crescimento fetal — preferir metildopa/nifedipina/labetalol na gestação.
+Ref: SBC/SBH/SBN, Diretriz Brasileira de Hipertensão Arterial; MS, PCDT HAS; SBC, Sociedade Brasileira de Cardiologia — diretrizes
+
+## Carvedilol — Betabloqueador Alfa/Beta | USO ORAL | Comprimido 3,125 mg, 6,25 mg, 12,5 mg ou 25 mg
+Preparo: Tomar com alimento; titular devagar na IC
+- IC com FE reduzida: 3,125 mg VO 12/12h, dobrar a cada 2 semanas até alvo tolerado
+- HAS: 12,5–25 mg VO 12/12h
+Ref: SBC, insuficiência cardíaca; SBC/SBH/SBN, Diretriz Brasileira de Hipertensão Arterial; MS, PCDT HAS
+
+## Bisoprolol — Betabloqueador Seletivo | USO ORAL | Comprimido 2,5 mg, 5 mg ou 10 mg
+Preparo: 1x/dia; monitorar FC/PA
+- IC com FE reduzida / HAS: 1,25–2,5 mg VO 1x/dia, titular até 10 mg/dia
+Ref: SBC, insuficiência cardíaca; SBC/SBH/SBN, Diretriz Brasileira de Hipertensão Arterial; MS, PCDT HAS
+
+## Propranolol — Betabloqueador Não Seletivo | USO ORAL | Comprimido 10 mg, 40 mg ou 80 mg
+Preparo: Evitar em asma/DPOC broncospástica e bradicardia
+- Profilaxia enxaqueca: 40 mg VO 12/12h, titular conforme resposta/FC
+- Tremor essencial / tireotoxicose sintomática: 10–40 mg VO 8/8–12/12h conforme FC
+ALERTA GESTACAO: pode restringir crescimento fetal e causar bradicardia neonatal — só com indicação clara.
+Ref: ABN, enxaqueca; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Verapamil — Bloqueador de Canal de Cálcio Não Diidropiridínico | USO ORAL / INTRAVENOSO | Comp. 80 mg ou 120 mg | Ampola 5 mg/2 mL
+Preparo: Constipação; não associar betabloqueador IV; evitar em IC FE reduzida
+- Controle de FC (FA): 80 mg VO 8/8h, titular conforme FC/PA
+- TSVP estável (alternativa): 5 mg IV lento com monitorização, conforme protocolo
+Ref: SBC, Sociedade Brasileira de Cardiologia — diretrizes; ACC/AHA/HRS, arritmias supraventriculares
+
+## Diltiazem — Bloqueador de Canal de Cálcio Não Diidropiridínico | USO ORAL / INTRAVENOSO | Comp. 30 mg, 60 mg ou CD 120–240 mg
+Preparo: Interações CYP3A4; evitar em IC FE reduzida
+- Controle de FC / angina / HAS: 30–60 mg VO 8/8h ou CD 120–240 mg VO 1x/dia
+Ref: SBC, Sociedade Brasileira de Cardiologia — diretrizes
+
+## Isossorbida (Mono/Dinitrato) — Nitrato | USO SUBLINGUAL / ORAL | Comp. sublingual 5 mg | Mononitrato 20 mg ou 40 mg
+Preparo: Intervalo livre de nitrato 10–12 h; não usar com inibidor de PDE5
+- Angina aguda: 5 mg SL, repetir a cada 5 min até 3 doses se dor e PA permitir — procurar emergência
+- Angina crônica: Mononitrato 20 mg VO 12/12h (horário excêntrico)
+Ref: SBC, angina crônica/SCA; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Sacubitril + Valsartana — Inibidor de Neprilisina + BRA | USO ORAL | Comp. 24/26 mg, 49/51 mg ou 97/103 mg
+Preparo: Washout de 36 h após IECA (angioedema); monitorar PA/K/rim
+- IC com FE reduzida sintomática: 49/51 mg VO 12/12h, titular até 97/103 mg 12/12h se tolerado
+ALERTA GESTACAO: CONTRAINDICADO na gestação (fetotoxicidade renal); trocar antes de engravidar.
+Ref: SBC, insuficiência cardíaca
+
+## Rivaroxabana — Anticoagulante Oral Direto Anti-Xa | USO ORAL | Comp. 10 mg, 15 mg ou 20 mg
+Preparo: Ajustar por ClCr/idade/peso; tomar 15–20 mg com alimento
+- FA não valvar (prevenção AVC): 20 mg VO 1x/dia (15 mg se ClCr 15–50)
+- TVP/TEP tratamento: 15 mg VO 12/12h por 21 dias, depois 20 mg VO 1x/dia
+ALERTA GESTACAO: contraindicada na gestação; usar heparina/enoxaparina.
+Ref: SBC, fibrilação atrial e tromboembolismo; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Apixabana — Anticoagulante Oral Direto Anti-Xa | USO ORAL | Comprimido 2,5 mg ou 5 mg
+Preparo: Redução de dose na FA só se 2 de 3 critérios (idade ≥80, ≤60 kg, creatinina ≥1,5)
+- FA não valvar: 5 mg VO 12/12h (2,5 mg 12/12h se critérios)
+- TVP/TEP tratamento: 10 mg VO 12/12h por 7 dias, depois 5 mg VO 12/12h
+ALERTA GESTACAO: contraindicada na gestação; usar heparina/enoxaparina.
+Ref: SBC, fibrilação atrial e tromboembolismo; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Varfarina — Anticoagulante Antagonista Vitamina K | USO ORAL | Comprimido 2,5 mg ou 5 mg
+Preparo: Controlar INR; muitas interações alimentares/medicamentosas
+- FA / válvula mecânica / trombose: Dose individualizada VO 1x/dia para INR alvo (geralmente 2–3; válvula mecânica conforme tipo/posição)
+ALERTA GESTACAO: teratogênica — contraindicada na gestação salvo válvula mecânica com especialista.
+Ref: SBC, anticoagulação; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Sinvastatina — Estatina | USO ORAL | Comprimido 20 mg ou 40 mg
+Preparo: À noite; interações CYP3A4 (claritromicina, azólicos)
+- Dislipidemia / prevenção CV: 20–40 mg VO à noite
+ALERTA GESTACAO: suspender na gestação (benefício de curto prazo baixo; discutir em hipercolesterolemia familiar grave).
+Ref: SBC, dislipidemias
+
+## Rosuvastatina — Estatina de Alta Potência | USO ORAL | Comprimido 5 mg, 10 mg ou 20 mg
+Preparo: Qualquer horário; ajustar rim grave/interações
+- Dislipidemia / alto risco CV: 10–20 mg VO 1x/dia
+ALERTA GESTACAO: suspender na gestação (benefício de curto prazo baixo; discutir em hipercolesterolemia familiar grave).
+Ref: SBC, dislipidemias
+
+## Ezetimiba — Inibidor de Absorção de Colesterol | USO ORAL | Comprimido 10 mg
+Preparo: Associada à estatina quando LDL fora da meta
+- LDL acima da meta com estatina: 10 mg VO 1x/dia
+ALERTA GESTACAO: suspender na gestação (benefício de curto prazo baixo; discutir em hipercolesterolemia familiar grave).
+Ref: SBC, dislipidemias
+
+## Fenofibrato — Fibrato | USO ORAL | Cápsula 200 mg ou comp. 160 mg
+Preparo: Monitorar rim/fígado; risco muscular com estatina
+- Hipertrigliceridemia grave: 160–200 mg VO 1x/dia com alimento
+ALERTA GESTACAO: suspender na gestação (benefício de curto prazo baixo; discutir em hipercolesterolemia familiar grave).
+Ref: SBC, dislipidemias
+
+## Labetalol IV — Betabloqueador Alfa/Beta IV | USO INTRAVENOSO | Ampola 5 mg/mL (20 mL)
+Preparo: Monitorar PA/FC materna e BCF; evitar em asma/bradicardia
+- Pré-eclâmpsia grave / emergência hipertensiva na gestação: 20 mg IV em 2 min, repetir 40–80 mg a cada 10 min conforme PA (máx. 300 mg), conforme protocolo GO
+ALERTA GESTACAO: indicado na gestação para crise hipertensiva.
+Ref: FEBRASGO/MS, pré-eclâmpsia; ACOG, hypertension in pregnancy
+
+## Clonidina — Agonista Alfa-2 Central | USO ORAL / INTRAVENOSO | Comp. 0,1 mg, 0,15 mg ou 0,2 mg | Ampola 150 mcg/mL
+Preparo: Não suspender abruptamente (rebote hipertensivo); sedação/boca seca
+- HAS resistente (adjuvante): 0,1 mg VO 12/12h, titular conforme PA
+- Abstinência alcoólica/opioide (adjuvante): Conforme protocolo e monitorização de PA/FC
+Ref: SBC/SBH/SBN, Diretriz Brasileira de Hipertensão Arterial; MS, PCDT HAS
+
+## Propafenona — Antiarrítmico Classe Ic | USO ORAL | Comprimido 150 mg ou 300 mg
+Preparo: Evitar em cardiopatia estrutural/IC/isquemia; alarga QRS
+- FA paroxística sem cardiopatia (pill-in-the-pocket selecionado): 450–600 mg VO dose única conforme peso e prescrição cardiológica prévia
+Ref: SBC, fibrilação atrial; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Sertralina — ISRS Antidepressivo | USO ORAL | Comprimido 25 mg, 50 mg ou 100 mg
+Preparo: Manhã ou noite; síndrome serotoninérgica com tramadol/linezolida/IMAO
+- Depressão / TAG / pânico: 50 mg VO 1x/dia (25 mg se muito ansioso), titular até 200 mg/dia
+ALERTA GESTACAO: não interromper abruptamente; pesar risco de recaída x exposição — decisão compartilhada, preferir menor dose eficaz. Sertralina é das mais usadas na gestação/lactação quando indicado.
+Ref: CANMAT, depression/anxiety; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Fluoxetina — ISRS Antidepressivo | USO ORAL | Cápsula 20 mg
+Preparo: Meia-vida longa; interações CYP2D6; ativadora (insônia)
+- Depressão / ansiedade: 20 mg VO 1x/dia pela manhã, titular até 60–80 mg/dia
+ALERTA GESTACAO: não interromper abruptamente; pesar risco de recaída x exposição — decisão compartilhada, preferir menor dose eficaz.
+Ref: CANMAT; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Escitalopram — ISRS Antidepressivo | USO ORAL | Comprimido 10 mg ou 20 mg
+Preparo: QT dose-dependente; máx. 10 mg em idoso
+- Depressão / TAG: 10 mg VO 1x/dia, titular até 20 mg/dia
+ALERTA GESTACAO: não interromper abruptamente; pesar risco de recaída x exposição — decisão compartilhada, preferir menor dose eficaz.
+Ref: CANMAT; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Paroxetina — ISRS Antidepressivo | USO ORAL | Comprimido 20 mg
+Preparo: Síndrome de descontinuação marcante; ganho de peso/disfunção sexual
+- Depressão / pânico: 20 mg VO 1x/dia, titular até 50 mg/dia
+ALERTA GESTACAO: evitar na gestação (sinal de malformação cardíaca no 1º trimestre); trocar com planejamento.
+Ref: CANMAT; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Venlafaxina — IRSN Antidepressivo | USO ORAL | Cápsula XR 37,5 mg, 75 mg ou 150 mg
+Preparo: Monitorar PA; descontinuação difícil
+- Depressão / TAG: 75 mg VO 1x/dia (XR), titular até 225 mg/dia
+ALERTA GESTACAO: não interromper abruptamente; pesar risco de recaída x exposição — decisão compartilhada, preferir menor dose eficaz.
+Ref: CANMAT; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Duloxetina — IRSN Antidepressivo | USO ORAL | Cápsula 30 mg ou 60 mg
+Preparo: Evitar em hepatopatia/álcool e ClCr <30
+- Depressão / dor neuropática: 30 mg VO 1x/dia por 1 semana, depois 60 mg VO 1x/dia
+ALERTA GESTACAO: não interromper abruptamente; pesar risco de recaída x exposição — decisão compartilhada, preferir menor dose eficaz.
+Ref: CANMAT; NeuPSIG, dor neuropática
+
+## Mirtazapina — Antidepressivo Noradrenérgico/Serotoninérgico | USO ORAL | Comprimido 15 mg, 30 mg ou 45 mg
+Preparo: Sedação e ganho de peso; útil com insônia/perda de apetite
+- Depressão com insônia: 15 mg VO à noite, titular até 45 mg/dia
+ALERTA GESTACAO: não interromper abruptamente; pesar risco de recaída x exposição — decisão compartilhada, preferir menor dose eficaz.
+Ref: CANMAT; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Trazodona — Antidepressivo / Hipnótico em Baixa Dose | USO ORAL | Comprimido 50 mg ou 100 mg
+Preparo: Sedação, hipotensão ortostática; priapismo raro
+- Insônia associada a depressão/ansiedade: 50 mg VO à noite
+ALERTA GESTACAO: não interromper abruptamente; pesar risco de recaída x exposição — decisão compartilhada, preferir menor dose eficaz.
+Ref: CANMAT; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Bupropiona — Antidepressivo Noradrenérgico/Dopaminérgico | USO ORAL | Comp. XL 150 mg ou 300 mg
+Preparo: Contraindicada em epilepsia e transtorno alimentar; insônia/ansiedade
+- Depressão / cessação tabágica: 150 mg VO 1x/dia por 3–7 dias, depois 300 mg VO 1x/dia (XL)
+ALERTA GESTACAO: não interromper abruptamente; pesar risco de recaída x exposição — decisão compartilhada, preferir menor dose eficaz.
+Ref: CANMAT; MS, tabagismo
+
+## Buspirona — Ansiolítico Não Benzodiazepínico | USO ORAL | Comprimido 5 mg ou 10 mg
+Preparo: Efeito em 2–4 semanas; não serve para crise aguda
+- Transtorno de ansiedade generalizada: 5 mg VO 2–3x/dia, titular até 15–30 mg/dia
+Ref: NICE/CANMAT, anxiety; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Clonazepam — Benzodiazepínico | USO ORAL | Comp. 0,5 mg ou 2 mg | Gotas 2,5 mg/mL
+Preparo: Dependência, queda, cognição; retirada gradual
+- Ansiedade aguda selecionada (curto prazo): 0,5 mg VO 12/12h por poucos dias, com plano de retirada
+ALERTA GESTACAO: evitar na gestação e lactação salvo indicação clara (sedação/depressão respiratória neonatal); não interromper abruptamente em uso crônico.
+Ref: Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Alprazolam — Benzodiazepínico | USO ORAL | Comprimido 0,25 mg, 0,5 mg ou 1 mg
+Preparo: Alto potencial de dependência/rebote
+- Ansiedade aguda selecionada (curto prazo): 0,25–0,5 mg VO 8/8h por poucos dias, com plano de retirada
+ALERTA GESTACAO: evitar na gestação e lactação salvo indicação clara (sedação/depressão respiratória neonatal); não interromper abruptamente em uso crônico.
+Ref: Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Lorazepam — Benzodiazepínico | USO ORAL / INTRAVENOSO | Comp. 1 mg ou 2 mg | Ampola (onde disponível)
+Preparo: Preferido em hepatopatia/idoso entre benzos; monitorar respiração IV
+- Agitação/ansiedade aguda: 1–2 mg VO/IV, repetir conforme resposta e monitorização
+- Abstinência alcoólica: Conforme CIWA-Ar e protocolo
+ALERTA GESTACAO: evitar na gestação e lactação salvo indicação clara (sedação/depressão respiratória neonatal); não interromper abruptamente em uso crônico.
+Ref: Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Zolpidem — Hipnótico Não Benzodiazepínico | USO ORAL | Comprimido 5 mg ou 10 mg
+Preparo: Só ao deitar, com 7–8 h de sono; comportamentos complexos do sono
+- Insônia de curto prazo: 5 mg VO ao deitar (10 mg só se necessário), pelo menor tempo
+ALERTA GESTACAO: evitar na gestação e lactação salvo indicação clara (sedação/depressão respiratória neonatal); não interromper abruptamente em uso crônico.
+Ref: Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Quetiapina — Antipsicótico Atípico | USO ORAL | Comp. 25 mg, 100 mg ou 200 mg (IR/XR)
+Preparo: Sedação, hipotensão, síndrome metabólica; não é hipnótico de rotina
+- Esquizofrenia / transtorno bipolar: Titulação por psiquiatria conforme indicação
+- Delirium hiperativo refratário selecionado: 25–50 mg VO à noite/12/12h com reavaliação diária
+ALERTA GESTACAO: não interromper abruptamente; pesar recaída x exposição e monitorar glicemia neonatal.
+Ref: APA/CANMAT, psicose e bipolar; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Risperidona — Antipsicótico Atípico | USO ORAL | Comp. 1 mg, 2 mg ou 3 mg | Solução 1 mg/mL
+Preparo: Sintomas extrapiramidais e prolactina dose-dependentes
+- Esquizofrenia / mania: 1–2 mg VO 1x/dia, titular por psiquiatria
+- Agitação grave selecionada: 0,5–1 mg VO, reavaliar
+ALERTA GESTACAO: não interromper abruptamente; decisão compartilhada na gestação.
+Ref: APA/CANMAT; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Olanzapina — Antipsicótico Atípico | USO ORAL / INTRAMUSCULAR | Comp. 5 mg ou 10 mg | Frasco IM 10 mg
+Preparo: Ganho de peso/diabetes; IM não associar benzo parenteral
+- Esquizofrenia / mania: 5–10 mg VO 1x/dia, titular por psiquiatria
+- Agitação aguda: 10 mg IM dose única com monitorização
+ALERTA GESTACAO: monitorar glicemia/peso na gestação; não interromper abruptamente.
+Ref: APA/CANMAT; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Aripiprazol — Antipsicótico Atípico | USO ORAL | Comprimido 10 mg, 15 mg ou 20 mg
+Preparo: Acatisia; menos metabólico que olanzapina/quetiapina
+- Esquizofrenia / bipolar: 10–15 mg VO 1x/dia, titular por psiquiatria
+Ref: APA/CANMAT; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Carbonato de Lítio — Estabilizador de Humor | USO ORAL | Comprimido 300 mg
+Preparo: Janela estreita: litemia, rim, tireoide, cálcio; desidratação/AINE/tiazídico intoxicam
+- Transtorno bipolar: 300 mg VO 12/12h inicial, titular por litemia (alvo geralmente 0,6–1,0 mEq/L manutenção)
+ALERTA GESTACAO: risco cardíaco fetal no 1º trimestre — só com psiquiatria/obstetrícia e ecocardiograma fetal.
+Ref: CANMAT, bipolar; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Carbamazepina — Anticonvulsivante / Estabilizador | USO ORAL | Comp. 200 mg ou 400 mg (CR)
+Preparo: Indutor enzimático; hiponatremia, rash grave (HLA), hemograma/fígado
+- Epilepsia focal / neuralgia do trigêmeo: 100–200 mg VO 12/12h, titular devagar conforme resposta/nível
+ALERTA GESTACAO: teratogênica (tubo neural) — ácido fólico e especialista; preferir lamotrigina/levetiracetam quando possível.
+Ref: ILAE, epilepsia; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Lamotrigina — Anticonvulsivante / Estabilizador | USO ORAL | Comprimido 25 mg, 50 mg ou 100 mg
+Preparo: Titulação lenta (Stevens-Johnson); valproato dobra nível, estrogênio reduz
+- Epilepsia / bipolar (manutenção): 25 mg VO 1x/dia por 2 semanas, titular lentamente conforme esquema
+ALERTA GESTACAO: das opções preferidas na gestação com especialista; monitorar nível (clearance aumenta).
+Ref: ILAE/CANMAT; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Topiramato — Anticonvulsivante / Profilaxia Enxaqueca | USO ORAL | Comprimido 25 mg, 50 mg ou 100 mg
+Preparo: Parestesia, cálculo renal, cognição, acidose; hidratar
+- Profilaxia de enxaqueca: 25 mg VO à noite, aumentar 25 mg/semana até 50 mg 12/12h
+ALERTA GESTACAO: teratogênico (fenda oral) e reduz eficácia de anticoncepcional hormonal — evitar na gestação.
+Ref: ABN, enxaqueca; ILAE
+
+## Ácido Valproico Oral — Anticonvulsivante / Estabilizador | USO ORAL | Comp. 250 mg ou 500 mg (ER)
+Preparo: Hepatotoxicidade, plaquetas, ganho de peso, SOP
+- Epilepsia / bipolar / profilaxia enxaqueca: Titulação por especialista conforme indicação e nível
+ALERTA GESTACAO: ALTAMENTE teratogênico — contraindicado na gestação e em mulher sem contracepção eficaz.
+Ref: ILAE/CANMAT; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Sumatriptano — Triptano Antimigranoso | USO ORAL / SUBCUTÂNEO / NASAL | Comp. 50 mg ou 100 mg | Spray nasal 10 mg
+Preparo: Contraindicado em doença coronariana/AVC/HAS não controlada
+- Crise de enxaqueca moderada-grave: 50–100 mg VO dose única precoce; pode repetir 1x após 2 h (máx. 200 mg/dia)
+ALERTA GESTACAO: só com avaliação especializada na gestação; paracetamol é 1ª escolha.
+Ref: AHS/AAN, migraine; ABN
+
+## Flunarizina — Bloqueador de Cálcio — Profilaxia Enxaqueca | USO ORAL | Cápsula 10 mg
+Preparo: Sedação, ganho de peso, depressão/parkinsonismo em uso prolongado
+- Profilaxia de enxaqueca: 10 mg VO à noite por até 6 meses, reavaliar
+Ref: ABN, enxaqueca; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Betaistina — Antivertiginoso | USO ORAL | Comprimido 16 mg ou 24 mg
+Preparo: Tomar com alimento; cautela asma/úlcera
+- Vertigem periférica / Ménière: 16 mg VO 8/8h ou 24 mg VO 12/12h
+Ref: AAO-HNS, Ménière; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Meclizina — Anti-histamínico Antivertiginoso | USO ORAL | Comprimido 25 mg ou 50 mg
+Preparo: Sedação; curto prazo na vertigem aguda
+- Vertigem aguda / cinetose: 25 mg VO 8/8h se necessário por poucos dias
+ALERTA GESTACAO: pode ser usada na gestação para náusea quando indicada.
+Ref: Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Amitriptilina — Antidepressivo Tricíclico | USO ORAL | Comprimido 10 mg, 25 mg ou 75 mg
+Preparo: Anticolinérgico, QT, hipotensão; letal em overdose
+- Dor neuropática / profilaxia enxaqueca: 10–25 mg VO à noite, titular até 50–75 mg/dia conforme tolerância
+ALERTA GESTACAO: usar menor dose eficaz; risco neonatal próximo ao parto.
+Ref: NeuPSIG/ABN; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Metformina — Biguanida Antidiabética | USO ORAL | Comp. 500 mg ou 850 mg | XR 500 mg
+Preparo: Com alimento; suspender em doença aguda/contraste se risco renal
+- DM2: 500 mg VO 1x/dia com alimento, titular até 500–850 mg 2–3x/dia
+ALERTA GESTACAO: pode ser usada na gestação em DMG/DM2 selecionada conforme obstetrícia (insulina é padrão).
+Ref: SBD, Diretriz da Sociedade Brasileira de Diabetes; MS, PCDT DM2; MS, PCDT DM2
+
+## Gliclazida — Sulfonilureia | USO ORAL | Comp. liberação modificada 30 mg ou 60 mg
+Preparo: Hipoglicemia, sobretudo idoso/refeição irregular
+- DM2: 30–60 mg VO 1x/dia no café da manhã, titular até 120 mg/dia
+ALERTA GESTACAO: evitar na gestação — insulina é o padrão.
+Ref: SBD, Diretriz da Sociedade Brasileira de Diabetes; MS, PCDT DM2; MS, PCDT DM2
+
+## Glibenclamida — Sulfonilureia | USO ORAL | Comprimido 5 mg
+Preparo: Hipoglicemia prolongada em idoso/DRC — preferir gliclazida no idoso
+- DM2: 2,5–5 mg VO 1x/dia no café, titular até 20 mg/dia dividida
+ALERTA GESTACAO: evitar na gestação — insulina é o padrão.
+Ref: SBD, Diretriz da Sociedade Brasileira de Diabetes; MS, PCDT DM2; MS, PCDT DM2
+
+## Glimepirida — Sulfonilureia | USO ORAL | Comprimido 1 mg, 2 mg ou 4 mg
+Preparo: Hipoglicemia; tomar com café da manhã
+- DM2: 1–2 mg VO 1x/dia, titular até 6–8 mg/dia
+ALERTA GESTACAO: evitar na gestação — insulina é o padrão.
+Ref: SBD, Diretriz da Sociedade Brasileira de Diabetes; MS, PCDT DM2; ADA, Standards of Care in Diabetes (American Diabetes Association)
+
+## Sitagliptina — Inibidor DPP-4 | USO ORAL | Comprimido 50 mg ou 100 mg
+Preparo: Ajustar por função renal; baixo risco hipoglicemia isolada
+- DM2: 100 mg VO 1x/dia (ajustar rim)
+ALERTA GESTACAO: evitar na gestação — insulina é o padrão.
+Ref: SBD, Diretriz da Sociedade Brasileira de Diabetes; MS, PCDT DM2; ADA, Standards of Care in Diabetes (American Diabetes Association)
+
+## Dapagliflozina — Inibidor SGLT2 | USO ORAL | Comprimido 10 mg
+Preparo: Infecção genital, depleção volume; pausar em doença aguda/jejum (cetoacidose euglicêmica)
+- DM2 / IC / DRC com albuminúria: 10 mg VO 1x/dia pela manhã
+ALERTA GESTACAO: evitar na gestação.
+Ref: SBD, Diretriz da Sociedade Brasileira de Diabetes; MS, PCDT DM2; ADA, Standards of Care in Diabetes (American Diabetes Association); SBC, IC
+
+## Empagliflozina — Inibidor SGLT2 | USO ORAL | Comprimido 10 mg ou 25 mg
+Preparo: Mesmas cautelas de classe
+- DM2 / IC: 10 mg VO 1x/dia (IC/DRC) ou 10–25 mg/dia (DM2)
+ALERTA GESTACAO: evitar na gestação.
+Ref: SBD, Diretriz da Sociedade Brasileira de Diabetes; MS, PCDT DM2; ADA, Standards of Care in Diabetes (American Diabetes Association); SBC, IC
+
+## Insulina Humana NPH — Insulina Basal Intermediária | USO SUBCUTÂNEO | Frasco/caneta 100 UI/mL
+Preparo: Rodiziar locais; hipoglicemia; não misturar na mesma seringa com análogos
+- DM1/DM2 basal: 10 UI ou 0,1–0,2 UI/kg SC à noite, titular por glicemia de jejum
+ALERTA GESTACAO: insulina é o tratamento padrão na gestação.
+Ref: SBD, Diretriz da Sociedade Brasileira de Diabetes; MS, PCDT DM2; ADA, Standards of Care in Diabetes (American Diabetes Association)
+
+## Insulina Glargina — Insulina Basal Longa | USO SUBCUTÂNEO | Caneta/frasco 100 UI/mL
+Preparo: 1x/dia no mesmo horário; não misturar
+- Diabetes basal: 10 UI ou 0,1–0,2 UI/kg SC 1x/dia, titular por jejum
+ALERTA GESTACAO: pode ser usada na gestação quando indicada (NPH/detemir têm mais dados).
+Ref: SBD, Diretriz da Sociedade Brasileira de Diabetes; MS, PCDT DM2; ADA, Standards of Care in Diabetes (American Diabetes Association)
+
+## Insulina Asparte — Insulina Rápida Análoga | USO SUBCUTÂNEO | Caneta/frasco 100 UI/mL
+Preparo: Aplicar 0–15 min antes da refeição; correção conforme esquema
+- Bolus refeição/correção: Dose por carboidrato e fator de correção individualizados
+ALERTA GESTACAO: pode ser usada na gestação quando indicada.
+Ref: SBD, Diretriz da Sociedade Brasileira de Diabetes; MS, PCDT DM2; ADA, Standards of Care in Diabetes (American Diabetes Association)
+
+## Levotiroxina — Hormônio Tireoidiano | USO ORAL | Comp. 25 mcg, 50 mcg, 75 mcg, 100 mcg ou 125 mcg
+Preparo: Jejum, 30–60 min antes do café; espaçar ferro/cálcio/IBP; TSH 6–8 semanas após ajuste
+- Hipotireoidismo: 1,6 mcg/kg VO 1x/dia em jejum (menor em idoso/cardiopata), titular por TSH
+ALERTA GESTACAO: manter e frequentemente aumentar dose na gestação; monitorar TSH por trimestre.
+Ref: SBEM, hipotireoidismo; ATA, hypothyroidism
+
+## Metimazol (Tiamazol) — Antitireoidiano | USO ORAL | Comprimido 5 mg ou 10 mg
+Preparo: Agranulocitose: febre/dor de garganta = hemograma urgente
+- Hipertireoidismo / Graves: 10–30 mg VO 1x/dia conforme gravidade, titular por T4L/TSH
+ALERTA GESTACAO: evitar no 1º trimestre (embriopatia) — PTU no 1º trimestre, depois trocar.
+Ref: SBEM/ATA, hyperthyroidism
+
+## Propiltiouracila (PTU) — Antitireoidiano | USO ORAL | Comprimido 100 mg
+Preparo: Hepatotoxicidade; preferido no 1º trimestre e crise tireotóxica
+- Hipertireoidismo 1º trimestre / crise tireotóxica: 100 mg VO 8/8h, titular conforme quadro/especialista
+ALERTA GESTACAO: preferido no 1º trimestre; depois geralmente troca para metimazol.
+Ref: SBEM/ATA, hyperthyroidism
+
+## Desmopressina (DDAVP) — Análogo de Vasopressina | USO NASAL TÓPICO / INTRAVENOSO / ORAL | Spray nasal 10 mcg/jato | Ampola 4 mcg/mL | Comp. 0,1 mg
+Preparo: Hiponatremia: restringir líquido conforme orientação; monitorar Na
+- Diabetes insipido central: 10–20 mcg nasal 1–2x/dia ou 0,1 mg VO 8/8–12/12h, titular
+- Doença de von Willebrand leve / uremia (procedimento): 0,3 mcg/kg IV em 30 min conforme hematologia
+Ref: Endocrine Society, diabetes insipidus; ASH, von Willebrand
+
+## Alendronato de Sódio — Bifosfonato | USO ORAL | Comprimido 70 mg (semanal)
+Preparo: Jejum com copo cheio de água, não deitar/comer por 30 min; corrigir vit. D/cálcio e saúde bucal
+- Osteoporose: 70 mg VO 1x/semana em jejum
+ALERTA GESTACAO: evitar na gestação.
+Ref: SBEM/ABRASSO, osteoporose
+
+## Colecalciferol (Vitamina D3) — Vitamina D | USO ORAL | Cápsula/gotas 1.000 UI, 2.000 UI ou 7.000 UI
+Preparo: Dose por 25-OH-vitamina D e risco; evitar megadose sem monitorar cálcio
+- Deficiência/insuficiência: 1.000–2.000 UI VO 1x/dia ou esquema semanal equivalente, reavaliar em 3 meses
+ALERTA GESTACAO: pode ser usada na gestação na dose recomendada.
+Ref: SBEM, vitamina D; Endocrine Society
+
+## Hidrocortisona Creme 1% — Corticoide Tópico Fraco | USO TÓPICO | Bisnaga creme 10 mg/g
+Preparo: Camada fina; face/dobras por curto prazo
+- Dermatite leve face/dobras: Aplicar camada fina 1–2x/dia por até 7 dias
+ALERTA GESTACAO: preferido na gestação quando corticoide tópico é necessário.
+Ref: SBD, dermatites; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Betametasona Creme 0,1% — Corticoide Tópico Potente | USO TÓPICO | Bisnaga creme 1 mg/g
+Preparo: Não prolongar em face/dobras/genitais
+- Dermatite/eczema corpo: Camada fina 1–2x/dia por 7–14 dias
+ALERTA GESTACAO: evitar área extensa/prolongada na gestação.
+Ref: SBD, dermatites; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Mometasona Creme 0,1% — Corticoide Tópico Potente | USO TÓPICO | Bisnaga creme 1 mg/g
+Preparo: 1x/dia costuma bastar
+- Dermatite/eczema: Camada fina 1x/dia por 7–14 dias
+Ref: SBD, dermatites; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Clobetasol Creme/Pomada 0,05% — Corticoide Tópico Ultrapotente | USO TÓPICO | Bisnaga 0,5 mg/g
+Preparo: Máx. 2 semanas seguidas e área limitada; não face/dobras
+- Psoríase/dermatose localizada grave: Camada fina 1–2x/dia por até 14 dias, depois reduzir
+ALERTA GESTACAO: evitar na gestação salvo área mínima e especialista.
+Ref: SBD, psoríase; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Ureia Creme 10% — Emoliente / Queratolítico Leve | USO TÓPICO | Pote/bisnaga 100 mg/g
+Preparo: Arde em pele fissurada
+- Xerose / dermatite atópica manutenção: Aplicar 2–3x/dia, sobretudo após banho
+ALERTA GESTACAO: pode ser usada na gestação.
+Ref: SBD, dermatite atópica
+
+## Sulfadiazina de Prata 1% — Antimicrobiano Tópico — Queimadura | USO TÓPICO | Pote creme 10 mg/g
+Preparo: Trocar curativo conforme protocolo de queimados; leucopenia transitória
+- Queimadura de 2º grau (curativo): Camada de 3–5 mm sobre área limpa, curativo conforme protocolo
+ALERTA GESTACAO: evitar próximo ao termo e em recém-nascido (kernicterus).
+Ref: MS/SBQueimaduras; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Mupirocina Pomada 2% — Antibiótico Tópico | USO TÓPICO | Bisnaga pomada 20 mg/g
+Preparo: Não prolongar (resistência)
+- Impetigo localizado: Camada fina 3x/dia por 5–7 dias
+- Descolonização MRSA nasal: Aplicar nas narinas 2–3x/dia por 5 dias conforme protocolo
+Ref: IDSA, diretrizes de doenças infecciosas (idsociety.org); SBD
+
+## Neomicina + Bacitracina Pomada — Antibiótico Tópico | USO TÓPICO | Bisnaga pomada
+Preparo: Dermatite de contato à neomicina é comum; ferida limpa muitas vezes só precisa vaselina/curativo
+- Ferida superficial contaminada: Camada fina 1–3x/dia por poucos dias
+Ref: Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Aciclovir Creme 5% — Antiviral Tópico | USO TÓPICO | Bisnaga creme 50 mg/g
+Preparo: Iniciar no pródromo; não substitui oral no zóster/genital grave
+- Herpes labial: Aplicar 5x/dia por 5 dias, iniciar cedo
+ALERTA GESTACAO: pode ser usado na gestação em lesão labial localizada.
+Ref: Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Clotrimazol Creme 1% — Antifúngico Tópico | USO TÓPICO / VAGINAL | Bisnaga creme 10 mg/g | Creme vaginal
+Preparo: Continuar 1 semana após melhora na tínea
+- Tínea corporis/cruris: Camada fina 2x/dia por 2–4 semanas
+- Candidíase vulvovaginal: Creme vaginal 1 aplicador à noite por 7 dias
+ALERTA GESTACAO: tópico vaginal pode ser usado na gestação.
+Ref: SBD/FEBRASGO; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Permetrina 5% Creme / 1% Loção — Escabicida / Pediculicida | USO TÓPICO | Creme 50 mg/g | Loção 10 mg/mL
+Preparo: Corpo todo à noite e lavar após 8–14 h (escabiose)
+- Escabiose: Creme 5% corpo todo à noite, repetir em 7 dias; tratar contatos
+- Pediculose: Loção 1% conforme bula + pente fino, repetir 7–9 dias
+ALERTA GESTACAO: pode ser usada na gestação quando indicada.
+Ref: CDC/SBD, escabiose e pediculose
+
+## Adapaleno Gel 0,1% — Retinoide Tópico — Acne | USO TÓPICO | Bisnaga gel 1 mg/g
+Preparo: À noite, camada fina; fotoproteção diurna; irritação inicial
+- Acne vulgar: Aplicar à noite no rosto todo afetado, avaliar em 8–12 semanas
+ALERTA GESTACAO: evitar na gestação (retinoide tópico, por precaução).
+Ref: SBD/AAD, acne
+
+## Peróxido de Benzoíla Gel — Antimicrobiano Tópico — Acne | USO TÓPICO | Gel 25 mg/g ou 50 mg/g
+Preparo: Descolore tecido/cabelo; irritação
+- Acne inflamatória: Camada fina 1–2x/dia
+ALERTA GESTACAO: pode ser usado na gestação em área limitada.
+Ref: SBD/AAD, acne
+
+## Isotretinoína Oral — Retinoide Sistêmico — Acne Grave | USO ORAL | Cápsula 10 mg ou 20 mg
+Preparo: Só dermatologista: contracepção rigorosa, lípides/fígado, humor, mucosas
+- Acne grave/refratária: 0,5 mg/kg VO 1x/dia com alimento, titular por dermatologia até dose cumulativa
+ALERTA GESTACAO: ABSOLUTAMENTE contraindicada na gestação (teratogênica); contracepção antes, durante e após conforme bula.
+Ref: SBD/AAD, acne; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Tobramicina Colírio 0,3% — Antibiótico Oftálmico | USO TÓPICO OFTÁLMICO | Frasco colírio 3 mg/mL
+Preparo: Não compartilhar frasco; suspender lente de contato
+- Conjuntivite bacteriana: 1 gota no olho afetado 4/4h por 5–7 dias
+Ref: AAO, conjunctivitis; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Ciprofloxacino Colírio/Otológico 0,3% — Quinolona Tópica Oftálmica/Otológica | USO TÓPICO OFTÁLMICO / OTOLÓGICO | Frasco 3 mg/mL
+Preparo: Úlcera de córnea e otite externa com perfuração: avaliação especializada
+- Conjuntivite bacteriana usuário de lente: 1 gota 4/4h por 5–7 dias, sem lente
+- Otite externa: 3 gotas no ouvido 12/12h por 7 dias
+Ref: AAO/AAO-HNS; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Dexametasona Colírio 0,1% — Corticoide Oftálmico | USO TÓPICO OFTÁLMICO | Frasco colírio 1 mg/mL
+Preparo: SÓ com oftalmologia: herpes, glaucoma, catarata, infecção
+- Inflamação ocular selecionada: 1 gota conforme prescrição oftalmológica e pressão intraocular
+Ref: AAO; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Hipromelose (Lágrima Artificial) — Lubrificante Ocular | USO TÓPICO OFTÁLMICO | Frasco colírio 3–5 mg/mL
+Preparo: Sem conservante se uso muito frequente/lente
+- Olho seco / conjuntivite viral: 1 gota 4–6x/dia se necessário
+ALERTA GESTACAO: segura na gestação.
+Ref: AAO, dry eye/conjunctivitis
+
+## Timolol Colírio 0,5% — Betabloqueador Oftálmico — Glaucoma | USO TÓPICO OFTÁLMICO | Frasco colírio 5 mg/mL
+Preparo: Absorção sistêmica: cautela asma/bradicardia; ocluir ponto lacrimal
+- Glaucoma de ângulo aberto: 1 gota 12/12h conforme oftalmologia
+Ref: AAO, glaucoma; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Latanoprosta Colírio 0,005% — Análogo de Prostaglandina — Glaucoma | USO TÓPICO OFTÁLMICO | Frasco colírio 50 mcg/mL
+Preparo: À noite; hiperemia, crescimento de cílios, escurecimento íris
+- Glaucoma / hipertensão ocular: 1 gota à noite no olho afetado
+ALERTA GESTACAO: evitar na gestação salvo oftalmologia (prostaglandina).
+Ref: AAO, glaucoma; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Polimixina B + Neomicina + Hidrocortisona Otológica — Antibiótico + Corticoide Otológico | USO TÓPICO OTOLÓGICO | Frasco gotas otológicas
+Preparo: Não usar se perfuração timpânica suspeita (ototoxicidade da neomicina)
+- Otite externa aguda: 3–4 gotas no ouvido 8/8h por 7 dias, manter ouvido seco
+Ref: AAO-HNS, otitis externa; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Ácido Fólico — Vitamina B9 | USO ORAL | Comp. 0,4 mg ou 5 mg
+Preparo: Dose alta só em alto risco/deficiência
+- Pré-concepção e 1º trimestre: 0,4 mg VO 1x/dia (5 mg se alto risco para defeito de tubo neural)
+- Deficiência de folato: 5 mg VO 1x/dia por 4 meses conforme causa
+ALERTA GESTACAO: indicado na gestação.
+Ref: MS/FEBRASGO, pré-natal; OMS
+
+## Cianocobalamina (Vitamina B12) — Vitamina B12 | USO INTRAMUSCULAR / ORAL | Ampola 1.000 mcg/mL | Comp. 1.000 mcg
+Preparo: Investigar causa (perniciosa, vegano, metformina, cirurgia bariátrica)
+- Deficiência de B12: 1.000 mcg IM 1x/semana por 4 semanas, depois mensal; ou 1.000 mcg VO/dia se absorção preservada
+ALERTA GESTACAO: pode ser usada na gestação quando indicada.
+Ref: ASH/BSH, B12 deficiency; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Sacarato de Hidróxido Férrico IV — Ferro Intravenoso | USO INTRAVENOSO | Ampola 100 mg/5 mL
+Preparo: Infundir lento com monitorização; não misturar; cálculo por Hb/peso
+- Anemia ferropriva sem resposta/intolerância oral: 100–200 mg IV por sessão, dose total calculada por Hb e peso
+ALERTA GESTACAO: pode ser usado na gestação (2º/3º trimestre) quando indicado.
+Ref: MS/ASH, anemia ferroprífica; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Epoetina Alfa — Agente Estimulador de Eritropoiese | USO SUBCUTÂNEO / INTRAVENOSO | Seringa 4.000 UI ou 10.000 UI
+Preparo: Monitorar Hb, ferro, PA; alvo Hb individualizado (não normalizar)
+- Anemia da DRC: Dose por peso/Hb com nefrologia, SC 1–3x/semana
+Ref: KDIGO, anemia in CKD; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Finasterida — Inibidor 5-Alfa-Redutase | USO ORAL | Comp. 5 mg (HPB) ou 1 mg (alopecia)
+Preparo: Efeito em meses; reduz PSA ~50% (dobrar valor); disfunção sexual
+- Hiperplasia prostática benigna: 5 mg VO 1x/dia
+ALERTA GESTACAO: contraindicada na gestação; gestante não deve manipular comprimido partido/esmagado.
+Ref: AUA/EAU, BPH; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Oxibutinina — Anticolinérgico Vesical | USO ORAL | Comprimido 5 mg
+Preparo: Boca seca, constipação, cognição em idoso
+- Bexiga hiperativa: 5 mg VO 8/8–12/12h
+Ref: AUA/EAU, overactive bladder; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Sildenafila — Inibidor PDE5 | USO ORAL | Comp. 25 mg, 50 mg ou 100 mg
+Preparo: NUNCA com nitrato; cautela cardiopatia/hipotensão
+- Disfunção erétil: 50 mg VO 1 h antes da relação (máx. 1x/dia), ajustar 25–100 mg
+Ref: AUA/EAU, erectile dysfunction; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Tadalafila — Inibidor PDE5 | USO ORAL | Comp. 5 mg, 10 mg ou 20 mg
+Preparo: NUNCA com nitrato; meia-vida longa
+- Disfunção erétil / HPB: 5 mg VO 1x/dia (diário/HPB) ou 10–20 mg antes da relação
+Ref: AUA/EAU; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Estriol Creme Vaginal — Estrogênio Vaginal Tópico | USO VAGINAL | Creme 1 mg/g com aplicador
+Preparo: Absorção sistêmica baixa; sangramento pós-menopausa exige investigação
+- Atrofia vulvovaginal menopausa: 1 aplicador vaginal à noite por 2–3 semanas, depois 2x/semana manutenção
+ALERTA GESTACAO: não usar na gestação.
+Ref: FEBRASGO, climatério; NAMS
+
+## Levonorgestrel + Etinilestradiol — Anticoncepcional Oral Combinado | USO ORAL | Comp. 0,15 mg/0,03 mg (21 ou 28 comp.)
+Preparo: Triar contraindicações (enxaqueca com aura, tabagismo ≥35 anos, HAS, trombose, câncer de mama)
+- Contracepção: 1 comp. VO 1x/dia no mesmo horário, conforme cartela e critérios de elegibilidade OMS
+ALERTA GESTACAO: suspender se gestação confirmada.
+Ref: FEBRASGO/MS, contracepção; OMS, medical eligibility criteria
+
+## Levonorgestrel Emergência 1,5 mg — Contracepção de Emergência | USO ORAL | Comprimido 1,5 mg
+Preparo: Quanto antes, até 72 h (eficácia cai com tempo e IMC alto); DIU de cobre é mais eficaz até 5 dias
+- Contracepção de emergência: 1,5 mg VO dose única o quanto antes após relação desprotegida
+ALERTA GESTACAO: não interrompe gestação estabelecida; testar se atraso menstrual.
+Ref: FEBRASGO/MS, contracepção de emergência; OMS
+
+## Metronidazol Gel Vaginal 0,75% — Antimicrobiano Vaginal | USO VAGINAL | Bisnaga gel 7,5 mg/g com aplicadores
+Preparo: Evitar álcool; tratar parceiro só se tricomoníase
+- Vaginose bacteriana: 1 aplicador vaginal à noite por 5 dias
+ALERTA GESTACAO: pode ser usado na gestação quando indicado.
+Ref: FEBRASGO/CDC, vaginose bacteriana
+
+## Fenazopiridina — Analgésico Urinário | USO ORAL | Comprimido 100 mg ou 200 mg
+Preparo: Urina laranja; máx. 2 dias; evitar em DRC/hepática
+- Disúria intensa na cistite: 200 mg VO 8/8h por até 2 dias, junto ao antibiótico
+Ref: Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Cloreto de Sódio 3% (Salina Hipertônica) — Solução Hipertônica | USO INTRAVENOSO | Frasco 100–500 mL / ampola
+Preparo: Acesso central preferencial e monitorização; corrigir Na devagar (mielinólise)
+- Hiponatremia sintomática grave: Bolus 100–150 mL IV em 10–20 min, repetir e dosar Na conforme protocolo
+- Hipertensão intracraniana/herniação: Bolus conforme neurointensivo
+Ref: ESICM/Endocrine Society, hyponatremia; Neurocritical Care Society
+
+## Glicose 5% — Solução Glicosada | USO INTRAVENOSO | Frasco/bolsa 250–1000 mL
+Preparo: Hipotônica após metabolizar: cuidado hiponatremia, sobretudo criança/SIADH
+- Manutenção / veículo / hipoglicemia leve: Taxa conforme balanço, eletrólitos e glicemia
+Ref: NICE IV fluids; MS, hidratação venosa
+
+## Manitol 20% — Diurético Osmótico | USO INTRAVENOSO | Frasco 250 mL (200 mg/mL)
+Preparo: Monitorar osmolaridade, rim, eletrólitos e PA; cristaliza no frio
+- Hipertensão intracraniana aguda: 0,5–1 g/kg IV em 15–30 min conforme neurointensivo
+Ref: Neurocritical Care Society; Brain Trauma Foundation
+
+## Cloreto de Cálcio 10% — Eletrólito / Estabilizador de Membrana | USO INTRAVENOSO | Ampola 10 mL (100 mg/mL)
+Preparo: Acesso central/veia calibrosa (necrose se extravasar); 3x cálcio do gluconato
+- Hipercalemia com alteração ECG / hipocalcemia sintomática: 10 mL IV lento com monitorização, repetir conforme ECG/cálcio
+Ref: AHA, hipercalemia/PCR; KDIGO
+
+## Fosfato de Potássio — Repositor de Fosfato/Potássio | USO INTRAVENOSO | Ampola (concentração conforme fabricante)
+Preparo: Diluir e infundir lento; monitorar Ca, fosfato, K e rim
+- Hipofosfatemia grave / síndrome de realimentação: Dose por fosfato sérico e peso conforme protocolo, infusão lenta
+Ref: ASPEN, refeeding; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Cloreto de Potássio Oral — Repositor Oral de Potássio | USO ORAL | Xarope 60 mg/mL | Comp. liberação prolongada 600 mg
+Preparo: Tomar com alimento/água; irritação GI
+- Hipocalemia leve-moderada com via oral viável: 40–100 mEq/dia VO divididos, rechecar K/Mg
+Ref: KDIGO/Endocrine, hipocalemia; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Acetazolamida — Inibidor Anidrase Carbônica | USO ORAL / INTRAVENOSO | Comp. 250 mg | Frasco-ampola 500 mg
+Preparo: Acidose metabólica, hipocalemia, parestesia; sulfa
+- Glaucoma agudo (adjuvante): 500 mg VO/IV dose única, depois 250 mg 6/6h conforme oftalmologia
+- Alcalose metabólica com hipercapnia selecionada: 250–500 mg VO/IV 12/12h com gasometria/eletrólitos
+ALERTA GESTACAO: evitar no 1º trimestre salvo indicação especializada.
+Ref: AAO, glaucoma; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Remifentanil — Opioide Ultracurto IV | USO INTRAVENOSO | Frasco-ampola 2 mg ou 5 mg
+Preparo: BIC com monitorização; rigidez torácica em bolus rápido; hiperalgesia
+- Sedoanalgesia UTI / anestesia: 0,05–0,2 mcg/kg/min BIC, titular por dor/sedação
+Ref: SCCM, PADIS guidelines; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Vecurônio — Bloqueador Neuromuscular | USO INTRAVENOSO | Frasco-ampola 4 mg ou 10 mg
+Preparo: Garantir via aérea/ventilação e sedação antes; monitorar TOF
+- Bloqueio neuromuscular UTI/anestesia: 0,08–0,1 mg/kg IV bolus; infusão 0,8–1,2 mcg/kg/min se indicado
+Ref: SCCM, neuromuscular blockade; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Atracúrio — Bloqueador Neuromuscular | USO INTRAVENOSO | Ampola 25 mg ou 50 mg
+Preparo: Libera histamina; degradação de Hofmann (útil em disfunção hepatorrenal)
+- Bloqueio neuromuscular: 0,4–0,5 mg/kg IV bolus; infusão 5–10 mcg/kg/min se indicado
+Ref: SCCM; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Sugamadex — Reversor de Rocurônio/Vecurônio | USO INTRAVENOSO | Ampola 200 mg/2 mL
+Preparo: Reduz eficácia de anticoncepcional hormonal por 7 dias; anafilaxia rara
+- Reversão de bloqueio por rocurônio: 2–4 mg/kg IV conforme profundidade (TOF); 16 mg/kg em reversão imediata
+Ref: Bula ANVISA do produto (consulta em bulas.anvisa.gov.br); ASA, neuromuscular blockade
+
+## Neostigmina — Anticolinesterásico | USO INTRAVENOSO | Ampola 0,5 mg/mL
+Preparo: Associar atropina/glicopirrolato (bradicardia, secreção)
+- Reversão de bloqueio neuromuscular: 0,04–0,07 mg/kg IV com atropina, conforme TOF
+Ref: ASA, neuromuscular blockade; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Fenilefrina — Vasopressor Alfa-1 | USO INTRAVENOSO | Ampola 10 mg/mL
+Preparo: Bradicardia reflexa; útil em hipotensão por vasodilatação/raquianestesia
+- Hipotensão aguda: 50–200 mcg IV bolus ou BIC 0,5–3 mcg/kg/min, titular por PAM
+ALERTA GESTACAO: vasopressor aceito na cesárea/raquianestesia.
+Ref: Surviving Sepsis Campaign; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Metaraminol — Vasopressor | USO INTRAVENOSO | Ampola 10 mg/mL
+Preparo: Bolus pequenos com monitorização de PA
+- Hipotensão aguda (ponte): 0,5–1 mg IV bolus, repetir conforme PAM enquanto prepara BIC
+Ref: Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Efedrina — Simpatomimético | USO INTRAVENOSO | Ampola 50 mg/mL
+Preparo: Taquifilaxia; aumenta FC e PA
+- Hipotensão com bradicardia (anestesia): 5–10 mg IV bolus, repetir conforme resposta
+ALERTA GESTACAO: usada em hipotensão pós-raquianestesia obstétrica.
+Ref: Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Dopamina — Catecolamina Dose-Dependente | USO INTRAVENOSO | Ampola 50 mg/10 mL
+Preparo: Mais arritmia que noradrenalina; extravasamento necrosa
+- Choque/bradicardia sintomática selecionada: 5–20 mcg/kg/min BIC, titular por PAM/FC
+Ref: Surviving Sepsis Campaign; AHA, bradicardia
+
+## Milrinona — Inodilatador PDE3 | USO INTRAVENOSO | Ampola 20 mg/20 mL
+Preparo: Hipotensão e arritmia; ajustar rim; meia-vida longa
+- Choque cardiogênico / IC avançada: 0,125–0,375 mcg/kg/min BIC sem bolus, com monitorização
+Ref: SBC, insuficiência cardíaca; AHA cardiogenic shock
+
+## Azul de Metileno — Vasopressor de Resgate / Antídoto Meta-Hb | USO INTRAVENOSO | Ampola 10 mg/mL (1%)
+Preparo: Interfere oximetria; risco serotoninérgico e hemólise em G6PD
+- Vasoplegia refratária / metemoglobinemia: 1–2 mg/kg IV em 20–60 min conforme indicação/especialista
+Ref: Surviving Sepsis Campaign (resgate); toxicologia
+
+## Bupivacaína — Anestésico Local | USO INTRATECAL / TÓPICO INFILTRAÇÃO | Ampola 0,5% com/sem glicose ou vasoconstritor
+Preparo: Cardiotoxicidade em dose IV acidental: emulsão lipídica disponível
+- Raquianestesia / bloqueio / infiltração: Dose e concentração conforme técnica e anestesiologista; respeitar máx. por peso
+ALERTA GESTACAO: usada em raquianestesia obstétrica.
+Ref: SBA, Sociedade Brasileira de Anestesiologia; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Ropivacaína — Anestésico Local | USO PERIDURAL / INFILTRAÇÃO | Ampola 0,2%, 0,5% ou 0,75%
+Preparo: Menor cardiotoxicidade que bupivacaína; ainda assim monitorar
+- Bloqueio periférico/peridural: Concentração e volume conforme técnica e anestesiologista
+Ref: SBA; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+
+## Hidroxicloroquina — Antimalárico / Imunomodulador | USO ORAL | Comprimido 400 mg
+Preparo: Retinopatia: dose por peso real e rastreio oftalmológico; QT
+- Lúpus / artrite reumatoide: 200–400 mg VO 1x/dia (≤5 mg/kg/dia), com reumatologia
+ALERTA GESTACAO: pode e deve ser mantida na gestação com lúpus quando indicada.
+Ref: SBR, Sociedade Brasileira de Reumatologia; ACR
+
+## Metotrexato — Antimetabólito / Imunossupressor | USO ORAL / INTRAMUSCULAR | Comp. 2,5 mg | Frasco-ampola 50 mg
+Preparo: Semanal (não diário!) em reumato; ácido fólico, hemograma/fígado/rim
+- Artrite reumatoide/psoríase: 7,5–25 mg VO/SC 1x/SEMANA com folato, conforme especialista
+- Gestação ectópica selecionada: 50 mg/m² IM dose única conforme critérios e beta-hCG seriado
+ALERTA GESTACAO: TERATOGÊNICO e abortivo — contraindicado na gestação, exceto ectópica como tratamento.
+Ref: SBR/ACR; FEBRASGO, gestação ectópica
+
 ================ MODELOS DE EVOLUCAO / DOCUMENTOS ================
 
 ## Evolução Sala Vermelha — Atendimento Inicial (ABCDE) (Emergência / UTI)
@@ -1451,4 +2920,235 @@ REALIZO PRESCRIÇÃO DE MEDICAÇÕES DE [USO CONTÍNUO / HOSPITAL-DIA] PRESCRITA
 MEDICAÇÕES RENOVADAS: [LISTAR FÁRMACO, DOSE, POSOLOGIA E QUANTIDADE]
 Ref: MS, atenção primária e uso racional de medicamentos
 
-Fim — Guia Master MedMuse v2026.12.23. Atualizacao: editar a base no Plantao_Pro (docs/guia-master/README.md) e regenerar este texto.
+## Exame Físico — Geral Completo (Modelo) (Enfermaria)
+EXAME FÍSICO GERAL
+Estado geral: [bom / regular / mau], consciente, orientado(a) no tempo e espaço, [eupneico / taquipneico], [afebril / febril], hidratado(a), corado(a), [anictérico / ictérico +/4+], [acianótico / cianótico], sem edemas.
+Sinais vitais: PA [xxx/xx] mmHg | FC [xx] bpm | FR [xx] irpm | SpO2 [xx]% em [ar ambiente / O2 ___ L/min] | Tax [xx,x] °C | HGT [xxx] mg/dL | Dor [x]/10.
+Pele e fâneros: [íntegra, sem lesões / descrever lesões, turgor e elasticidade].
+Cabeça e pescoço: pupilas [isocóricas e fotorreagentes], mucosas [úmidas e coradas], orofaringe [sem hiperemia/exsudato], tireoide [não palpável / aumentada], linfonodos cervicais [não palpáveis], jugulares [sem turgência], carótidas [simétricas, sem sopro].
+Aparelho cardiovascular: [ver modelo específico].
+Aparelho respiratório: [ver modelo específico].
+Abdome: [ver modelo específico].
+Neurológico: [ver modelo específico].
+Extremidades: pulsos periféricos [presentes e simétricos], perfusão capilar [< 2 s], panturrilhas [livres, sem empastamento], edemas [ausentes / +/4+ bilateral].
+Ref: CFM, Resolução 1.638/2002 (prontuário); semiologia clínica (Porto/Bates)
+
+## Exame Físico — Cardiovascular (Enfermaria)
+EXAME FÍSICO CARDIOVASCULAR
+Inspeção/palpação: ictus cordis [no 5º EIC, linha hemiclavicular, 2 polpas digitais / deslocado], sem frêmitos, sem abaulamentos precordiais.
+Ausculta: ritmo [regular / irregular], bulhas [normofonéticas em 2 tempos / B3 / B4], [sem sopros / sopro sistólico ___/6+ em foco ___, com irradiação para ___], sem atrito pericárdico.
+Pulsos: carotídeo, radial, femoral, poplíteo, tibial posterior e pedioso [presentes, simétricos, amplitude normal].
+Perfusão: TEC [< 2 s], extremidades [aquecidas / frias], PA [xxx/xx] mmHg em [MSD/MSE], FC [xx] bpm.
+Congestão: jugulares [sem turgência a 45° / turgidas], fígado [não palpável / palpável a ___ cm do RCD, doloroso], edema de MMII [ausente / +/4+], refluxo hepatojugular [negativo / positivo].
+Ref: CFM, Resolução 1.638/2002; SBC, diretrizes de insuficiência cardíaca e valvopatias
+
+## Exame Físico — Respiratório (Enfermaria)
+EXAME FÍSICO RESPIRATÓRIO
+Inspeção: tórax [simétrico, sem abaulamentos/retrações], FR [xx] irpm, padrão [eupneico / taquipneico / uso de musculatura acessória / tiragem], SpO2 [xx]% em [ar ambiente / O2 ___].
+Palpação: expansibilidade [simétrica / reduzida à ___], frêmito toracovocal [presente e simétrico / aumentado / abolido em ___], sem enfisema subcutâneo.
+Percussão: som [claro pulmonar bilateral / macicez em ___ / hipersonoridade].
+Ausculta: murmúrio vesicular [presente bilateralmente / reduzido/abolido em ___], ruídos adventícios: [ausentes / crepitações finas em bases / sibilos difusos / roncos], sem atrito pleural.
+Ref: CFM, Resolução 1.638/2002; SBPT, semiologia respiratória
+
+## Exame Físico — Abdominal (Enfermaria)
+EXAME FÍSICO ABDOMINAL
+Inspeção: abdome [plano / globoso / distendido], [simétrico], cicatrizes [ausentes / descrever], sem circulação colateral, sem peristalse visível.
+Ausculta: ruídos hidroaéreos [presentes, normoativos / aumentados / ausentes], sem sopros.
+Palpação superficial: [flácido / tenso], [indolor / doloroso em ___], sem defesa muscular, sem massas palpáveis.
+Palpação profunda: fígado [não palpável / palpável a ___ cm do RCD, borda ___], baço [não palpável], Murphy [negativo / positivo], Blumberg [negativo / positivo em ___], Giordano [negativo / positivo à ___].
+Percussão: timpanismo [preservado], hepatimetria [___ cm], macicez móvel [ausente / presente], piparote [negativo].
+Região inguinal: sem hérnias palpáveis. Toque retal: [não realizado / descrever se indicado].
+Ref: CFM, Resolução 1.638/2002; semiologia clínica (Porto)
+
+## Exame Físico — Neurológico (Enfermaria)
+EXAME NEUROLÓGICO
+Consciência: Glasgow [15] (AO [4] RV [5] RM [6]), orientado(a) [tempo/espaço/pessoa], linguagem [preservada / afasia ___], atenção e memória [preservadas].
+Nervos cranianos: pupilas [isocóricas, fotorreagentes, ___ mm], motricidade ocular [preservada], face [simétrica], língua [centrada], palato [eleva simetricamente].
+Motricidade: força grau [5] nos quatro membros [ou descrever déficit por segmento], tônus [normal], trofismo [preservado], sem movimentos involuntários.
+Sensibilidade: tátil, dolorosa e proprioceptiva [preservadas / alteradas em ___].
+Reflexos: profundos [normais e simétricos / hiper/hiporreflexia], cutâneo-plantar [flexor bilateral / extensor à ___].
+Coordenação e marcha: index-nariz e calcanhar-joelho [sem dismetria], Romberg [negativo], marcha [normal / descrever].
+Meningismo: rigidez de nuca [ausente], Kernig e Brudzinski [negativos].
+Ref: CFM, Resolução 1.638/2002; ABN, semiologia neurológica
+
+## Exame Físico — Obstétrico e Ginecológico (Obstetrícia / GO)
+EXAME OBSTÉTRICO — IG [xx] semanas + [x] dias (DUM [__/__/____] / USG [__/__/____])
+PA [xxx/xx] mmHg | Peso [xx,x] kg | Edema [ausente / +/4+ em MMII] | Proteinúria de fita [negativa / +].
+Abdome obstétrico: altura uterina [xx] cm, situação [longitudinal], apresentação [cefálica / pélvica / córmica], dorso [à esquerda/direita], dinâmica uterina [ausente / ___ contrações em 10 min, duração ___ s, tônus normal].
+BCF: [xxx] bpm, ritmo [regular], movimentos fetais [presentes e percebidos].
+Especular (se indicado): colo [visualizado, sem lesões], secreção [fisiológica / descrever], sem sangramento ativo, sem saída de líquido.
+Toque vaginal (se indicado): colo [posterior/centralizado], apagamento [xx]%, dilatação [x] cm, bolsa [íntegra / rota, líquido claro], apresentação em plano [De Lee ___].
+Mamas: [sem nódulos, sem sinais flogísticos]. Períneo/vulva: [sem lesões].
+Ref: FEBRASGO, assistência pré-natal e parto; MS, Manual de Gestação de Alto Risco
+
+## Procedimento — Acesso Venoso Central (Descrição) (Emergência / UTI)
+DESCRITIVA — ACESSO VENOSO CENTRAL
+Indicação: [vasoativo / monitorização / acesso difícil / hemodiálise].
+Paciente monitorizado(a), consentimento [verbal/escrito] registrado, time-out realizado.
+Posicionamento: decúbito dorsal, Trendelenburg [se jugular/subclávia], antissepsia com clorexidina alcoólica, campos estéreis, anestesia local com lidocaína 1% [x] mL.
+Punção da veia [jugular interna direita / subclávia ___ / femoral ___] guiada por [ultrassom / referências anatômicas], técnica de Seldinger, cateter [duplo lúmen 7 Fr] inserido a [xx] cm, refluxo sanguíneo livre em todas as vias, fixação com fio [nylon 3-0] e curativo estéril.
+Intercorrências: [nenhuma / descrever]. Radiografia de tórax de controle: [solicitada / ponta em veia cava superior, sem pneumotórax].
+Orientações: curativo, vigilância de infecção e necessidade diária de manutenção do cateter.
+Ref: ANVISA/MS, prevenção de infecção de corrente sanguínea; CFM, prontuário
+
+## Procedimento — Intubação Orotraqueal (Descrição) (Emergência / UTI)
+DESCRITIVA — INTUBAÇÃO OROTRAQUEAL
+Indicação: [insuficiência respiratória / proteção de via aérea / Glasgow ___].
+Pré-oxigenação com [máscara não reinalante / VNI] por [x] min, SpO2 inicial [xx]%. Monitorização contínua, acesso venoso pérvio, material de via aérea difícil à beira do leito.
+Sequência rápida: [fentanil ___ mcg IV], [etomidato/quetamina ___ mg IV], [rocurônio/succinilcolina ___ mg IV] às [hh:mm].
+Laringoscopia [direta/videolaringoscopia], Cormack-Lehane [I/II/III/IV], tubo orotraqueal nº [x,x] com cuff, inserido a [xx] cm na arcada dentária, na [1ª] tentativa.
+Confirmação: capnografia com curva, ausculta bilateral simétrica, expansão torácica, SpO2 [xx]% pós-procedimento. Cuff insuflado, fixação do tubo, sonda [orogástrica/nasogástrica] passada.
+Intercorrências: [nenhuma / hipotensão, dessaturação, descrever e conduta].
+Ventilação mecânica: modo [VCV/PCV], parâmetros iniciais registrados em prescrição; Rx de tórax de controle solicitado. Sedoanalgesia contínua iniciada.
+Ref: AMIB/SBA, via aérea e ventilação mecânica; DAS/ASA, difficult airway
+
+## Procedimento — Drenagem Torácica (Descrição) (Emergência / UTI)
+DESCRITIVA — DRENAGEM TORÁCICA
+Indicação: [pneumotórax / derrame pleural / hemotórax] à [direita/esquerda], confirmado por [Rx/USG/TC].
+Consentimento registrado, monitorização, antissepsia, campos estéreis, anestesia local com lidocaína 1% até pleura.
+Incisão no [5º] espaço intercostal, linha [axilar média/anterior], dissecção romba, abertura pleural com saída de [ar / líquido seroso / sangue] em [pequena/moderada/grande] quantidade.
+Dreno torácico nº [xx] Fr inserido e direcionado [apical/basal], conectado a selo d'água com [oscilação presente / borbulhamento], fixação com fio e curativo oclusivo.
+Débito imediato: [xxx] mL de aspecto [___]. Intercorrências: [nenhuma / descrever].
+Rx de tórax de controle solicitado. Orientações: manter selo abaixo do tórax, registrar débito e aspecto, vigilância de enfisema subcutâneo e infecção.
+Ref: SBPT/SBCT, drenagem pleural; ATLS (ACS)
+
+## Procedimento — Punção Lombar (Descrição) (Emergência / UTI)
+DESCRITIVA — PUNÇÃO LOMBAR
+Indicação: [suspeita de meningite / investigação neurológica]. Contraindicações revisadas: [sem papiledema, sem déficit focal, plaquetas/coagulação ___ , TC prévia ___ se indicada].
+Consentimento registrado. Posição: [sentado / decúbito lateral], antissepsia, campos estéreis, anestesia local com lidocaína 1%.
+Punção no espaço [L3-L4 / L4-L5] com agulha [22G], na [1ª] tentativa, líquor de aspecto [claro / turvo / hemorrágico], pressão de abertura [xx] cmH2O [se medida].
+Coletados [x] tubos para: citologia, bioquímica (proteína/glicose com glicemia sérica pareada), Gram, cultura, [PCR/lactato conforme indicação].
+Intercorrências: [nenhuma / descrever]. Orientações: repouso relativo, hidratação, vigilância de cefaleia pós-punção e sinais de infecção local.
+Ref: IDSA, bacterial meningitis; MS, meningites — guia de vigilância
+
+## Procedimento — Sutura de Ferida (Descrição) (Emergência / UTI)
+DESCRITIVA — SUTURA DE FERIDA
+Ferida: localização [___], mecanismo [corte/contusão/mordedura], tempo de evolução [x] h, dimensões [x,x x x,x] cm, profundidade [superficial / até ___], bordas [regulares/irregulares], contaminação [ausente/presente], estruturas nobres [sem lesão aparente de tendão/nervo/vaso — função e sensibilidade distais preservadas].
+Conduta: limpeza com SF 0,9% abundante, antissepsia, anestesia local com lidocaína 1% [x] mL [com/sem vasoconstritor], desbridamento [não necessário / realizado], revisão da ferida sem corpo estranho.
+Sutura: [x] pontos [simples / Donati] com fio [nylon 4-0/5-0], aproximação adequada das bordas, hemostasia satisfatória. Curativo estéril.
+Profilaxia antitetânica: [vacina em dia / dT aplicada / imunoglobulina indicada conforme histórico].
+Orientações de alta entregues por escrito; retirada dos pontos em [x] dias [face 5–7, tronco/membros 7–14, conforme local].
+Ref: MS, profilaxia do tétano; ATLS (ACS), feridas
+
+## Orientações de Alta — Gerais (Para o Paciente) (Atestados)
+ORIENTAÇÕES DE ALTA — [Nome do paciente], [data]
+Diagnóstico principal: [___].
+Medicações para casa (tomar exatamente como na receita):
+1. [Medicamento, dose, horário e por quantos dias].
+2. [Medicamento, dose, horário e por quantos dias].
+Cuidados gerais: repouso relativo por [x] dias, alimentação [livre / conforme orientação], beber líquidos, não ingerir bebida alcoólica enquanto usar [medicamento], não dirigir se estiver sonolento(a) pela medicação.
+Retorno: [UBS/ambulatório] em [x] dias, levando esta folha, a receita e os exames. Exames pendentes: [___ — buscar resultado em ___].
+Procurar emergência imediatamente se: febre acima de 38,5 °C, falta de ar, dor no peito, sangramento, vômitos repetidos, sonolência/confusão, dor que piora muito ou [sinais específicos da doença].
+Telefone do serviço: [___]. Em caso de dúvida sobre medicação, não suspender por conta própria — procurar a UBS ou farmacêutico.
+Ref: MS, segurança do paciente e transição do cuidado; CFM, prontuário
+
+## Orientações de Alta — Ferida e Curativo (Para o Paciente) (Atestados)
+ORIENTAÇÕES — CUIDADOS COM A FERIDA
+1. Manter o curativo limpo e seco por [24–48] horas. Depois, lavar diariamente com água e sabonete neutro, secar com gaze limpa e cobrir com curativo novo.
+2. Não aplicar álcool, água oxigenada, pomadas ou receitas caseiras sem orientação. Não coçar nem retirar crostas.
+3. Evitar esforço, peso e molhar a ferida em piscina/mar até a retirada dos pontos.
+4. Retirada dos pontos: em [x] dias, em [UBS/serviço], levando esta folha. Data prevista: [__/__/____].
+5. Vacina do tétano: [em dia / aplicada hoje / completar esquema na UBS em ___].
+Voltar imediatamente se: vermelhidão que aumenta, inchaço, dor crescente, pus, mau cheiro, febre, abertura da ferida ou sangramento que não para com compressão por 10 minutos.
+Ref: MS, profilaxia do tétano e cuidado com feridas
+
+## Orientações de Alta — Sinais de Alerta (Para o Paciente) (Atestados)
+SINAIS DE ALERTA — PROCURAR EMERGÊNCIA IMEDIATAMENTE SE:
+• Falta de ar, respiração rápida ou lábios/rosto arroxeados.
+• Dor ou aperto no peito, palpitação com tontura ou desmaio.
+• Fraqueza de um lado do corpo, boca torta, fala enrolada ou perda de visão.
+• Febre acima de 38,5 °C que não cede, calafrios ou manchas roxas na pele.
+• Sangramento (vômito, fezes, urina, ferida ou vagina) ou fezes pretas.
+• Vômitos repetidos, não conseguir beber líquidos, urinar muito pouco.
+• Sonolência excessiva, confusão, convulsão ou dor de cabeça súbita e muito forte.
+• Dor abdominal intensa e contínua, barriga dura ou distendida.
+• [Sinais específicos da sua condição: ___].
+Levar sempre: documento, cartão SUS, receita e lista de medicações em uso. SAMU: 192.
+Ref: MS, rede de urgência e emergência; segurança do paciente
+
+## Anamnese APS — Hipertensão Arterial (Consulta) (Enfermaria)
+CONSULTA APS — HIPERTENSÃO ARTERIAL
+Identificação: [Nome], [idade] anos. Queixa/retorno: [controle de HAS / queixa ___].
+HDA: HAS diagnosticada há [x] anos, PA domiciliar habitual [xxx/xx], sintomas [assintomático / cefaleia, dispneia, dor torácica, edema], adesão [boa / irregular — motivo ___], efeitos adversos [tosse, edema, tontura].
+Comorbidades: [DM, DRC, DAC, AVC, dislipidemia, apneia do sono]. Medicações em uso: [listar com doses]. Alergias: [___].
+Hábitos: sal [alto/moderado], atividade física [___ min/semana], tabagismo [___], álcool [___], peso [xx] kg, IMC [xx].
+Exame: PA [xxx/xx] mmHg (média de 2 medidas, braço ___), FC [xx], exame cardiovascular e pulmonar [___], edema [___], fundo de olho [se realizado].
+Exames: creatinina/TFGe [___], K [___], glicemia/HbA1c [___], lípides [___], albuminúria [___], ECG [___].
+Avaliação: HAS [controlada / não controlada], risco cardiovascular [baixo/moderado/alto], lesões de órgão-alvo [___].
+Plano: [ajuste medicamentoso], estilo de vida, MRPA, retorno em [x] semanas/meses, metas e sinais de alerta orientados.
+Ref: SBC/SBH/SBN, Diretriz Brasileira de Hipertensão; MS, PCDT HAS
+
+## Anamnese APS — Diabetes Mellitus Tipo 2 (Consulta) (Enfermaria)
+CONSULTA APS — DIABETES MELLITUS TIPO 2
+Identificação: [Nome], [idade] anos. DM2 há [x] anos. Queixa/retorno: [controle / queixa ___].
+Sintomas: [poliúria, polidipsia, perda de peso, visão turva, parestesias, disfunção erétil], hipoglicemias [frequência/gravidade], adesão [___], automonitorização [valores habituais ___].
+Medicações: [antidiabéticos, insulina (tipo/dose/horário), anti-hipertensivos, estatina, AAS]. Alergias: [___].
+Comorbidades e complicações: [HAS, dislipidemia, DAC, AVC, DRC, retinopatia, neuropatia, pé diabético/úlcera prévia]. Hábitos: alimentação [___], atividade física [___], tabagismo [___], álcool [___].
+Exame: PA [xxx/xx], peso [xx] kg, IMC [xx], circunferência abdominal [xx] cm, pés (inspeção, pulsos, monofilamento) [___], exame cardiovascular [___].
+Exames: HbA1c [x,x]% em [data], glicemia [___], creatinina/TFGe [___], relação albumina/creatinina [___], lípides [___], fundo de olho [data/resultado].
+Avaliação: DM2 [na meta / acima da meta — meta HbA1c ___], risco cardiorrenal [___].
+Plano: [ajuste terapêutico], educação em diabetes, vacinas, rastreios pendentes, retorno em [x] meses com HbA1c.
+Ref: MS, PCDT DM2; SBD, Diretriz; ADA, Standards of Care
+
+## Anamnese APS — Primeira Consulta de Pré-Natal (Obstetrícia / GO)
+PRIMEIRA CONSULTA DE PRÉ-NATAL
+Identificação: [Nome], [idade] anos, [profissão], acompanhante [___]. DUM [__/__/____], IG [xx] semanas + [x] dias, DPP [__/__/____] (por [DUM/USG de ___]).
+Queixa e história da gestação atual: [náuseas, sangramento, dor, corrimento], gravidez [planejada/não planejada, aceita], uso de ácido fólico [desde ___], medicações [___], álcool/tabaco/outras substâncias [___].
+Antecedentes obstétricos: G [x] P [x] A [x], partos [vaginais/cesáreas, anos], intercorrências prévias [pré-eclâmpsia, DMG, prematuridade, óbito fetal, hemorragia], último parto há [x] anos.
+Antecedentes pessoais: [HAS, DM, tireoide, asma, cirurgia uterina, IST], alergias [___], vacinas [___], tipagem sanguínea [___].
+Antecedentes familiares: [HAS, DM, gemelaridade, malformações]. Parceiro: [idade, saúde, tipagem se conhecida, sífilis/HIV testado ___].
+Exame: PA [xxx/xx], peso [xx] kg, altura [x,xx] m, IMC pré-gestacional [xx], exame obstétrico [altura uterina, BCF se audível], mamas e exame ginecológico [se indicado].
+Conduta: exames de 1º trimestre solicitados, suplementação, vacinas, orientações (alimentação, sinais de alerta, cartão da gestante), classificação de risco [baixo/alto — motivo], retorno em [x] semanas.
+Ref: MS, pré-natal de baixo risco e Manual de Gestação de Alto Risco; FEBRASGO
+
+## Documento — Encaminhamento / Referência (Atestados)
+ENCAMINHAMENTO MÉDICO
+[Local], [data].
+Ao serviço de [especialidade/serviço de referência]:
+Encaminho o(a) paciente [nome completo], [idade] anos, cartão SUS [___], para avaliação em [especialidade] por [motivo principal].
+Resumo clínico: [história resumida, tempo de evolução, comorbidades relevantes].
+Exame físico pertinente: [achados principais].
+Exames já realizados (anexos): [listar com datas e resultados principais].
+Tratamento já instituído e resposta: [medicações com doses e duração].
+Pergunta clínica: [o que se espera da avaliação — diagnóstico, ajuste terapêutico, procedimento].
+Classificação de prioridade: [rotina / prioritário / urgente — justificar].
+Agradeço a avaliação e solicito contrarreferência para continuidade do cuidado na atenção primária.
+[Nome do médico, CRM-UF, assinatura e carimbo]
+Ref: MS, regulação e referência/contrarreferência; CFM, prontuário
+
+## Documento — Solicitação de Exame com Justificativa (Atestados)
+SOLICITAÇÃO DE EXAME
+Paciente: [nome completo], [idade] anos, cartão SUS [___]. Data: [__/__/____].
+Exame solicitado: [nome do exame e método, ex.: ultrassonografia de abdome total].
+Indicação clínica: [sintomas, achados de exame físico e hipótese diagnóstica — CID ___].
+Justificativa: [por que o exame muda a conduta; exames prévios e resultados].
+Preparo orientado ao paciente: [jejum, suspensão de medicação, bexiga cheia etc., se aplicável].
+Prioridade: [rotina / urgência — justificar].
+[Nome do médico, CRM-UF, assinatura e carimbo]
+Ref: MS, regulação do acesso; CFM, prontuário
+
+## Documento — Relatório Médico (Atestados)
+RELATÓRIO MÉDICO
+[Local], [data].
+Paciente: [nome completo], [idade] anos, documento [___], em acompanhamento neste serviço desde [data] por [diagnóstico principal — CID ___].
+História e evolução: [resumo objetivo do quadro, tratamentos realizados e resposta].
+Exame físico atual: [achados pertinentes à data].
+Exames complementares relevantes: [listar com datas].
+Tratamento em uso: [medicações com doses].
+Situação funcional atual: [limitações objetivas observadas, necessidade de afastamento/acompanhamento, prognóstico estimado].
+Este relatório foi elaborado a pedido do(a) paciente para [finalidade declarada], com base nos registros do prontuário e na avaliação clínica desta data.
+[Nome do médico, CRM-UF, assinatura e carimbo]
+Ref: CFM, Resolução 1.658/2002 e normas de atestado/relatório; Código de Ética Médica
+
+## Documento — Termo de Consentimento Livre e Esclarecido (Procedimento) (Atestados)
+TERMO DE CONSENTIMENTO LIVRE E ESCLARECIDO
+Paciente: [nome completo], [idade] anos, documento [___]. Responsável (se aplicável): [nome e vínculo].
+Procedimento proposto: [nome do procedimento], a ser realizado em [local] pela equipe de [especialidade].
+Fui informado(a), em linguagem clara, sobre: o diagnóstico/condição [___]; o objetivo do procedimento; como ele é realizado; os benefícios esperados; os riscos e possíveis complicações [listar os principais: sangramento, infecção, dor, lesão de estruturas vizinhas, necessidade de procedimento adicional, riscos anestésicos]; as alternativas existentes, incluindo não realizar o procedimento, e suas consequências.
+Tive oportunidade de fazer perguntas, que foram respondidas. Sei que posso revogar este consentimento a qualquer momento antes do procedimento, sem prejuízo do meu atendimento.
+Declaro que compreendi as informações e autorizo a realização do procedimento proposto.
+[Local], [data]. Assinatura do paciente/responsável: ______________________
+Assinatura e carimbo do médico responsável: ______________________ Testemunha: ______________________
+Ref: Código de Ética Médica (CFM); MS, segurança do paciente e consentimento informado
+
+Fim — Guia Master MedMuse v1.7.0. Atualizacao: editar a base no Plantao_Pro (docs/guia-master/README.md) e regenerar este texto.

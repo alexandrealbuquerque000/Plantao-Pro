@@ -1,7 +1,7 @@
 {
   "name": "plantao-pro",
   "private": true,
-  "version": "1.6.0",
+  "version": "1.7.0",
   "type": "module",
   "scripts": {
     "dev": "tsx server.ts",
@@ -9,7 +9,7 @@
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
     "lint": "tsc --noEmit",
-    "test": "node scripts/validar-base.mjs && tsx --test src/utils/clinicalLogic.test.ts src/utils/labTranscriber.test.ts",
+    "test": "node scripts/validar-base.mjs && tsx --test src/utils/clinicalLogic.test.ts src/utils/labTranscriber.test.ts src/utils/scores.test.ts src/utils/calculators.test.ts",
     "guia:validar": "node scripts/validar-base.mjs",
     "guia:dontpad": "node scripts/gerar-dontpad.mjs"
   },
@@ -35,7 +35,7 @@
     "typescript": "^7.0.2",
     "@types/express": "^4.17.21"
   },
-  "description": "Guia cl\u00ednico e receitu\u00e1rio r\u00e1pido para plant\u00e3o, sem login e com dados locais no navegador.",
+  "description": "Guia clínico e receituário rápido para plantão, sem login e com dados locais no navegador.",
   "homepage": "https://alexandrealbuquerque000.github.io/Plantao-Pro/",
   "license": "MIT"
 }

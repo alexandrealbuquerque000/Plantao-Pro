@@ -2,6 +2,18 @@
 
 Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/); versionamento semântico.
 
+## [1.7.0] - 2026-12-23
+
+### Adicionado
+- **Temporizador de PCR**: cronômetro total e de ciclo de 2 min com alertas sonoros/visuais, registro com horário de ritmos, choques, adrenalina/amiodarona e intervenções, checklist 4H+4T, relatório copiável e atendimentos salvos localmente (AHA ACLS).
+- **Escores clínicos (21)**: Glasgow, NIHSS, SOFA, CURB-65, Wells TVP, Genebra revisado, CHA2DS2-VASc, HAS-BLED, HEART, TIMI, Child-Pugh, MELD, Alvarado, Cockcroft-Gault, Framingham, CFS, Katz, Lawton, Rankin, PPS e ECOG — interpretação, texto copiável e fonte original em cada um.
+- **Calculadoras ampliadas**: infusão/diluição de vasoativos e sedativos, gotejamento, dose pediátrica por peso, eletrólitos/ânion gap/osmolaridade, IG/DPP, IMC/superfície/PAM e **Holliday-Segar com a solução montada** (SG 5% + NaCl 20% + KCl 19,1% em mL e mEq, concentrações finais, GIR e alertas).
+- **Base ampliada de 120/56/15 para 313 medicações, 83 protocolos e 36 modelos**: kits por diagnóstico (IVAS, sinusite, otite, amigdalite, gastroenterite, cistite, lombalgia, enxaqueca, ansiedade, depressão, dermatites, conjuntivite, pré-natal, puerpério, pediatria etc.), prescrição ambulatorial "para casa" e hospitalar somadas sem duplicar e sem alterar item existente, modelos de exame físico, procedimentos, orientações de alta, anamneses APS e documentos — tudo com referência de fonte confiável; divergência mantém a base anterior.
+- **UX**: favoritos, seleção múltipla com cópia em lote e prévia editável, calculadoras rápidas flutuantes e **PWA offline** instalável. Base continua somente leitura.
+
+### Corrigido
+- Tons `brand-200/300/800/900/950` ausentes do tema (painéis perdiam fundo/borda) e largura do cabeçalho alinhada ao conteúdo.
+
 ## [1.6.0] - 2026-12-22
 
 ### Removido

@@ -1,0 +1,32 @@
+{
+  "background_color": "#F4F7FA",
+  "categories": [
+    "medical",
+    "productivity",
+    "utilities"
+  ],
+  "description": "Guia clínico rápido, prescrição interativa por peso e BIC, protocolos hospitalares de emergência e GO, modelos de evolução e receituário SUS em folha inteira.",
+  "display": "standalone",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "id": ".",
+  "lang": "pt-BR",
+  "name": "Plantão Pro",
+  "orientation": "portrait-primary",
+  "scope": ".",
+  "short_name": "Plantão Pro",
+  "start_url": ".",
+  "theme_color": "#0D9488"
+}
