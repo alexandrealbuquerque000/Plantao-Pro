@@ -20,10 +20,9 @@ import {
   filterProtocols,
   formatProtocolText,
   getSafetyBadges,
-  applyBundledBaseline,
-  mergeClinicalDatabases,
   normalizeStr,
-  parseClinicalImportPayload,
+  clearLegacyDatabaseStorage,
+  STORAGE_KEYS,
 } from './clinicalLogic';
 import { INITIAL_CLINICAL_DATABASE } from '../data/clinicalDatabase';
 
@@ -192,112 +191,31 @@ test('all 8 clinical calculators compute accurate results', () => {
   assert.equal(ped.dengueD, 500);
 });
 
-test('parseClinicalImportPayload handles Gemini markdown fences, missing IDs, and arrays', () => {
-  const geminiResponse = `Aqui está o arquivo JSON solicitado:
-\`\`\`json
-{
-  "medications": [
-    {
-      "name": "Meropenem",
-      "route": "USO INTRAVENOSO",
-      "presentation": "Frasco-ampola 1 g",
-      "regimens": [
-        { "condition": "Sepse Grave", "dose": "1 g IV 8/8h" }
-      ]
-    }
-  ],
-  "protocols": [
-    {
-      "area": "Ginecologia & Obstetrícia",
-      "title": "Sepse Puerperal",
-      "cid": "O85",
-      "items": [
-        { "core": true, "role": "1ª Linha", "route": "USO INTRAVENOSO", "name": "Clindamicina 900mg", "posology": "900 mg IV 8/8h" }
-      ],
-      "conduct": "Iniciar ATB em < 1h.",
-      "orientations": "Vigilância."
-    }
-  ]
-}
-\`\`\``;
+test('migração remove só a base antiga e preserva prancheta e tema', () => {
+  const dados = new Map<string, string>([
+    ['plantaopro_db_v4', '{"medications":[{"id":"med-custom"}]}'],
+    ['plantaopro_seen_expansions_v4', '["med-custom"]'],
+    [STORAGE_KEYS.PAD, '[{"id":"pad-1"}]'],
+    [STORAGE_KEYS.THEME, 'dark'],
+  ]);
+  clearLegacyDatabaseStorage({
+    removeItem: (chave: string) => {
+      dados.delete(chave);
+    },
+  });
+  assert.equal(dados.has('plantaopro_db_v4'), false);
+  assert.equal(dados.has('plantaopro_seen_expansions_v4'), false);
+  assert.equal(dados.get(STORAGE_KEYS.PAD), '[{"id":"pad-1"}]');
+  assert.equal(dados.get(STORAGE_KEYS.THEME), 'dark');
 
-  const parsed = parseClinicalImportPayload(geminiResponse);
-  assert.equal(parsed.ok, true);
-  assert.equal(parsed.database.medications.length, 1);
-  assert.equal(parsed.database.medications[0].id, 'med-meropenem');
-  assert.equal(parsed.database.protocols.length, 1);
-  assert.equal(parsed.database.protocols[0].area, 'go');
-  assert.equal(parsed.database.protocols[0].id, 'prot-sepse-puerperal');
-  assert.equal(parsed.warnings.length, 2);
-
-  const bad = parseClinicalImportPayload('not valid json');
-  assert.equal(bad.ok, false);
-  assert.ok(bad.error);
-});
-
-test('mergeClinicalDatabases adds new records and updates duplicates cleanly', () => {
-  const incoming = parseClinicalImportPayload(
-    JSON.stringify({
-      medications: [
-        {
-          id: 'med-ceftriaxona',
-          name: 'Ceftriaxona (Rocefin)',
-          route: 'USO INTRAVENOSO / INTRAMUSCULAR',
-          presentation: 'Frasco-ampola 1 g',
-          regimens: [{ condition: 'Atualizado', dose: '2 g IV 24/24h' }],
-        },
-        {
-          id: 'med-teste-nova',
-          name: 'Medicação Teste Nova',
-          route: 'USO INTRAVENOSO',
-          presentation: 'Frasco-ampola 1 g',
-          regimens: [{ condition: 'Sepse Grave', dose: '1 g IV 8/8h' }],
-        },
-      ],
-      protocols: [
-        {
-          id: 'prot-novo-teste',
-          area: 'emergencia',
-          subarea: 'Sepse, TVP & Outros',
-          setting: 'UTI',
-          title: 'Protocolo Teste Expansão',
-          cid: 'A41.9',
-          items: [],
-          conduct: 'Conduta teste',
-          orientations: 'Orientações teste',
-        },
-      ],
+  // Armazenamento que falha não pode quebrar a abertura do site.
+  assert.doesNotThrow(() =>
+    clearLegacyDatabaseStorage({
+      removeItem: () => {
+        throw new Error('sem acesso');
+      },
     })
   );
-
-  assert.equal(incoming.ok, true);
-  const { nextDb, stats } = mergeClinicalDatabases(
-    INITIAL_CLINICAL_DATABASE,
-    incoming.database,
-    'merge'
-  );
-
-  assert.equal(stats.medsAdded, 1);
-  assert.equal(stats.medsUpdated, 1);
-  assert.equal(stats.protsAdded, 1);
-  assert.equal(nextDb.medications.length, INITIAL_CLINICAL_DATABASE.medications.length + 1);
-  assert.equal(nextDb.protocols.length, INITIAL_CLINICAL_DATABASE.protocols.length + 1);
-});
-
-
-test('base oficial atualiza a salva sem apagar itens do usuário', () => {
-  const saved = {
-    medications: [
-      { id: 'med-dipirona', name: 'Dipirona antiga', route: 'USO ORAL', presentation: 'x', regimens: [] },
-      { id: 'med-minha', name: 'Minha medicação', route: 'USO ORAL', presentation: 'x', regimens: [] },
-    ],
-    protocols: [],
-    evolutions: [],
-  };
-  const merged = applyBundledBaseline(saved, INITIAL_CLINICAL_DATABASE);
-  assert.equal(merged.medications.length, INITIAL_CLINICAL_DATABASE.medications.length + 1);
-  assert.ok(merged.medications.some((m) => m.id === 'med-minha'));
-  assert.ok(!merged.medications.some((m) => m.name === 'Dipirona antiga'));
 });
 
 test('protocolos de gestação não usam dipirona de rotina', () => {

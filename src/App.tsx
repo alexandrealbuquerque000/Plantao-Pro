@@ -1,10 +1,8 @@
 import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { CalculatorsModal } from './components/CalculatorsModal';
-import { EditorModal } from './components/EditorModal';
 import { EvolutionCard } from './components/EvolutionCard';
 import { FloatingRecipeBar } from './components/FloatingRecipeBar';
 import { HeaderBar } from './components/HeaderBar';
-import { ImportDatabaseModal } from './components/ImportDatabaseModal';
 // Aba Exames sob demanda: OCR/PDF (tesseract/pdfjs) não pesam no carregamento inicial.
 const LabTranscriberView = lazy(() =>
   import('./components/LabTranscriberView').then((m) => ({ default: m.LabTranscriberView }))
@@ -17,17 +15,12 @@ import { ProtocolModal } from './components/ProtocolModal';
 import { SearchAndFilters } from './components/SearchAndFilters';
 import { SmartToast } from './components/SmartToast';
 import { SusPrintSheet } from './components/SusPrintSheet';
-import {
-  BUNDLED_EXPANSIONS,
-  INITIAL_CLINICAL_DATABASE,
-} from './data/clinicalDatabase';
+// Base clínica oficial embutida no site: somente consulta para o usuário.
+// Qualquer alteração é feita pelo dono no código-fonte, nunca pela tela.
+import { INITIAL_CLINICAL_DATABASE } from './data/clinicalDatabase';
 import type {
   AppTab,
   CalculatorTab,
-  ClinicalDatabase,
-  EditorContextState,
-  EvolutionModel,
-  ImportMergeStats,
   Medication,
   PadItem,
   Protocol,
@@ -43,75 +36,8 @@ import {
   filterMedications,
   filterProtocols,
   formatProtocolText,
-  applyBundledBaseline,
-  mergeClinicalDatabases,
+  clearLegacyDatabaseStorage,
 } from './utils/clinicalLogic';
-
-const SEEN_EXPANSIONS_KEY = 'plantaopro_seen_expansions_v4';
-
-function loadInitialDatabase(): ClinicalDatabase {
-  try {
-    const raw = localStorage.getItem(STORAGE_KEYS.DB);
-    if (raw) {
-      const parsed = JSON.parse(raw) as Partial<ClinicalDatabase>;
-      if (
-        Array.isArray(parsed.medications) &&
-        Array.isArray(parsed.protocols) &&
-        Array.isArray(parsed.evolutions)
-      ) {
-        let baseDb: ClinicalDatabase = {
-          medications: parsed.medications,
-          protocols: parsed.protocols,
-          evolutions: parsed.evolutions,
-        };
-
-        // Auto-import any new records dropped into src/data/expansions/*.json once
-        const bundledCount =
-          BUNDLED_EXPANSIONS.medications.length +
-          BUNDLED_EXPANSIONS.protocols.length +
-          BUNDLED_EXPANSIONS.evolutions.length;
-
-        if (bundledCount > 0) {
-          let seenIds: string[] = [];
-          try {
-            const rawSeen = localStorage.getItem(SEEN_EXPANSIONS_KEY);
-            if (rawSeen) seenIds = JSON.parse(rawSeen) as string[];
-          } catch {
-            seenIds = [];
-          }
-          const seenSet = new Set(seenIds);
-          const unseenPack: ClinicalDatabase = {
-            medications: BUNDLED_EXPANSIONS.medications.filter((m) => !seenSet.has(m.id)),
-            protocols: BUNDLED_EXPANSIONS.protocols.filter((p) => !seenSet.has(p.id)),
-            evolutions: BUNDLED_EXPANSIONS.evolutions.filter((e) => !seenSet.has(e.id)),
-          };
-          if (
-            unseenPack.medications.length ||
-            unseenPack.protocols.length ||
-            unseenPack.evolutions.length
-          ) {
-            baseDb = mergeClinicalDatabases(baseDb, unseenPack, 'merge').nextDb;
-            const nextSeen = Array.from(
-              new Set([
-                ...seenIds,
-                ...BUNDLED_EXPANSIONS.medications.map((m) => m.id),
-                ...BUNDLED_EXPANSIONS.protocols.map((p) => p.id),
-                ...BUNDLED_EXPANSIONS.evolutions.map((e) => e.id),
-              ])
-            );
-            localStorage.setItem(SEEN_EXPANSIONS_KEY, JSON.stringify(nextSeen));
-          }
-        }
-        // Base oficial sempre por cima da salva: correções e medicações novas
-        // do site aparecem mesmo para quem já tinha base antiga no navegador.
-        return applyBundledBaseline(baseDb, INITIAL_CLINICAL_DATABASE);
-      }
-    }
-  } catch {
-    // Fallback to embedded baseline
-  }
-  return structuredClone(INITIAL_CLINICAL_DATABASE);
-}
 
 function loadInitialPad(): PadItem[] {
   try {
@@ -121,7 +47,7 @@ function loadInitialPad(): PadItem[] {
       if (Array.isArray(parsed)) return parsed;
     }
   } catch {
-    // ignore
+    // Prancheta salva ilegível: começa vazia, sem quebrar a abertura.
   }
   return [];
 }
@@ -132,13 +58,15 @@ function loadInitialTheme(): boolean {
     if (saved === 'dark') return true;
     if (saved === 'light') return false;
   } catch {
-    // ignore
+    // Sem preferência salva legível: tema claro.
   }
   return false;
 }
 
 export default function App() {
-  const [db, setDb] = useState<ClinicalDatabase>(loadInitialDatabase);
+  // A base exibida é sempre a oficial embutida; base customizada antiga no
+  // navegador é ignorada (nem é lida) e limpa no efeito de migração abaixo.
+  const db = INITIAL_CLINICAL_DATABASE;
   const [activePad, setActivePad] = useState<PadItem[]>(loadInitialPad);
   const [isDark, setIsDark] = useState<boolean>(loadInitialTheme);
 
@@ -166,43 +94,42 @@ export default function App() {
   const [isPranchetaOpen, setIsPranchetaOpen] = useState<boolean>(false);
   const [isCalcOpen, setIsCalcOpen] = useState<boolean>(false);
   const [calcInitialTab, setCalcInitialTab] = useState<CalculatorTab>('ob');
-  const [editorContext, setEditorContext] = useState<EditorContextState | null>(null);
-  const [isImportDbOpen, setIsImportDbOpen] = useState<boolean>(false);
 
   const [printText, setPrintText] = useState<string>('');
   const [toast, setToast] = useState<ToastData | null>(null);
 
   const searchInputRef = useRef<HTMLInputElement | null>(null);
 
-  // Sync database to localStorage
+  // Migração segura: remove só as chaves da base editável/importável antiga.
+  // Prancheta e tema (preferências do usuário) ficam intactos.
   useEffect(() => {
     try {
-      localStorage.setItem(STORAGE_KEYS.DB, JSON.stringify(db));
+      clearLegacyDatabaseStorage(localStorage);
     } catch {
-      // ignore quota errors
+      // Sem acesso ao armazenamento, a base oficial continua sendo exibida.
     }
-  }, [db]);
+  }, []);
 
-  // Sync activePad to localStorage
+  // Salva a prancheta no navegador
   useEffect(() => {
     try {
       localStorage.setItem(STORAGE_KEYS.PAD, JSON.stringify(activePad));
     } catch {
-      // ignore quota errors
+      // Ignora erro de cota do navegador.
     }
   }, [activePad]);
 
-  // Sync dark class and theme storage
+  // Aplica o tema e salva a preferência no navegador
   useEffect(() => {
     document.documentElement.classList.toggle('dark', isDark);
     try {
       localStorage.setItem(STORAGE_KEYS.THEME, isDark ? 'dark' : 'light');
     } catch {
-      // ignore
+      // Ignora falha ao salvar a preferência de tema.
     }
   }, [isDark]);
 
-  // Route #lab_import bookmarklet hash straight into Exames tab
+  // Link com #lab_import abre direto na aba Exames
   useEffect(() => {
     const handleHashRoute = () => {
       if (window.location.hash.startsWith('#lab_import=')) {
@@ -213,7 +140,7 @@ export default function App() {
     return () => window.removeEventListener('hashchange', handleHashRoute);
   }, []);
 
-  // Global keyboard shortcuts ('/' focuses search, 'Escape' closes modals/drawer)
+  // Atalhos globais: '/' foca a busca e 'Escape' fecha modais/prancheta
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
       const target = e.target as HTMLElement | null;
@@ -227,11 +154,7 @@ export default function App() {
         e.preventDefault();
         searchInputRef.current?.focus();
       } else if (e.key === 'Escape') {
-        if (editorContext) {
-          setEditorContext(null);
-        } else if (isImportDbOpen) {
-          setIsImportDbOpen(false);
-        } else if (prescriberMedId) {
+        if (prescriberMedId) {
           setPrescriberMedId(null);
         } else if (protocolModalId) {
           setProtocolModalId(null);
@@ -245,7 +168,7 @@ export default function App() {
 
     window.addEventListener('keydown', handleKeyDown);
     return () => window.removeEventListener('keydown', handleKeyDown);
-  }, [editorContext, isImportDbOpen, prescriberMedId, protocolModalId, isCalcOpen, isPranchetaOpen]);
+  }, [prescriberMedId, protocolModalId, isCalcOpen, isPranchetaOpen]);
 
   const showToast = useCallback(
     (title: string, subtitle: string, copiedText = '', techNote = '') => {
@@ -537,118 +460,6 @@ export default function App() {
     [showToast]
   );
 
-  const handleOpenNewEditor = useCallback(() => {
-    const defaultType: EditorContextState['type'] =
-      activeTab === 'protocols'
-        ? 'protocol'
-        : activeTab === 'evolutions'
-        ? 'evolution'
-        : 'medication';
-    setEditorContext({ type: defaultType, id: null });
-  }, [activeTab]);
-
-  const handleSaveMedication = useCallback(
-    (med: Medication, isNew: boolean) => {
-      setDb((prev) => ({
-        ...prev,
-        medications: isNew
-          ? [med, ...prev.medications]
-          : prev.medications.map((m) => (m.id === med.id ? med : m)),
-      }));
-      setEditorContext(null);
-      showToast(
-        isNew ? 'Medicação cadastrada!' : 'Medicação atualizada!',
-        med.name
-      );
-    },
-    [showToast]
-  );
-
-  const handleSaveProtocol = useCallback(
-    (prot: Protocol, isNew: boolean) => {
-      setDb((prev) => ({
-        ...prev,
-        protocols: isNew
-          ? [prot, ...prev.protocols]
-          : prev.protocols.map((p) => (p.id === prot.id ? prot : p)),
-      }));
-      setEditorContext(null);
-      showToast(
-        isNew ? 'Protocolo cadastrado!' : 'Protocolo atualizado!',
-        prot.title
-      );
-    },
-    [showToast]
-  );
-
-  const handleSaveEvolution = useCallback(
-    (evo: EvolutionModel, isNew: boolean) => {
-      setDb((prev) => ({
-        ...prev,
-        evolutions: isNew
-          ? [evo, ...prev.evolutions]
-          : prev.evolutions.map((e) => (e.id === evo.id ? evo : e)),
-      }));
-      setEditorContext(null);
-      showToast(
-        isNew ? 'Modelo cadastrado!' : 'Modelo atualizado!',
-        evo.title
-      );
-    },
-    [showToast]
-  );
-
-  const handleDeleteEntity = useCallback(
-    (type: EditorContextState['type'], id: string) => {
-      setDb((prev) => {
-        if (type === 'medication') {
-          return { ...prev, medications: prev.medications.filter((m) => m.id !== id) };
-        }
-        if (type === 'protocol') {
-          return { ...prev, protocols: prev.protocols.filter((p) => p.id !== id) };
-        }
-        return { ...prev, evolutions: prev.evolutions.filter((e) => e.id !== id) };
-      });
-      if (prescriberMedId === id) setPrescriberMedId(null);
-      if (protocolModalId === id) setProtocolModalId(null);
-      setEditorContext(null);
-      showToast('Registro excluído', 'Item removido da base clínica local.');
-    },
-    [prescriberMedId, protocolModalId, showToast]
-  );
-
-  const handleApplyDatabaseImport = useCallback(
-    (
-      nextDb: ClinicalDatabase,
-      stats: ImportMergeStats,
-      mode: 'merge' | 'replace'
-    ) => {
-      setDb(nextDb);
-      setIsImportDbOpen(false);
-      const summaryParts: string[] = [];
-      if (stats.medsAdded > 0) summaryParts.push(`+${stats.medsAdded} medicações`);
-      if (stats.medsUpdated > 0) summaryParts.push(`${stats.medsUpdated} med. atualizadas`);
-      if (stats.protsAdded > 0) summaryParts.push(`+${stats.protsAdded} protocolos`);
-      if (stats.protsUpdated > 0) summaryParts.push(`${stats.protsUpdated} prot. atualizados`);
-      if (stats.evosAdded > 0) summaryParts.push(`+${stats.evosAdded} evoluções`);
-      showToast(
-        mode === 'replace' ? 'Base substituída com sucesso!' : 'Base clínica expandida!',
-        summaryParts.join(' • ') || 'Importação aplicada e salva localmente.'
-      );
-    },
-    [showToast]
-  );
-
-  const handleResetDatabaseToBaseline = useCallback(() => {
-    const baseline = structuredClone(INITIAL_CLINICAL_DATABASE);
-    setDb(baseline);
-    setIsImportDbOpen(false);
-    showToast(
-      'Base original restaurada',
-      `${baseline.medications.length} medicações • ${baseline.protocols.length} protocolos.`
-    );
-  }, [showToast]);
-
   const activeItemCount =
     activeTab === 'medications'
       ? filteredMeds.length
@@ -677,8 +488,6 @@ export default function App() {
           padCount={activePad.length}
           onOpenPrancheta={() => setIsPranchetaOpen(true)}
           onCopyPrancheta={handleCopyFullPrancheta}
-          onOpenNewEditor={handleOpenNewEditor}
-          onOpenImportDb={() => setIsImportDbOpen(true)}
           isDark={isDark}
           onToggleTheme={() => setIsDark((prev) => !prev)}
         />
@@ -767,7 +576,6 @@ export default function App() {
                       <EvolutionCard
                         key={evo.id}
                         evolution={evo}
-                        onEdit={(id) => setEditorContext({ type: 'evolution', id })}
                         onCopy={handleCopyEvolution}
                       />
                     ))}
@@ -781,19 +589,10 @@ export default function App() {
           <span>
             PlantãoPro — Guia clínico rápido, prescrições e protocolos hospitalares.
           </span>
-          <div className="flex items-center gap-3 flex-wrap">
-            <span className="tabular-nums">
-              Base local salva ({db.medications.length} medicações •{' '}
-              {db.protocols.length} protocolos)
-            </span>
-            <button
-              type="button"
-              onClick={() => setIsImportDbOpen(true)}
-              className="font-extrabold text-brand-700 dark:text-brand-400 hover:underline"
-            >
-              Expandir / Importar JSON
-            </button>
-          </div>
+          <span className="tabular-nums">
+            Base clínica oficial ({db.medications.length} medicações •{' '}
+            {db.protocols.length} protocolos • {db.evolutions.length} modelos)
+          </span>
         </footer>
 
         <FloatingRecipeBar
@@ -808,10 +607,6 @@ export default function App() {
           currentClCr={currentClCr}
           protocols={db.protocols}
           onClose={() => setPrescriberMedId(null)}
-          onOpenEditor={(medId) => {
-            setPrescriberMedId(null);
-            setEditorContext({ type: 'medication', id: medId });
-          }}
           onOpenProtocol={(protId) => {
             setPrescriberMedId(null);
             setProtocolModalId(protId);
@@ -831,10 +626,6 @@ export default function App() {
         <ProtocolModal
           protocol={currentProtocol}
           onClose={() => setProtocolModalId(null)}
-          onEdit={(protId) => {
-            setProtocolModalId(null);
-            setEditorContext({ type: 'protocol', id: protId });
-          }}
           onCopySelected={handleCopySelectedProtocol}
           onAddSelected={handleAddSelectedProtocol}
         />
@@ -874,32 +665,6 @@ export default function App() {
             copyTextToClipboard(text);
             showToast('IG & DPP copiados!', 'Dados obstétricos prontos para evolução', text);
           }}
-        />
-
-        <EditorModal
-          editorContext={editorContext}
-          db={db}
-          onClose={() => setEditorContext(null)}
-          onSaveMedication={handleSaveMedication}
-          onSaveProtocol={handleSaveProtocol}
-          onSaveEvolution={handleSaveEvolution}
-          onDeleteItem={handleDeleteEntity}
-        />
-
-        <ImportDatabaseModal
-          isOpen={isImportDbOpen}
-          db={db}
-          onClose={() => setIsImportDbOpen(false)}
-          onApplyImport={handleApplyDatabaseImport}
-          onResetToBaseline={handleResetDatabaseToBaseline}
-          onCopyPrompt={(promptText) => {
-            copyTextToClipboard(promptText);
-            showToast(
-              'Prompt para Gemini / NotebookLM copiado!',
-              'Cole junto às suas fontes para gerar o JSON de expansão.'
-            );
-          }}
-          onNotify={(title, subtitle) => showToast(title, subtitle)}
         />
 
         <SmartToast toast={toast} onDismiss={() => setToast(null)} />

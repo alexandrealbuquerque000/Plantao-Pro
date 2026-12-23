@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/alexandrealbuquerque000/Plantao-Pro/actions/workflows/ci.yml/badge.svg)](https://github.com/alexandrealbuquerque000/Plantao-Pro/actions/workflows/ci.yml)
 [![Deploy](https://github.com/alexandrealbuquerque000/Plantao-Pro/actions/workflows/deploy-pages.yml/badge.svg)](https://github.com/alexandrealbuquerque000/Plantao-Pro/actions/workflows/deploy-pages.yml)
-![Versão](https://img.shields.io/badge/vers%C3%A3o-1.5.1-blue)
+![Versão](https://img.shields.io/badge/vers%C3%A3o-1.6.0-blue)
 ![Licença](https://img.shields.io/badge/licen%C3%A7a-MIT-green)
 
 Site rápido de apoio ao plantão, para abrir em **qualquer computador do hospital, sem login e sem instalar nada**: guia de medicamentos com dose por peso e BIC, protocolos, modelos de evolução, calculadoras clínicas, prancheta de prescrição e receituário SUS em folha inteira (2 vias = 2 cópias) — com texto pronto para copiar e colar no MV/G2i.
@@ -22,7 +22,7 @@ Site rápido de apoio ao plantão, para abrir em **qualquer computador do hospit
 ## Privacidade
 
 - **Nenhum dado sai do navegador.** Não há login, servidor nem envio de dados de paciente pela rede.
-- Base clínica editada, prancheta e tema ficam no `localStorage` do navegador daquele computador. Em máquina compartilhada, limpe a prancheta ao sair.
+- A base clínica é oficial, embutida no site e somente para consulta — não dá para adicionar, editar, excluir, importar nem exportar itens pela tela; isso é feito só pelo dono no código-fonte. Prancheta e tema ficam no `localStorage` do navegador daquele computador. Em máquina compartilhada, limpe a prancheta ao sair.
 - Nenhuma chave de API é necessária nem deve ser colocada no site.
 
 ## Rodar localmente
@@ -45,10 +45,9 @@ npm run build    # build de produção em dist/
 src/
   App.tsx                  # tela principal e estado do aplicativo
   components/              # cartões, modais, prancheta, receituário, calculadoras
-  data/clinicalDatabase.*  # base clínica (90 medicamentos, 27 protocolos, 8 evoluções, todos com referência clínica)
-  data/expansions/         # pacotes JSON adicionais importados automaticamente
+  data/clinicalDatabase.*  # base clínica oficial, somente consulta (120 medicações, 56 protocolos, 15 modelos, todos com referência clínica)
   types/clinical.ts        # tipos compartilhados
-  utils/clinicalLogic.ts   # cálculos, filtros, textos e importação (com testes)
+  utils/clinicalLogic.ts   # cálculos, filtros e textos (com testes)
   utils/clipboard.ts       # cópia com fallback para navegadores antigos
 ```
 

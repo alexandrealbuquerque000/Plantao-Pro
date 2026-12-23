@@ -90,7 +90,7 @@ export const MedicationCard: React.FC<MedicationCardProps> = ({
           onClick={() => onOpenPrescriber(medication.id)}
           className="text-xs font-extrabold text-brand-700 dark:text-brand-400 hover:underline flex items-center gap-1 py-1"
         >
-          <span>Escolher dose / editar</span>
+          <span>Escolher dose</span>
           <ChevronRight className="w-3.5 h-3.5" />
         </button>
 

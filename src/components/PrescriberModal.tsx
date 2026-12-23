@@ -14,7 +14,6 @@ interface PrescriberModalProps {
   currentClCr: number | null;
   protocols: Protocol[];
   onClose: () => void;
-  onOpenEditor: (medId: string) => void;
   onOpenProtocol: (protId: string) => void;
   onCopyText: (text: string, med: Medication) => void;
   onAddToPad: (route: string, text: string, med: Medication) => void;
@@ -27,7 +26,6 @@ export const PrescriberModal: React.FC<PrescriberModalProps> = ({
   currentClCr,
   protocols,
   onClose,
-  onOpenEditor,
   onOpenProtocol,
   onCopyText,
   onAddToPad,
@@ -156,7 +154,7 @@ export const PrescriberModal: React.FC<PrescriberModalProps> = ({
       }}
     >
       <div className="w-full max-w-2xl max-h-[92vh] flex flex-col rounded-3xl bg-white dark:bg-clinical-darkSurface border border-clinical-border dark:border-clinical-darkBorder shadow-2xl overflow-hidden animate-reveal">
-        {/* Header */}
+        {/* Cabeçalho: medicação da base oficial, sem edição pelo site */}
         <div className="px-5 py-4 border-b border-clinical-border dark:border-clinical-darkBorder flex items-start justify-between gap-3 bg-clinical-subtle/50 dark:bg-clinical-darkBg/50">
           <div>
             <div className="flex items-center gap-2 flex-wrap text-xs">
@@ -192,14 +190,6 @@ export const PrescriberModal: React.FC<PrescriberModalProps> = ({
           <div className="flex items-center gap-1.5 shrink-0">
             <button
               type="button"
-              id="pm-btn-edit-base"
-              onClick={() => onOpenEditor(medication.id)}
-              className="h-9 px-3 rounded-xl bg-white dark:bg-clinical-darkElevated border border-clinical-border dark:border-clinical-darkBorder text-xs font-bold text-brand-700 dark:text-brand-400 hover:border-brand-600 transition whitespace-nowrap"
-            >
-              Editar Medicação / Esquemas
-            </button>
-            <button
-              type="button"
               onClick={onClose}
               className="w-9 h-9 rounded-xl bg-white dark:bg-clinical-darkElevated border border-clinical-border dark:border-clinical-darkBorder flex items-center justify-center text-slate-500 hover:text-slate-900 dark:hover:text-white transition"
               aria-label="Fechar prescritor"
@@ -209,7 +199,7 @@ export const PrescriberModal: React.FC<PrescriberModalProps> = ({
           </div>
         </div>
 
-        {/* Body */}
+        {/* Corpo */}
         <div className="flex-1 overflow-y-auto p-5 space-y-5">
           <div>
             <div className="text-[11px] font-extrabold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-2">
@@ -297,7 +287,7 @@ export const PrescriberModal: React.FC<PrescriberModalProps> = ({
             state.instruction
           )}
 
-          {/* Real-time Preview */}
+          {/* Prévia da prescrição montada para este paciente */}
           <div className="p-4 rounded-2xl bg-clinical-subtle dark:bg-clinical-darkBg border border-clinical-border dark:border-clinical-darkBorder">
             <div className="flex items-center justify-between mb-2">
               <span className="text-[11px] font-extrabold uppercase tracking-wider text-brand-700 dark:text-brand-400">
@@ -351,7 +341,7 @@ export const PrescriberModal: React.FC<PrescriberModalProps> = ({
           </div>
         </div>
 
-        {/* Footer */}
+        {/* Rodapé */}
         <div className="px-5 py-3.5 border-t border-clinical-border dark:border-clinical-darkBorder bg-white dark:bg-clinical-darkSurface flex flex-wrap items-center justify-between gap-2">
           {hasLinkedProtocol && linkedProtocolId ? (
             <button

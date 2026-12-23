@@ -3,7 +3,6 @@ import {
   Calculator,
   ClipboardList,
   Copy,
-  FileJson,
   Moon,
   Plus,
   Sun,
@@ -21,8 +20,6 @@ interface HeaderBarProps {
   padCount: number;
   onOpenPrancheta: () => void;
   onCopyPrancheta: () => void;
-  onOpenNewEditor: () => void;
-  onOpenImportDb: () => void;
   isDark: boolean;
   onToggleTheme: () => void;
 }
@@ -38,15 +35,13 @@ export const HeaderBar: React.FC<HeaderBarProps> = ({
   padCount,
   onOpenPrancheta,
   onCopyPrancheta,
-  onOpenNewEditor,
-  onOpenImportDb,
   isDark,
   onToggleTheme,
 }) => {
   return (
     <header className="sticky top-0 z-40 bg-white/95 dark:bg-clinical-darkSurface/95 backdrop-blur-md border-b border-clinical-border dark:border-clinical-darkBorder">
       <div className="max-w-7xl mx-auto px-2.5 sm:px-4 h-14 sm:h-16 flex items-center justify-between gap-1 sm:gap-2">
-        {/* Brand Logo */}
+        {/* Marca */}
         <button
           type="button"
           onClick={onResetAll}
@@ -66,7 +61,7 @@ export const HeaderBar: React.FC<HeaderBarProps> = ({
           </div>
         </button>
 
-        {/* Center Segmented Navigation */}
+        {/* Navegação principal (computador) */}
         <nav
           className="hidden md:flex items-center gap-0.5 p-1 rounded-2xl bg-clinical-subtle dark:bg-clinical-darkBg border border-clinical-border dark:border-clinical-darkBorder"
           aria-label="Navegação Principal"
@@ -121,9 +116,9 @@ export const HeaderBar: React.FC<HeaderBarProps> = ({
           </button>
         </nav>
 
-        {/* Right Toolbar */}
+        {/* Ações do plantão */}
         <div className="flex items-center gap-1 sm:gap-1.5 shrink-0">
-          {/* Weight Selector */}
+          {/* Peso do paciente */}
           <div
             className="flex items-center gap-0.5 sm:gap-1 h-8 sm:h-9 px-1.5 sm:px-2 rounded-xl bg-clinical-subtle dark:bg-clinical-darkBg border border-clinical-border dark:border-clinical-darkBorder"
             title="Peso do paciente para cálculo automático de doses"
@@ -153,7 +148,7 @@ export const HeaderBar: React.FC<HeaderBarProps> = ({
             </span>
           </div>
 
-          {/* Calculators Trigger */}
+          {/* Calculadoras */}
           <button
             type="button"
             id="btn-calc-tools"
@@ -166,7 +161,7 @@ export const HeaderBar: React.FC<HeaderBarProps> = ({
             <span className="hidden lg:inline">Calculadoras</span>
           </button>
 
-          {/* Receita / Prancheta Split Action */}
+          {/* Receita / prancheta */}
           <div className="inline-flex items-center h-8 sm:h-9 rounded-xl bg-brand-600 text-white shadow-xs shrink-0">
             <button
               type="button"
@@ -193,32 +188,7 @@ export const HeaderBar: React.FC<HeaderBarProps> = ({
             </button>
           </div>
 
-          {/* New Item Button */}
-          <button
-            type="button"
-            onClick={onOpenNewEditor}
-            className="w-7 lg:w-auto h-8 sm:h-9 lg:px-2.5 rounded-xl bg-clinical-subtle hover:bg-slate-200/70 dark:bg-clinical-darkBg dark:hover:bg-clinical-darkElevated border border-clinical-border dark:border-clinical-darkBorder flex items-center justify-center gap-1 text-xs font-bold text-slate-700 dark:text-slate-200 transition whitespace-nowrap shrink-0"
-            title="Cadastrar nova medicação, protocolo ou modelo de evolução"
-            aria-label="Novo cadastro clínico"
-          >
-            <Plus className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-brand-600 dark:text-brand-400" />
-            <span className="hidden xl:inline">Novo</span>
-          </button>
-
-          {/* Import / Expand JSON Database (Desktop) */}
-          <button
-            type="button"
-            id="btn-import-db"
-            onClick={onOpenImportDb}
-            className="hidden md:flex h-9 px-2.5 rounded-xl bg-clinical-subtle hover:bg-slate-200/70 dark:bg-clinical-darkBg dark:hover:bg-clinical-darkElevated border border-clinical-border dark:border-clinical-darkBorder items-center justify-center gap-1.5 text-xs font-bold text-slate-700 dark:text-slate-200 transition whitespace-nowrap shrink-0"
-            title="Importar arquivo .json em lote ou copiar comando para Gemini / NotebookLM"
-            aria-label="Importar ou expandir base JSON"
-          >
-            <FileJson className="w-4 h-4 text-brand-600 dark:text-brand-400 shrink-0" />
-            <span className="hidden xl:inline">Expandir JSON</span>
-          </button>
-
-          {/* Theme Toggle */}
+          {/* Tema claro/escuro */}
           <button
             type="button"
             id="btn-theme-toggle"
@@ -232,7 +202,7 @@ export const HeaderBar: React.FC<HeaderBarProps> = ({
         </div>
       </div>
 
-      {/* Mobile Navigation */}
+      {/* Navegação (celular) */}
       <div className="md:hidden px-2.5 sm:px-4 pb-2.5 flex items-center gap-1 overflow-x-auto">
         <button
           type="button"
@@ -281,16 +251,6 @@ export const HeaderBar: React.FC<HeaderBarProps> = ({
           }`}
         >
           Exames
-        </button>
-        <button
-          type="button"
-          id="mob-btn-import-db"
-          onClick={onOpenImportDb}
-          className="w-8 h-8 rounded-xl bg-clinical-subtle dark:bg-clinical-darkBg border border-clinical-border dark:border-clinical-darkBorder flex items-center justify-center text-brand-600 dark:text-brand-400 shrink-0"
-          title="Importar JSON / Prompt Gemini"
-          aria-label="Importar ou expandir base JSON"
-        >
-          <FileJson className="w-4 h-4" />
         </button>
       </div>
     </header>

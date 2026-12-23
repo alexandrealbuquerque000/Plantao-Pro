@@ -2,6 +2,14 @@
 
 Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/); versionamento semântico.
 
+## [1.6.0] - 2026-12-22
+
+### Removido
+- **Edição da base clínica pelo site**: saíram adicionar/editar/excluir medicação, protocolo e modelo de evolução, expandir a base, importar/exportar JSON e o prompt de expansão. No site, a base é somente para consulta; esse nível de edição é só do dono, no código-fonte (`src/data/clinicalDatabase.json`), com referência clínica e testes.
+
+### Alterado
+- **Base oficial sempre exibida**: base customizada antiga salva no navegador (edições/importações de versões anteriores) é ignorada e suas chaves são removidas na abertura, sem apagar prancheta nem tema. Consulta da base (120 medicações, 56 protocolos e 15 modelos com referência), busca/filtros, prancheta, receituário/impressão, transcritor de exames e calculadoras seguem intactos.
+
 ## [1.5.1] - 2026-12-22
 
 ### Corrigido

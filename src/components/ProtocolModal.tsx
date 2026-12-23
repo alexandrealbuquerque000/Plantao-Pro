@@ -5,7 +5,6 @@ import type { Protocol, ProtocolItem } from '../types/clinical';
 interface ProtocolModalProps {
   protocol: Protocol | null;
   onClose: () => void;
-  onEdit: (protId: string) => void;
   onCopySelected: (protocol: Protocol, items: ProtocolItem[]) => void;
   onAddSelected: (protocol: Protocol, items: ProtocolItem[]) => void;
 }
@@ -13,7 +12,6 @@ interface ProtocolModalProps {
 export const ProtocolModal: React.FC<ProtocolModalProps> = ({
   protocol,
   onClose,
-  onEdit,
   onCopySelected,
   onAddSelected,
 }) => {
@@ -57,7 +55,7 @@ export const ProtocolModal: React.FC<ProtocolModalProps> = ({
       }}
     >
       <div className="w-full max-w-2xl max-h-[92vh] flex flex-col rounded-3xl bg-white dark:bg-clinical-darkSurface border border-clinical-border dark:border-clinical-darkBorder shadow-2xl overflow-hidden animate-reveal">
-        {/* Header */}
+        {/* Cabeçalho: protocolo da base oficial, sem edição pelo site */}
         <div className="px-5 py-4 border-b border-clinical-border dark:border-clinical-darkBorder flex items-start justify-between gap-3 bg-clinical-subtle/50 dark:bg-clinical-darkBg/50">
           <div>
             <div className="flex items-center gap-2 flex-wrap text-xs">
@@ -99,14 +97,6 @@ export const ProtocolModal: React.FC<ProtocolModalProps> = ({
           <div className="flex items-center gap-1.5 shrink-0">
             <button
               type="button"
-              id="protm-edit-btn"
-              onClick={() => onEdit(protocol.id)}
-              className="h-9 px-3 rounded-xl bg-white dark:bg-clinical-darkElevated border border-clinical-border dark:border-clinical-darkBorder text-xs font-bold text-brand-700 dark:text-brand-400 hover:border-brand-600 transition whitespace-nowrap"
-            >
-              Editar Protocolo &amp; Conduta
-            </button>
-            <button
-              type="button"
               onClick={onClose}
               className="w-9 h-9 rounded-xl bg-white dark:bg-clinical-darkElevated border border-clinical-border dark:border-clinical-darkBorder flex items-center justify-center text-slate-500 hover:text-slate-900 dark:hover:text-white transition"
               aria-label="Fechar protocolo"
@@ -116,7 +106,7 @@ export const ProtocolModal: React.FC<ProtocolModalProps> = ({
           </div>
         </div>
 
-        {/* Body */}
+        {/* Corpo */}
         <div className="flex-1 overflow-y-auto p-5 space-y-5">
           <div>
             <div className="flex items-center justify-between mb-2">
@@ -198,7 +188,7 @@ export const ProtocolModal: React.FC<ProtocolModalProps> = ({
           </div>
         </div>
 
-        {/* Footer */}
+        {/* Rodapé */}
         <div className="px-5 py-3.5 border-t border-clinical-border dark:border-clinical-darkBorder bg-white dark:bg-clinical-darkSurface flex flex-wrap items-center justify-end gap-2">
           <button
             type="button"

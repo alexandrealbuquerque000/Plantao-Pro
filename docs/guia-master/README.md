@@ -30,7 +30,8 @@ Um guia, três superfícies, uma fonte. Atualizar uma vez propaga para tudo.
 
 4. Commit + push na `main`: o CI testa e o GitHub Pages publica o site. O
    navegador do hospital recebe a base nova no próximo carregamento (a base
-   oficial sobrescreve a salva, preservando itens criados pelo usuário).
+   oficial embutida é sempre a exibida; base editada/importada antiga no
+   navegador é descartada na abertura, sem apagar prancheta nem tema).
 5. Cole o `dontpad-medmuse.txt` gerado na página do Dontpad e confira se não
    truncou. O Dontpad é público para quem tem o link e qualquer pessoa com o
    link pode editar: nunca colocar dado pessoal ou de paciente nele.

@@ -129,26 +129,3 @@ export interface ToastData {
   copiedText?: string;
   techNote?: string;
 }
-
-export interface EditorContextState {
-  type: 'medication' | 'protocol' | 'evolution';
-  id: string | null;
-}
-
-export interface ParsedImportResult {
-  ok: boolean;
-  database: ClinicalDatabase;
-  warnings: string[];
-  error?: string;
-  skippedCount: number;
-}
-
-export interface ImportMergeStats {
-  medsAdded: number;
-  medsUpdated: number;
-  protsAdded: number;
-  protsUpdated: number;
-  evosAdded: number;
-  evosUpdated: number;
-}
-

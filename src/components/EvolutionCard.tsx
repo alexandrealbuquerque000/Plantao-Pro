@@ -4,31 +4,20 @@ import type { EvolutionModel } from '../types/clinical';
 
 interface EvolutionCardProps {
   evolution: EvolutionModel;
-  onEdit: (evoId: string) => void;
   onCopy: (evoId: string) => void;
 }
 
+// Modelo de evolução somente para consulta e cópia; sem edição pelo site.
 export const EvolutionCard: React.FC<EvolutionCardProps> = ({
   evolution,
-  onEdit,
   onCopy,
 }) => {
   return (
     <article className="rounded-2xl bg-white dark:bg-clinical-darkSurface border border-clinical-border dark:border-clinical-darkBorder p-4 shadow-2xs flex flex-col justify-between gap-3">
       <div>
-        <div className="flex items-center justify-between gap-2">
-          <span className="text-[11px] font-extrabold text-brand-700 dark:text-brand-400">
-            {evolution.category}
-          </span>
-          <button
-            type="button"
-            onClick={() => onEdit(evolution.id)}
-            className="text-[11px] font-bold text-slate-500 hover:text-brand-600 dark:text-slate-400 dark:hover:text-brand-400 transition"
-            title={`Editar modelo ${evolution.title}`}
-          >
-            Editar modelo
-          </button>
-        </div>
+        <span className="text-[11px] font-extrabold text-brand-700 dark:text-brand-400">
+          {evolution.category}
+        </span>
 
         <h3 className="font-extrabold text-base text-slate-900 dark:text-white mt-1.5">
           {evolution.title}
