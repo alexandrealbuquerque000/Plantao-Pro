@@ -2,6 +2,22 @@
 
 Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/); versionamento semântico.
 
+## [1.8.0] - 2027-01-01
+
+### Alterado
+- **Revisão clínica mensal (01/01/2027)**: base conferida item a item contra GINA 2026, ADA Standards of Care 2027, RENAME 2026 (Portaria GM/MS nº 12.741/2026), PCDT da Anemia na DRC (Portaria Conjunta SAES/SCTIE nº 116/2026), FEBRASGO Protocolo nº 56 (TEV), SSC 2026 e documentos SBP de dez/2026. Detalhe e fontes em `docs/FONTES-CLINICAS.md`.
+- **Asma (GINA 2026)**: O2 suplementar só se SpO2 < 92% (alvo 92–95%); prednisona do adulto 40–50 mg/dia por 5–7 dias (antes 40–60 mg no protocolo); prednisolona da criança 6–11 anos máx. 40 mg; salbutamol spray 4–10 jatos com espaçador a cada 20 min na 1ª hora com reavaliação; resgate anti-inflamatório (CI-formoterol/CI-SABA) reforçado na manutenção; referências GINA atualizadas para 2026.
+- **Diabetes/HAS/DRC (ADA 2027)**: CGM desde o diagnóstico, AID preferido no DM1, iSGLT2 precoce para prevenir DRC no DM2, insulina basal semanal como opção e início de 2 anti-hipertensivos no diabetes se PA ≥ 140/90 mmHg nos kits DM2/HAS; CAD mantida no consenso de crises hiperglicêmicas (2024), sem mudança de conduta.
+- **Sepse (SSC 2026)**: PAM 65 mmHg (60–65 mmHg se idade ≥ 65 anos), vasopressor concomitante aos fluidos no choque instável, beta-lactâmico em infusão prolongada após dose de ataque, controle de foco idealmente em até 6 h, sem albumina rotineira e UTI em até 6 h; referências atualizadas de SSC 2021 para 2026.
+- **RENAME 2026**: citação atualizada onde a base cita a RENAME; a portaria não lista inclusões/exclusões item a item, então nenhum item entrou ou saiu só com base nela.
+
+### Adicionado
+- **Profilaxia de TEV na gestante/puérpera hospitalizada (FEBRASGO nº 56)**: regime novo na enoxaparina com escore ≥ 3 e dose SC 1x/dia por peso (20/40/60/80 mg ou 0,6 mg/kg/dia), início 8–12 h pós-parto, neuroeixo ≥12 h após dose profilática e duração 10–15 dias após a alta (até 6 semanas se alto risco); conduta espelhada no kit Puerpério.
+
+### Conferido sem mudança
+- **PCDT Anemia na DRC (2026)**: a base não tem alfaepoetina nem ferro IV da DRC e o texto final do PCDT ainda não estava no portal do MS — nenhuma dose alterada a partir da minuta da consulta pública.
+- **SBP dez/2026 (docs. 81, 83 e 84)**: náuseas/vômitos (Roma V), SOMP (novo nome da SOP, critérios iguais) e neurodesenvolvimento — sem impacto em dose de plantão; registrados em `docs/FONTES-CLINICAS.md`.
+
 ## [1.7.4] - 2026-12-23
 
 ### Adicionado

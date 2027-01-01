@@ -1,5 +1,5 @@
 GUIA MASTER DE PLANTAO — MedMuse (versao enxuta p/ acesso rapido)
-Versao 1.7.0 | 313 medicacoes, 83 protocolos, 36 modelos
+Versao 1.8.0 | 313 medicacoes, 83 protocolos, 36 modelos
 Completo e atualizado: https://alexandrealbuquerque000.github.io/Plantao-Pro/
 AVISO: apoio de plantao. Conferir dose/via/contraindicacao em fonte oficial e adaptar ao paciente (peso, rim, gestacao, alergia, protocolo local). Pagina publica para quem tem o link — sem dado de paciente.
 Regra GO: gestante sem dipirona oral de rotina; paracetamol e a 1a escolha.
@@ -40,13 +40,13 @@ Ref: IDSA/ATS, pneumonia hospitalar/associada à ventilação (2016); ANVISA, pr
 ## Crise Asmática Aguda [CID J45.9] (Emergência + Alta)
 - 1ª Linha Broncodilatador: Fenoterol 5mg/mL (Berotec) — 01 FRASCO — 10 a 20 gotas + 3 a 5 mL SF 0,9% inalatório a cada 20 min na 1ª hora (3 ciclos).
 - 1ª Linha Anticolinérgico: Brometo de Ipratrópio 0,25mg/mL — 01 FRASCO — 40 gotas (0,5 mg) associadas ao beta-2-agonista em 3 a 5 mL SF 0,9% 20/20 min na 1ª hora.
-- 1ª Linha Corticoide: Prednisona 20mg — 10 COMPRIMIDOS — 40 a 60 mg (2 a 3 cp) VO 1x/dia pela manhã por 5 a 7 dias.
-- Alta (Resgate Spray): Salbutamol Spray (Aerolin) 100mcg — 01 FRASCO — Aplicar 2 a 4 jatos com espaçador de 4/4h ou 6/6h se falta de ar.
+- 1ª Linha Corticoide: Prednisona 20mg — 10 COMPRIMIDOS — 40 a 50 mg VO 1x/dia pela manhã por 5 a 7 dias (adulto; GINA 2026).
+- Alta (Resgate Spray): Salbutamol Spray (Aerolin) 100mcg — 01 FRASCO — 4 a 10 jatos com espaçador a cada 20 min na 1ª hora, reavaliando a cada ciclo; alta: 2 a 4 jatos de 4/4h ou 6/6h se falta de ar.
 - Refratária na 1ª Hora: Sulfato de Magnésio 10% — 02 AMPOLAS (2 g) — 2 g (20 mL MgSO4 10%) + 100 mL SF 0,9% IV em 20 minutos.
-• O2 para SatO2 93–95% + Fenoterol + Ipratrópio 20/20 min na 1ªh + Corticoide precoce.
+• O2 suplementar SOMENTE se SpO2 < 92%, titulando para SpO2 92–95% (não hiperoxigenar; GINA 2026) + SABA (salbutamol preferido; fenoterol se for o disponível) + ipratrópio 20/20 min na 1ªh, reavaliando a cada ciclo + corticoide oral precoce (40–50 mg/dia, 5–7 dias).
 • Refratária após 1ªh: Sulfato de Magnésio 2 g IV em 20 min.
-Orientacoes: • Alta se Peak Flow > 60–70%, sem tiragem e SatO2 > 92% em AA. Prescrever Prednisona por 5–7 dias.
-Ref: GINA, Global Strategy for Asthma (edição vigente); MS, PCDT de Asma
+Orientacoes: • Alta se Peak Flow > 60–70%, sem tiragem e SpO2 ≥ 92% em ar ambiente. Prescrever prednisona 40–50 mg/dia por 5–7 dias e iniciar/ajustar corticoide inalatório (nunca SABA isolado).
+Ref: GINA, Global Strategy for Asthma Management and Prevention (2026); MS, PCDT de Asma
 
 ## Exacerbação Aguda de DPOC [CID J44.1] (Emergência + Alta)
 - 1ª Linha Broncodilatador: Fenoterol 5mg/mL + Brometo de Ipratrópio 0,25mg/mL — 10 a 20 gotas de Fenoterol + 20 a 40 gotas de Ipratrópio em 3–5 mL SF 0,9% a cada 20 min na 1ªh.
@@ -110,12 +110,13 @@ Ref: ESC, Cardiac Pacing (2021); ACC/AHA/HRS, Bradycardia (2018)
 
 ## Sepse e Choque Séptico (Pacote da 1ª Hora) [CID A41.9] (Sala Vermelha / UTI)
 - 1ª Hora Ressuscitação: Cristaloide Balanceado (Ringer Lactato) — 2000 mL — 30 mL/kg IV rápido nas primeiras 3 horas se hipotensão ou lactato ≥ 4 mmol/L.
-- 1ª Linha Vasopressor: Noradrenalina 4mg/4mL (BIC) — 04 AMPOLAS — BIC 0,05 a 2 mcg/kg/min para PAM ≥ 65 mmHg. Pode iniciar em veia periférica calibrosa — não esperar acesso central. Associar vasopressina 0,03 UI/min se dose de noradrenalina em escalada (~0,25–0,5 mcg/kg/min) — SSC 2021.
+- 1ª Linha Vasopressor: Noradrenalina 4mg/4mL (BIC) — 04 AMPOLAS — BIC 0,05 a 2 mcg/kg/min para PAM 65 mmHg (60–65 mmHg se idade ≥ 65 anos — SSC 2026). Pode iniciar em veia periférica calibrosa — não esperar acesso central; no choque instável, iniciar concomitante aos fluidos. Associar vasopressina 0,03 UI/min se dose de noradrenalina em escalada (~0,25–0,5 mcg/kg/min).
 - Choque Refratário (Corticoide): Hidrocortisona 100mg — 02 FRASCOS-AMPOLAS — 50 mg IV de 6/6 horas apenas no choque séptico com necessidade persistente de vasopressor.
-• Lactato + hemoculturas + ATB amplo espectro na 1ªh + cristaloide balanceado 30 mL/kg nas primeiras 3 h na hipoperfusão, com reavaliação frequente (individualizar em IC/DRC/obesidade).
-• Noradrenalina precoce, inclusive periférica, para PAM ≥ 65 mmHg.
-Orientacoes: • UTI imediata.
-Ref: Surviving Sepsis Campaign (2021); ILAS, protocolo de sepse
+• Lactato + hemoculturas + ATB amplo espectro na 1ªh (beta-lactâmico: dose de ataque e depois infusão prolongada na manutenção — SSC 2026) + cristaloide balanceado 30 mL/kg nas primeiras 3 h na hipoperfusão, com reavaliação frequente (individualizar em IC/DRC/obesidade; peso ajustado/ideal se IMC > 30).
+• Noradrenalina precoce, inclusive periférica, para PAM 65 mmHg (60–65 mmHg se ≥ 65 anos); choque instável: vasopressor concomitante aos fluidos, sem esperar completar o volume.
+• Controle de foco o mais cedo possível, idealmente em até 6 h; sem albumina rotineira (cristaloide isolado — albumina só considerar após grande volume de cristaloide ou na cirrose).
+Orientacoes: • UTI em até 6 h se indicada; reavaliar perfusão/lactato e descalonar ATB com culturas.
+Ref: Surviving Sepsis Campaign (2026); ILAS, protocolo de sepse
 
 ## Trombose Venosa Profunda (TVP) e TEP Estável [CID I26.9] (Enfermaria / UTI)
 - Anticoagulação Plena: Enoxaparina Sódica (Clexane) — SERINGAS PRÉ-ENCHIDAS — 1 mg/kg SC de 12/12 horas (ajustar para 1 mg/kg 1x/dia se ClCr < 30 mL/min).
@@ -131,7 +132,7 @@ Ref: SBC, Diretriz de TEP (2022); ESC, Pulmonary Embolism (2019)
 • Ordem VIP: Volume -> Íons (Potássio!) -> Insulina.
 • Quando HGT atingir 200–250 mg/dL: associar SG 5% e reduzir insulina BIC para 0,05 UI/kg/h até fechar ânion-gap.
 Orientacoes: • HGT de 1/1h; gasometria e eletrólitos de 2/2h a 4/4h.
-Ref: ADA/EASD, consenso de crises hiperglicêmicas; SBD, diretrizes de diabetes
+Ref: Consenso ADA/EASD/JBDS/AACE/DTS de crises hiperglicêmicas (2024); SBD, diretrizes de diabetes
 
 ## Hipercalemia Grave (K+ > 6,0 ou Alteração de ECG) [CID E87.5] (Sala Vermelha)
 - 1ª Medida (Estabilizar Membrana): Gluconato de Cálcio 10% — 02 AMPOLAS — Somente se alteração de ECG: 30 mL de gluconato de cálcio 10% IV em 10 min; repetir se ECG não melhorar em 5–10 min.
@@ -366,7 +367,7 @@ Ref: ESC/ESH Hypertension Guidelines; SBC, Diretriz Brasileira de Hipertensão
 • Não dar insulina para 'corrigir rebote' sem reavaliar; procurar causa (dose, refeição, álcool, função renal, sepse).
 • Tiamina antes de glicose no etilista desnutrido.
 Orientacoes: • Orientação sobre hipoglicemia, glucagon domiciliar se risco, ajuste do esquema com médico assistente.
-Ref: ADA Standards of Care, hypoglycemia; SBD, diretrizes
+Ref: ADA Standards of Care (2027), hypoglycemia; SBD, diretrizes
 
 ## Hemorragia Digestiva Baixa [CID K62.5] (Sala Vermelha / Enfermaria)
 - Estabilização: Acessos calibrosos, tipagem, Hb seriada — Transfusão restritiva Hb 7 g/dL (maior se coronariopata/instável). Reverter anticoagulação se grave.
@@ -508,32 +509,34 @@ Ref: ABN/SBCefaleia, consensos de enxaqueca; AHS/AAN, acute migraine treatment; 
 • Alta só com glicemia em queda, hidratado, sem cetose, orientado, com medicação/insulina e retorno marcado.
 • Educar: automonitorização se usa insulina/sulfonilureia, sinais de hipoglicemia e regra dos 15, dias de doença (não suspender insulina basal).
 Orientacoes: • Tomar medicação/insulina nos horários, monitorar glicemia conforme orientado, hidratar-se. • Retornar se vômitos, dor abdominal, respiração rápida, sonolência, febre, ferida no pé ou glicemia persistentemente alta com mal-estar. • Trazer caderneta de glicemias e todas as medicações no retorno em 7–14 dias.
-Ref: ADA, Standards of Care — hyperglycemia in hospital e DKA/HHS; SBD, Diretriz; MS, PCDT DM2
+Ref: ADA, Standards of Care (2027) — hyperglycemia in hospital e DKA/HHS; SBD, Diretriz; MS, PCDT DM2
 
 ## Kit DM2 na APS — Início e Ajuste de Tratamento (Para Casa) [CID E11.9] (Ambulatório / Alta)
 - Base para todos: Estilo de vida: alimentação, atividade física ≥150 min/semana, cessar tabagismo, peso — Meta HbA1c <7% para maioria dos adultos (individualizar em idoso/frágil).
 - 1ª linha: Metformina 500 mg VO 1x/dia com alimento, titular até 500–850 mg 2–3x/dia (máx. usual 2.000–2.550 mg/dia) — Ajustar por TFGe: reduzir se 30–45, suspender se <30 ou doença aguda com risco de acidose lática; dosar B12 periodicamente.
 - Se HbA1c acima da meta em 3 meses: Associar sulfonilureia (gliclazida 30–60 mg VO 1x/dia) OU iSGLT2 (dapagliflozina 10 mg VO 1x/dia) conforme perfil — iSGLT2 preferido se doença cardiovascular/renal; sulfonilureia exige cuidado com hipoglicemia (idoso, refeição irregular).
 - Insulinização quando indicada: Insulina NPH 10 UI ou 0,1–0,2 UI/kg SC à noite, titular por glicemia de jejum — Indicar se sintomas catabólicos, HbA1c muito alta (≥9–10%) ou falha de orais; ensinar técnica e hipoglicemia.
-- Proteção cardiorrenal: Estatina, IECA/BRA se HAS/albuminúria, AAS só em prevenção secundária — Rastrear retinopatia, nefropatia (creatinina/TFGe + albuminúria), pé diabético e neuropatia anualmente.
+- Proteção cardiorrenal: Estatina, IECA/BRA se HAS/albuminúria, AAS só em prevenção secundária — Rastrear retinopatia, nefropatia (creatinina/TFGe + albuminúria), pé diabético e neuropatia anualmente. ADA 2027: iSGLT2 precoce p/ prevenção de DRC no DM2; CGM desde o diagnóstico.
 • Confirmar diagnóstico (glicemia jejum ≥126, HbA1c ≥6,5%, TOTG ou glicemia aleatória ≥200 com sintomas — repetir se assintomático).
 • Exames basais: HbA1c, glicemia, perfil lipídico, creatinina/TFGe, relação albumina/creatinina urinária, TSH se indicado, ECG conforme risco.
 • Vacinas: influenza anual, pneumocócica, hepatite B, COVID e dT conforme calendário.
 • Encaminhar: endócrino (controle difícil), oftalmo, nefro, nutrição, educação em diabetes; gestante com DM segue pré-natal de alto risco.
+• ADA 2027: considerar CGM desde o diagnóstico, em qualquer esquema (insulina ou não); sistema automatizado de insulina (AID) é o preferido no DM1 e pode ser considerado no DM2 em basal fora da meta — encaminhar ao especialista.
+• ADA 2027: iSGLT2 precoce para prevenir DRC no DM2 (sobretudo com risco cardiovascular), sem esperar albuminúria; insulina basal semanal é opção (disponibilidade/especialista). HAS no DM: iniciar 2 anti-hipertensivos se PA ≥ 140/90 mmHg.
 Orientacoes: • Tomar metformina com alimento; se diarreia persistente, avisar (existe forma XR). • Sinais de hipoglicemia (suor frio, tremor, confusão): 15 g de carboidrato rápido e rechecar em 15 min. • Cuidar dos pés diariamente, não andar descalço, procurar atendimento se ferida. • Retorno com HbA1c em 3 meses até atingir meta, depois 6/6 meses.
-Ref: MS, PCDT Diabetes Mellitus Tipo 2; SBD, Diretriz; ADA, Standards of Care
+Ref: MS, PCDT Diabetes Mellitus Tipo 2; SBD, Diretriz; ADA, Standards of Care in Diabetes (2027)
 
 ## Kit HAS Crônica na APS — Início e Ajuste (Para Casa) [CID I10] (Ambulatório / Alta)
 - Medida correta e risco: PA com técnica correta em 2 ocasiões / MAPA ou MRPA se dúvida; estratificar risco cardiovascular — Meta geral <130/80 mmHg se tolerado (individualizar idoso/frágil/diabético/DRC).
 - 1ª linha (escolher classe): Losartana 50 mg VO 1x/dia OU enalapril 10 mg VO 12/12h OU anlodipino 5 mg VO 1x/dia OU hidroclorotiazida/clortalidona — BRA/IECA preferidos se DM com albuminúria/DRC; tiazídico/bloqueador de cálcio muito eficazes em idoso e população negra.
-- Combinação (maioria precisa): Associar 2 classes em doses baixas (ex.: losartana 50 mg + anlodipino 5 mg, ou losartana + HCTZ 25 mg) 1x/dia — Preferir comprimido único combinado para adesão quando disponível.
+- Combinação (maioria precisa): Associar 2 classes em doses baixas (ex.: losartana 50 mg + anlodipino 5 mg, ou losartana + HCTZ 25 mg) 1x/dia — Preferir comprimido único combinado para adesão quando disponível. No diabetes, iniciar 2 classes se PA ≥ 140/90 mmHg (ADA 2027).
 - Se PA não controlada com 3 drogas: Adicionar espironolactona 25 mg VO 1x/dia (HAS resistente) e investigar adesão/causas secundárias — Monitorar K e creatinina 1–2 semanas após IECA/BRA/diurético/espironolactona.
 • Exames basais: creatinina/TFGe, K, glicemia/HbA1c, perfil lipídico, urina/albuminúria, ECG; fundo de olho conforme risco.
 • Estilo de vida: reduzir sal (<5 g/dia), peso, atividade física, álcool, tabagismo, apneia do sono.
 • Evitar AINE crônico, descongestionante e corticoide sem necessidade (elevam PA).
 • Gestante: NÃO usar IECA/BRA — metildopa, nifedipina de liberação prolongada ou hidralazina conforme protocolo GO. Crise hipertensiva segue protocolo próprio.
 Orientacoes: • Tomar todo dia no mesmo horário, mesmo com PA normal; não suspender por conta própria. • Medir PA em casa sentado, após 5 min de repouso, e anotar. • Retornar se PA repetidamente ≥180/110, dor no peito, falta de ar, fraqueza ou fala enrolada (emergência).
-Ref: SBC/SBH/SBN, Diretriz Brasileira de Hipertensão Arterial; MS, PCDT HAS; ESC, Hypertension Guidelines
+Ref: SBC/SBH/SBN, Diretriz Brasileira de Hipertensão Arterial; MS, PCDT HAS; ESC, Hypertension Guidelines; ADA, Standards of Care (2027) — HAS no diabetes
 
 ## Kit Ansiedade — TAG, Crise de Pânico e Ansiedade Aguda [CID F41.1] (Ambulatório / Alta)
 - Crise aguda no PS (descartar orgânico): Acolhimento, respiração lenta, ambiente calmo; se necessário hidroxizina 25 mg VO ou clonazepam 0,5 mg VO dose única — Descartar IAM, TEP, tireotoxicose, hipoglicemia, abstinência e substâncias antes de rotular pânico.
@@ -675,8 +678,9 @@ Ref: MS, Manejo da diarreia aguda na criança (planos A, B e C); OMS/UNICEF, dia
 • Plano de ação escrito: manutenção diária, o que fazer na piora, quando iniciar corticoide oral prescrito e quando procurar emergência.
 • Vacina influenza anual e pneumocócica conforme indicação; gestante: manter CI (asma não controlada é pior para o feto).
 • Crise aguda segue protocolo de crise asmática; alta com CI iniciado/ajustado e retorno em 2–7 dias.
+• Resgate preferencial anti-inflamatório (CI-formoterol ou CI-SABA — GINA 2026); nunca SABA isolado como único tratamento.
 Orientacoes: • Usar o inalador de controle todo dia mesmo sem sintomas, com espaçador e enxaguar a boca depois. • Levar o resgate sempre junto; se precisar cada vez mais, procurar atendimento. • Retornar se acordar à noite com falta de ar, resgate não aliviar ou lábios roxos.
-Ref: GINA, Global Strategy for Asthma Management and Prevention; SBPT, diretrizes de asma
+Ref: GINA, Global Strategy for Asthma Management and Prevention (2026); SBPT, diretrizes de asma
 
 ----- GINECOLOGIA E OBSTETRICIA -----
 
@@ -851,9 +855,9 @@ Ref: MS, Manual de Gestação de Alto Risco e Caderno de Atenção Básica — p
 • Consulta em 7–10 dias e revisão completa até 42 dias: PA, temperatura, lóquios, involução uterina, períneo/cesárea, mamas e amamentação, humor (blues x depressão pós-parto), contracepção, retorno à atividade sexual.
 • Amamentação: pega correta, livre demanda, esvaziar mama, tratar fissura com técnica e leite materno; ingurgitamento com ordenha e frio local entre mamadas.
 • Sinais de alerta: sangramento abundante/coágulos, febre, dor abdominal/perineal crescente, secreção fétida, cefaleia/visual (pré-eclâmpsia tardia), dor torácica/dispneia, dor/edema em panturrilha, tristeza intensa/ideação suicida.
-• Tromboprofilaxia conforme risco (cesárea, obesidade, imobilidade, trombofilia) — enoxaparina quando indicada.
+• Tromboprofilaxia (FEBRASGO nº 56): aplicar o escore em toda gestante hospitalizada/puérpera; se ≥ 3 e sem contraindicação, enoxaparina SC 1x/dia por peso (até 50 kg: 20 mg; >50–90: 40 mg; >90–130: 60 mg; >130–170: 80 mg; >170 kg: 0,6 mg/kg/dia), iniciar 8–12 h pós-parto, manter 10–15 dias após alta (até 6 semanas se alto risco persistente); escore < 3: deambulação/hidratação, sem HBPM.
 Orientacoes: • Lóquios diminuem e clareiam em 2–4 semanas; absorvente externo, higiene com água, sem ducha vaginal. • Amamentar em livre demanda; procurar banco de leite/UBS se dor, fissura ou bebê não ganhando peso. • Retornar imediatamente se sangramento forte, febre, dor de cabeça forte, falta de ar ou tristeza que não passa.
-Ref: MS, Manual de Gestação de Alto Risco e atenção ao puerpério; FEBRASGO, puerpério e amamentação; OMS, postnatal care
+Ref: MS, Manual de Gestação de Alto Risco e atenção ao puerpério; FEBRASGO, puerpério/amamentação e Protocolo nº 56 (prevenção do TEV); OMS, postnatal care
 
 ## Kit Candidíase Vulvovaginal [CID B37.3] (Ambulatório / Alta)
 - Não gestante — 1ª linha: Fluconazol 150 mg VO dose única — Alternativa tópica se preferência, interação ou recorrência com espécie não albicans.
@@ -917,7 +921,7 @@ Ref: WAO, Anaphylaxis Guidance (2020) e ASBAI (anafilaxia); AHA, ACLS (2020) (PC
 Preparo: Infusão IV direta lenta (não diluir em água destilada)
 - Peritonite Bacteriana Espontânea — PBE (Prevenção SHR): D1 (diagnóstico): 1,5 g/kg IV. D3 (48h após): 1,0 g/kg IV.
 - Paracentese de Grande Volume (> 5 Litros): 6 a 8 g IV para cada litro de líquido ascítico retirado acima de 5 litros.
-Ref: EASL, doença hepática descompensada (2018); AASLD, ascite/PBE
+Ref: EASL, doença hepática descompensada (2018); AASLD, ascite/PBE — na sepse, SSC 2026: sem albumina rotineira
 
 ## Alteplase (rtPA) — Trombolítico / Fibrinolítico | USO INTRAVENOSO | Frasco-ampola 50 mg + 50 mL diluente
 Preparo: Reconstituir sem agitar (1 mg/mL)
@@ -986,12 +990,12 @@ Ref: ADA, Standards of Care (cetoacidose diabética) — sem uso rotineiro fora 
 ## Brometo de Ipratrópio (Atrovent) — Broncodilatador Anticolinérgico | USO INALATÓRIO | Frasco gotas 0,25 mg/mL
 Preparo: 20 a 40 gotas + 3 a 5 mL SF 0,9%
 - Crise Asmática / DPOC Exacerbado / Broncoespasmo: 20 a 40 gotas diluídas em 3 a 5 mL de SF 0,9% via inalatória a cada 20 min na 1ª hora (associado ao Fenoterol).
-Ref: GINA (2024); SBPT, asma
+Ref: GINA (2026); SBPT, asma
 
 ## Bromoprida — Antiemético / Pró-cinético | USO ORAL / INTRAVENOSO | Comp. 10 mg | Ampola 10 mg/2 mL
 Preparo: VO direto | IV diluído em 10–20 mL SF 0,9%
 - Náuseas e Vômitos (Urgência e Pós-Operatório): 10 mg VO ou IV de 8/8 horas se náuseas ou vômitos. Na gestação, preferir dimenidrinato/metoclopramida conforme protocolo.
-Ref: Bula ANVISA/RENAME — sintomático sem diretriz forte; conferir em fonte oficial antes de prescrever
+Ref: Bula ANVISA/RENAME 2026 (Portaria GM/MS nº 12.741/2026) — sintomático sem diretriz forte; conferir em fonte oficial antes de prescrever
 
 ## Cabergolina — Agonista Dopaminérgico | USO ORAL | Comprimido 0,5 mg
 Preparo: Uso oral em dose única (inibição de lactação)
@@ -1052,7 +1056,7 @@ Ref: SBC, SCA (2021); AHA/ASA, prevenção secundária de AVC (2021)
 ## Cloreto de Potássio (KCl) 19,1% — Repositor Eletrolítico (Potássio) | USO INTRAVENOSO | Ampola 10 mL (25 mEq/ampola)
 Preparo: Periférico: 1 amp + 1000 mL SF 0,9% | Central: 2 amp + 1000 mL SF 0,9%
 - Hipocalemia Grave (K < 2,5–3,0 mEq/L ou ECG alterado): Periférico: 1 amp (25 mEq) + 1000 mL SF 0,9% IV em 3h. Central: 2 amp (50 mEq) + 1000 mL SF 0,9% IV em 3h.
-Ref: Bula ANVISA/RENAME; reposição hospitalar de potássio com monitorização conforme velocidade
+Ref: Bula ANVISA/RENAME 2026 (Portaria GM/MS nº 12.741/2026); reposição hospitalar de potássio com monitorização conforme velocidade
 
 ## Dexametasona — Corticosteroide Potente | USO INTRAVENOSO / ORAL | Ampola 4 mg/mL (2,5 mL = 10 mg) | Comp. 4 mg
 Preparo: IV: Pura lenta ou diluída em 50–100 mL SF 0,9%
@@ -1084,8 +1088,9 @@ Ref: SBC, insuficiência cardíaca; AHA, insuficiência cardíaca (2022)
 Preparo: SC direto (ajustar para 1 mg/kg 1x/dia se ClCr < 30 mL/min)
 - Anticoagulação Plena (TVP / TEP Estável / SCASSST): 1 mg/kg via SC de 12/12 horas (1 mg/kg 1x/dia se ClCr < 30 mL/min).
 - Profilaxia de TEV em Internados: 40 mg SC 1x/dia (ou 40 mg SC 12/12h se IMC > 40).
-ALERTA GESTACAO: anticoagulante de escolha na gestação; suspender 12–24 h antes de neuroeixo conforme dose.
-Ref: CHEST, tromboembolismo venoso (2021); FEBRASGO, tromboembolismo na gestação
+- Profilaxia de TEV — gestante/puérpera hospitalizada (escore FEBRASGO ≥ 3): Enoxaparina SC 1x/dia por peso: até 50 kg: 20 mg; >50–90 kg: 40 mg; >90–130 kg: 60 mg; >130–170 kg: 80 mg; >170 kg: 0,6 mg/kg/dia. Iniciar/reiniciar 8–12 h após parto/cesárea se sem contraindicação e cateter peridural retirado; neuroeixo ≥12 h após dose profilática. Após alta: manter 10–15 dias (até 6 semanas se alto risco persistente). Escore < 3: sem HBPM, medidas gerais. Creatinina > 1,5 mg/dL: contraindicação relativa — individualizar.
+ALERTA GESTACAO: anticoagulante de escolha na gestação; neuroeixo ≥12 h após dose profilática (≥24 h terapêutica); reiniciar 8–12 h pós-parto se sem contraindicação (FEBRASGO nº 56).
+Ref: CHEST, tromboembolismo venoso (2021); FEBRASGO, Protocolo de Obstetrícia nº 56 — prevenção do TEV em gestantes hospitalizadas e puérperas
 
 ## Escopolamina (Butilbrometo) — Antiespasmódico | USO ORAL / INTRAVENOSO | Comp. 10 mg | Ampola 20 mg/mL
 Preparo: VO direto | IV lento diluído em 10 mL SF 0,9%
@@ -1106,7 +1111,7 @@ Ref: AES, estado de mal epiléptico (2016); bula ANVISA
 ## Fenoterol (Berotec) — Broncodilatador Beta-2 Agonista | USO INALATÓRIO | Frasco gotas 5 mg/mL
 Preparo: 10 a 20 gotas + 3 a 5 mL SF 0,9%
 - Crise Asmática / DPOC Exacerbado (preferir salbutamol — GINA): Preferir salbutamol (SABA da GINA). Se fenoterol for a opção disponível: 10 a 20 gotas diluídas em 3 a 5 mL de SF 0,9% (3 ciclos de 20/20 min na 1ª hora), vigiando taquicardia/tremor. Não usar como tratamento de hipercalemia.
-Ref: Bula ANVISA (Berotec) — não é o SABA preferido da GINA (2024); preferir salbutamol
+Ref: Bula ANVISA (Berotec) — não é o SABA preferido da GINA (2026); preferir salbutamol
 
 ## Fentanil — Analgesia Opioide / Sedoanalgesia | USO INTRAVENOSO | Ampola 50 mcg/mL (2 mL ou 10 mL)
 Preparo: SRI: Puro lento | BIC: 20 mL (1000 mcg) + 80 mL SF 0,9% (10 mcg/mL)
@@ -1140,7 +1145,7 @@ Ref: FEBRASGO, pré-eclâmpsia; MS, Gestação de Alto Risco (2022); ACOG, hiper
 ## Hidrocortisona — Corticosteroide Sistêmico | USO INTRAVENOSO | Frasco-ampola 100 mg ou 500 mg
 Preparo: Reconstituir em 2 mL diluente (bolus IV direto ou em 50 mL SF 0,9%)
 - Choque Séptico Refratário às Drogas Vasoativas: 50 mg IV de 6/6 horas.
-Ref: Surviving Sepsis Campaign (2021) — choque com vasopressor persistente
+Ref: Surviving Sepsis Campaign (2026) — choque com vasopressor persistente
 
 ## Ibuprofeno — Anti-Inflamatório (AINE) | USO ORAL | Comp. 600 mg | Gotas 100 mg/mL
 Preparo: Uso oral após refeições (CONTRAINDICADO na gestação!)
@@ -1153,7 +1158,7 @@ Ref: Bula ANVISA; SBP, analgesia/antitérmico
 Preparo: CAD: 50 UI + 250 mL SF (0,2 UI/mL) | Hipercalemia: 10 UI + Glicose 50% 50 mL (25 g)
 - Cetoacidose Diabética (CAD) — BIC (Somente se K+ ≥ 3,3): BIC 0,1 UI/kg/h (sem bolus rotineiro; bolus só se atraso da infusão). Não iniciar se K+ < 3,3 (repor K+ e só então insulina); entre 3,3–5,2 adicionar 20–30 mEq de KCl por litro de soro junto à insulina.
 - Hipercalemia Grave (Solução Polarizante): 10 UI IV + Glicose 50% 50 mL (25 g) IV em 15–30 min, com glicemia seriada por até 6 h (risco de hipoglicemia).
-Ref: ADA, Standards of Care (CAD e hipercalemia); SBD, cetoacidose diabética
+Ref: Consenso ADA/EASD de crises hiperglicêmicas (2024) — CAD; SBD, cetoacidose diabética e hipercalemia
 
 ## Levofloxacino — Quinolona Respiratória | USO ORAL / INTRAVENOSO | Comp. 750 mg / 500 mg | Bolsa IV 750 mg
 Preparo: VO direto | IV infusão lenta em 60–90 min (CI na gestação)
@@ -1197,8 +1202,8 @@ Ref: SBC, SCA e insuficiência cardíaca aguda
 
 ## Noradrenalina (Norepinefrina) — Vasopressor Alfa/Beta-1 | USO INTRAVENOSO | Ampola 4 mg/4 mL (1 mg/mL)
 Preparo: 4 ampolas (16 mg) + 234 mL SG 5% (64 mcg/mL) — EQUIPO FOTOPROTEGIDO
-- Choque Séptico / Choque Cardiogênico (1ª Linha Vasopressor): Iniciar em BIC a 0,05 mcg/kg/min e titular até 2,0 mcg/kg/min para manter PAM ≥ 65 mmHg.
-Ref: Surviving Sepsis Campaign (2021)
+- Choque Séptico / Choque Cardiogênico (1ª Linha Vasopressor): Iniciar em BIC a 0,05 mcg/kg/min e titular até 2,0 mcg/kg/min para PAM 65 mmHg (60–65 mmHg se idade ≥ 65 anos — SSC 2026); periférica calibrosa se preciso, concomitante aos fluidos no choque instável.
+Ref: Surviving Sepsis Campaign (2026)
 
 ## Omeprazol — Inibidor da Bomba de Prótons | USO INTRAVENOSO / ORAL | Frasco 40 mg (IV) | Cápsula 20 mg (VO)
 Preparo: IV: Reconstituir 40 mg no diluente próprio lento | VO: em jejum
@@ -1240,12 +1245,12 @@ Ref: MS, PCDT de IST/sífilis (2022)
 ## Piperacilina + Tazobactam (Tazocin) — Antibiótico Anti-Pseudomonas | USO INTRAVENOSO | Frasco-ampola 4,5 g (4 g / 0,5 g)
 Preparo: 4,5 g + 100 mL SF 0,9% IV em 30 min (ou infusão estendida 4h)
 - Pneumonia Nosocomial / PAV / Sepse Abdominal / Neutropenia Febril: 4,5 g IV de 6/6 horas (ou 8/8h em infusão estendida de 4h).
-Ref: IDSA, pneumonia hospitalar/associada à ventilação; Surviving Sepsis Campaign (2021)
+Ref: IDSA, pneumonia hospitalar/associada à ventilação; Surviving Sepsis Campaign (2026)
 
 ## Prednisona — Corticosteroide Oral | USO ORAL | Comprimido 20 mg ou 5 mg
 Preparo: Uso oral pela manhã após o café
-- Crise Asmática / DPOC Exacerbado: Asma: 40–50 mg VO 1x/dia por 5 dias. DPOC (GOLD): 40 mg VO 1x/dia por 5 dias. Sem corticoide para prevenir reação bifásica da anafilaxia.
-Ref: GINA (2024), asma; GOLD (2024), DPOC — sem corticoide para prevenir reação bifásica
+- Crise Asmática / DPOC Exacerbado: Asma (GINA 2026): 40–50 mg VO 1x/dia por 5–7 dias. DPOC (GOLD): 40 mg VO 1x/dia por 5 dias. Sem corticoide para prevenir reação bifásica da anafilaxia.
+Ref: GINA (2026), asma; GOLD, DPOC — sem corticoide para prevenir reação bifásica
 
 ## Propofol — Hipnótico / Sedativo IV | USO INTRAVENOSO | Ampola 200 mg/20 mL (10 mg/mL)
 Preparo: Puro sem diluição (10 mg/mL) — evitar se hipotensão
@@ -1267,13 +1272,13 @@ Ref: Bula ANVISA — dose de SRI 1–1,2 mg/kg
 Preparo: Uso inalatório com espaçador
 - Crise Asmática (Urgência com Espaçador ou Alta Domiciliar): Urgência: 4 a 8 jatos com espaçador a cada 20 min na 1ªh. Alta: 2 a 4 jatos de 4/4h ou 6/6h se dispneia.
 - Hipercalemia Grave (Adjuvante Inalatório): 10 a 20 mg via nebulização (solução 5 mg/mL) como adjuvante — nunca monoterapia na hipercalemia grave.
-Ref: GINA (2024) — SABA de resgate associado a corticoide inalatório
+Ref: GINA (2026) — SABA de resgate associado a corticoide inalatório
 
 ## Soro Fisiológico 0,9% — Cristaloide Isotônico | USO INTRAVENOSO / NASAL | Frasco/Bolsa 100, 250, 500 ou 1000 mL
 Preparo: Infusão IV direta ou lavagem nasal com seringa
 - Expansão Volêmica (Sepse / Anafilaxia / Choque / HDA): Sepse/Anafilaxia: 30 mL/kg IV rápido nas 1ªs horas. HDA/HDB: 1000 a 2000 mL IV para PAS > 100 mmHg.
 - Dengue Grupo C / D (Sinais de Alarme / Choque): Grupo C: 10 mL/kg IV na 1ªh (até 3x). Grupo D: 20 mL/kg IV em 20 min (até 3x).
-Ref: Surviving Sepsis Campaign (2021), preferência por cristaloide balanceado; MS, manejo da dengue (2024)
+Ref: Surviving Sepsis Campaign (2026), preferência por cristaloide balanceado; MS, manejo da dengue (2024)
 
 ## Succinilcolina (Quelicin) — Bloqueador Neuromuscular Despolarizante | USO INTRAVENOSO | Frasco-ampola 100 mg
 Preparo: 100 mg + 10 mL AD (10 mg/mL) — CI hipercalemia, queimados > 48h, rabdomiólise
@@ -1284,7 +1289,7 @@ Ref: Bula ANVISA — conferir contraindicações em fonte oficial antes de presc
 Preparo: Zuspan (BIC): 24 mL MgSO4 50% (12 g) + 216 mL SF 0,9% (50 mg/mL -> 20 mL/h = 1 g/h)
 - Pré-Eclâmpsia Grave / Eclâmpsia — Esquema Zuspan (BIC IV): Ataque: 4 g (8 mL 50%) + 100 mL SF 0,9% IV em 15–20 min. Manutenção: 1 g/h IV em bomba por 24 h após parto/última crise (2 g/h em esquemas selecionados/recorrência). Vigiar reflexo patelar, FR ≥16 e diurese ≥25 mL/h.
 - Crise Asmática Grave Refratária na 1ª Hora: 2 g (20 mL MgSO4 10%) + 100 mL SF 0,9% IV em 20 minutos.
-Ref: FEBRASGO, pré-eclâmpsia/eclâmpsia (Zuspan); MS, Gestação de Alto Risco (2022); GINA (2024), asma grave
+Ref: FEBRASGO, pré-eclâmpsia/eclâmpsia (Zuspan); MS, Gestação de Alto Risco (2022); GINA (2026), asma grave
 
 ## Tramadol — Analgésico Opioide Fraco | USO INTRAVENOSO / ORAL | Ampola 100 mg/2 mL | Cápsula 50 mg
 Preparo: IV: 100 mg + 100 mL SF 0,9% em 20 min (dose máx 400 mg/dia)
@@ -1337,12 +1342,12 @@ Preparo: Dose por peso; vigiar função renal/audição
 - DIP Grave Internada (Associada à Clindamicina): Dose de ataque 2 mg/kg IV + manutenção 1,5 mg/kg IV de 8/8h (ajustar por função renal).
 - Sepse / Infecção Grave por Gram-Negativo: 5 a 7 mg/kg IV 1x/dia (dose única diária, ajustar por função renal).
 ALERTA GESTACAO: usar na gestação só com indicação clara (ototoxicidade fetal).
-Ref: MS, PCDT de IST (2022), DIP grave; bula ANVISA/RENAME — ajustar por peso e função renal
+Ref: MS, PCDT de IST (2022), DIP grave; bula ANVISA/RENAME 2026 (Portaria GM/MS nº 12.741/2026) — ajustar por peso e função renal
 
 ## Meropenem — Antibiótico Carbapenêmico | USO INTRAVENOSO | Frasco-ampola 1 g
 Preparo: 1 g + 100 mL SF 0,9% IV em 30 min (ou infusão estendida)
 - Sepse Grave / ESBL / Neutropenia Febril: 1 g IV de 8/8 horas (2 g 8/8h em meningite/pseudomonas, conforme protocolo).
-Ref: Bula ANVISA/RENAME; IDSA, gram-negativos resistentes — dose por foco/MIC e infusão estendida
+Ref: Bula ANVISA/RENAME 2026 (Portaria GM/MS nº 12.741/2026); IDSA, gram-negativos resistentes — dose por foco/MIC e infusão estendida
 
 ## Levetiracetam — Anticonvulsivante (2ª Linha EME) | USO INTRAVENOSO / ORAL | Ampola 500 mg/5 mL | Comp. 500 mg
 Preparo: Diluir em 100 mL SF 0,9% IV em 15 min
@@ -1369,7 +1374,7 @@ Ref: ESC, fibrilação atrial (2024) e insuficiência cardíaca (2021); bula ANV
 ## Vasopressina — Vasopressor | USO INTRAVENOSO | Ampola 20 UI/mL
 Preparo: BIC em acesso central preferencial
 - Choque Séptico Refratário (Associada à Noradrenalina): 0,01 a 0,03 UI/min IV em BIC.
-Ref: Surviving Sepsis Campaign (2021) — dose usual 0,03 UI/min associada à noradrenalina
+Ref: Surviving Sepsis Campaign (2026) — dose usual 0,03 UI/min associada à noradrenalina
 
 ## Glicose 50% — Eletrólito / Hipoglicemia | USO INTRAVENOSO | Ampola 10 mL (5 g)
 Preparo: IV lento em veia calibrosa (irritante)
@@ -1380,7 +1385,7 @@ Ref: ADA, Standards of Care (hipoglicemia); UK Kidney Association, hipercalemia 
 ## Ringer com Lactato — Cristaloide Balanceado | USO INTRAVENOSO | Bolsa 500 ou 1000 mL
 Preparo: Infusão IV direta
 - Expansão Volêmica (Sepse/Choque/Hemorragia): Cristaloide balanceado preferido ao SF 0,9% em grandes volumes; volume conforme reavaliação hemodinâmica.
-Ref: Surviving Sepsis Campaign (2021) — cristaloide balanceado preferido
+Ref: Surviving Sepsis Campaign (2026) — cristaloide balanceado preferido
 
 ## Metoclopramida — Antiemético / Pró-cinético | USO ORAL / INTRAVENOSO | Comp. 10 mg | Ampola 10 mg/2 mL
 Preparo: IV lento
@@ -1929,14 +1934,14 @@ Ref: NICE, anxiety; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
 ## Montelucaste — Antagonista de Leucotrienos | USO ORAL | Comp. 10 mg | Sachê/comp. mastigável pediátrico
 Preparo: Alerta neuropsiquiátrico (FDA): orientar família
 - Asma/rinite (adjuvante selecionado): 10 mg VO à noite (adulto); criança por idade conforme bula
-Ref: GINA, Global Initiative for Asthma (estratégia atualizada); Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+Ref: GINA, Global Strategy for Asthma (2026); Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
 
 ## Budesonida Inalatória — Corticoide Inalatório | USO INALATÓRIO | Spray 200 mcg/jato | Suspensão para nebulização 0,25–0,5 mg/mL
 Preparo: Enxaguar boca após; espaçador em criança
 - Asma — manutenção: 200–400 mcg inalatório 12/12h conforme degrau GINA
 - Crupe (laringite) criança: 2 mg nebulizado dose única conforme avaliação pediátrica
 ALERTA GESTACAO: corticoide inalatório pode ser mantido na gestação (asma controlada protege o feto).
-Ref: GINA, Global Initiative for Asthma (estratégia atualizada); SBP, Sociedade Brasileira de Pediatria — documentos científicos
+Ref: GINA, Global Strategy for Asthma (2026); SBP, Sociedade Brasileira de Pediatria — documentos científicos
 
 ## Beclometasona Nasal — Corticoide Nasal | USO NASAL TÓPICO | Spray nasal 50 mcg/jato
 Preparo: Apontar para lateral, não para o septo
@@ -1960,12 +1965,12 @@ Preparo: Enxaguar boca; esquema de manutenção e resgate só conforme prescriç
 - Asma — manutenção/resgate (esquema prescrito): 1 inalação 12/12h e 1 inalação extra se sintomas, respeitando máx. diário da bula
 - DPOC com exacerbações/eosinofilia: Conforme degrau GOLD e espirometria
 ALERTA GESTACAO: pode ser mantido na gestação quando indicado.
-Ref: GINA, Global Initiative for Asthma (estratégia atualizada); GOLD, Global Initiative for Chronic Obstructive Lung Disease
+Ref: GINA, Global Strategy for Asthma (2026); GOLD, Global Initiative for Chronic Obstructive Lung Disease
 
 ## Salmeterol + Fluticasona — LABA + Corticoide Inalatório | USO INALATÓRIO | Pó/spray 50/250 mcg ou 25/125 mcg
 Preparo: Não é resgate de crise (início lento); enxaguar boca
 - Asma/DPOC — manutenção: 1 inalação 12/12h conforme degrau
-Ref: GINA, Global Initiative for Asthma (estratégia atualizada); GOLD, Global Initiative for Chronic Obstructive Lung Disease
+Ref: GINA, Global Strategy for Asthma (2026); GOLD, Global Initiative for Chronic Obstructive Lung Disease
 
 ## Tiotrópio — Anticolinérgico Inalatório LAMA | USO INALATÓRIO | Cápsula inalatória 18 mcg | Spray 2,5 mcg/jato
 Preparo: Boca seca, retenção urinária/glaucoma: cautela
@@ -1974,15 +1979,15 @@ Ref: GOLD, Global Initiative for Chronic Obstructive Lung Disease; Bula ANVISA d
 
 ## Prednisolona — Corticoide Oral (Pediatria) | USO ORAL | Solução 3 mg/mL | Comp. 5 mg ou 20 mg
 Preparo: Manhã, com alimento; curso curto geralmente sem desmame
-- Crise de asma criança: 1–2 mg/kg VO 1x/dia (máx. 40–60 mg) por 3–5 dias
+- Crise de asma criança: 1–2 mg/kg VO 1x/dia (máx. 40 mg) por 3–5 dias (criança 6–11 anos — GINA 2026)
 - Crupe leve-moderado: Dose única conforme peso/avaliação pediátrica
-Ref: GINA, Global Initiative for Asthma (estratégia atualizada); SBP, Sociedade Brasileira de Pediatria — documentos científicos
+Ref: GINA, Global Strategy for Asthma (2026); SBP, Sociedade Brasileira de Pediatria — documentos científicos
 
 ## Metilprednisolona — Corticoide IV/Oral Potente | USO INTRAVENOSO / ORAL | Frasco-ampola 40 mg, 125 mg ou 500 mg | Comp. 4 mg/16 mg
 Preparo: Monitorar glicemia, PA, infecção; pulso só com especialista
-- Exacerbação grave asma/DPOC: 40–60 mg IV/VO 1x/dia por 5 dias (equivalente prednisona)
+- Exacerbação grave asma/DPOC: Asma: equivalente a prednisona 40–50 mg/dia por 5–7 dias (preferir VO se deglute — GINA 2026). DPOC: 40 mg IV/VO 1x/dia por 5 dias.
 - Pulso imunossupressor: 500 mg–1 g IV 1x/dia por 3 dias conforme doença/especialista
-Ref: GINA, Global Initiative for Asthma (estratégia atualizada); GOLD, Global Initiative for Chronic Obstructive Lung Disease; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
+Ref: GINA, Global Strategy for Asthma (2026); GOLD, Global Initiative for Chronic Obstructive Lung Disease; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)
 
 ## Oximetazolina Nasal — Descongestionante Nasal Tópico | USO NASAL TÓPICO | Spray/gotas 0,5 mg/mL
 Preparo: Máx. 3 dias (rinite medicamentosa); cautela HAS/cardiopatia
@@ -2316,43 +2321,43 @@ Ref: SBD, Diretriz da Sociedade Brasileira de Diabetes; MS, PCDT DM2; MS, PCDT D
 Preparo: Hipoglicemia; tomar com café da manhã
 - DM2: 1–2 mg VO 1x/dia, titular até 6–8 mg/dia
 ALERTA GESTACAO: evitar na gestação — insulina é o padrão.
-Ref: SBD, Diretriz da Sociedade Brasileira de Diabetes; MS, PCDT DM2; ADA, Standards of Care in Diabetes (American Diabetes Association)
+Ref: SBD, Diretriz da Sociedade Brasileira de Diabetes; MS, PCDT DM2; ADA, Standards of Care in Diabetes (2027)
 
 ## Sitagliptina — Inibidor DPP-4 | USO ORAL | Comprimido 50 mg ou 100 mg
 Preparo: Ajustar por função renal; baixo risco hipoglicemia isolada
 - DM2: 100 mg VO 1x/dia (ajustar rim)
 ALERTA GESTACAO: evitar na gestação — insulina é o padrão.
-Ref: SBD, Diretriz da Sociedade Brasileira de Diabetes; MS, PCDT DM2; ADA, Standards of Care in Diabetes (American Diabetes Association)
+Ref: SBD, Diretriz da Sociedade Brasileira de Diabetes; MS, PCDT DM2; ADA, Standards of Care in Diabetes (2027)
 
 ## Dapagliflozina — Inibidor SGLT2 | USO ORAL | Comprimido 10 mg
 Preparo: Infecção genital, depleção volume; pausar em doença aguda/jejum (cetoacidose euglicêmica)
-- DM2 / IC / DRC com albuminúria: 10 mg VO 1x/dia pela manhã
+- DM2 / IC / DRC com albuminúria: 10 mg VO 1x/dia pela manhã (DM2: considerar precocemente p/ proteção renal/cardiovascular — ADA 2027; conferir TFGe e risco de infecção genital)
 ALERTA GESTACAO: evitar na gestação.
-Ref: SBD, Diretriz da Sociedade Brasileira de Diabetes; MS, PCDT DM2; ADA, Standards of Care in Diabetes (American Diabetes Association); SBC, IC
+Ref: SBD, Diretriz da Sociedade Brasileira de Diabetes; MS, PCDT DM2; ADA, Standards of Care in Diabetes (2027); SBC, IC
 
 ## Empagliflozina — Inibidor SGLT2 | USO ORAL | Comprimido 10 mg ou 25 mg
 Preparo: Mesmas cautelas de classe
 - DM2 / IC: 10 mg VO 1x/dia (IC/DRC) ou 10–25 mg/dia (DM2)
 ALERTA GESTACAO: evitar na gestação.
-Ref: SBD, Diretriz da Sociedade Brasileira de Diabetes; MS, PCDT DM2; ADA, Standards of Care in Diabetes (American Diabetes Association); SBC, IC
+Ref: SBD, Diretriz da Sociedade Brasileira de Diabetes; MS, PCDT DM2; ADA, Standards of Care in Diabetes (2027); SBC, IC
 
 ## Insulina Humana NPH — Insulina Basal Intermediária | USO SUBCUTÂNEO | Frasco/caneta 100 UI/mL
 Preparo: Rodiziar locais; hipoglicemia; não misturar na mesma seringa com análogos
 - DM1/DM2 basal: 10 UI ou 0,1–0,2 UI/kg SC à noite, titular por glicemia de jejum
 ALERTA GESTACAO: insulina é o tratamento padrão na gestação.
-Ref: SBD, Diretriz da Sociedade Brasileira de Diabetes; MS, PCDT DM2; ADA, Standards of Care in Diabetes (American Diabetes Association)
+Ref: SBD, Diretriz da Sociedade Brasileira de Diabetes; MS, PCDT DM2; ADA, Standards of Care in Diabetes (2027)
 
 ## Insulina Glargina — Insulina Basal Longa | USO SUBCUTÂNEO | Caneta/frasco 100 UI/mL
 Preparo: 1x/dia no mesmo horário; não misturar
 - Diabetes basal: 10 UI ou 0,1–0,2 UI/kg SC 1x/dia, titular por jejum
 ALERTA GESTACAO: pode ser usada na gestação quando indicada (NPH/detemir têm mais dados).
-Ref: SBD, Diretriz da Sociedade Brasileira de Diabetes; MS, PCDT DM2; ADA, Standards of Care in Diabetes (American Diabetes Association)
+Ref: SBD, Diretriz da Sociedade Brasileira de Diabetes; MS, PCDT DM2; ADA, Standards of Care in Diabetes (2027)
 
 ## Insulina Asparte — Insulina Rápida Análoga | USO SUBCUTÂNEO | Caneta/frasco 100 UI/mL
 Preparo: Aplicar 0–15 min antes da refeição; correção conforme esquema
 - Bolus refeição/correção: Dose por carboidrato e fator de correção individualizados
 ALERTA GESTACAO: pode ser usada na gestação quando indicada.
-Ref: SBD, Diretriz da Sociedade Brasileira de Diabetes; MS, PCDT DM2; ADA, Standards of Care in Diabetes (American Diabetes Association)
+Ref: SBD, Diretriz da Sociedade Brasileira de Diabetes; MS, PCDT DM2; ADA, Standards of Care in Diabetes (2027)
 
 ## Levotiroxina — Hormônio Tireoidiano | USO ORAL | Comp. 25 mcg, 50 mcg, 75 mcg, 100 mcg ou 125 mcg
 Preparo: Jejum, 30–60 min antes do café; espaçar ferro/cálcio/IBP; TSH 6–8 semanas após ajuste
@@ -3151,4 +3156,4 @@ Declaro que compreendi as informações e autorizo a realização do procediment
 Assinatura e carimbo do médico responsável: ______________________ Testemunha: ______________________
 Ref: Código de Ética Médica (CFM); MS, segurança do paciente e consentimento informado
 
-Fim — Guia Master MedMuse v1.7.0. Atualizacao: editar a base no Plantao_Pro (docs/guia-master/README.md) e regenerar este texto.
+Fim — Guia Master MedMuse v1.8.0. Atualizacao: editar a base no Plantao_Pro (docs/guia-master/README.md) e regenerar este texto.

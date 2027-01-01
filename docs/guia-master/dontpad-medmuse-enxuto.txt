@@ -1,5 +1,5 @@
 GUIA MASTER DE PLANTAO — MedMuse (ENXUTO p/ Dontpad)
-Versao 1.7.0 | 313 medicacoes, 83 protocolos, 36 modelos
+Versao 1.8.0 | 313 medicacoes, 83 protocolos, 36 modelos
 Completo: https://alexandrealbuquerque000.github.io/Plantao-Pro/ (site) e Google Docs "GUIA MASTER DE PLANTAO — MedMuse" (pasta Plantao PS).
 AVISO: resumo de acesso rapido — dose/via/contraindicacao conferir na fonte oficial e adaptar ao paciente (peso, rim, gestacao, alergia, protocolo local). "…" = texto cortado: ver completo no site/Docs. Pagina publica p/ quem tem o link — sem dado de paciente.
 Regra GO: gestante sem dipirona oral de rotina; paracetamol e a 1a escolha.
@@ -12,7 +12,7 @@ Pneumonia Adquirida na Comunidade (PAC) — Internação [J18.9]
 Pneumonia Nosocomial e Associada à Ventilação (PAV) [J95.8]
   Piperacilina + Tazobactam 4,5g: 4,5 g + 100 mL SF 0,9% IV de 6/6h (ou…; Vancomicina 1g: Associar 1 a 2 g (15–20 mg/kg) IV de 12/12h. | Coletar aspirado traqueal quantitativo /… [IDSA/ATS]
 Crise Asmática Aguda [J45.9]
-  Fenoterol 5mg/mL (Berotec): 10 a 20 gotas + 3 a 5 mL SF 0,9% inalatório a…; Brometo de Ipratrópio 0,25mg/mL: 40 gotas (0,5 mg) associadas ao…; Prednisona 20mg: 40 a 60 mg (2 a 3 cp) VO 1x/dia pela manhã por 5 a 7 dias. | O2 para SatO2 93–95% + Fenoterol +… [GINA]
+  Fenoterol 5mg/mL (Berotec): 10 a 20 gotas + 3 a 5 mL SF 0,9% inalatório a…; Brometo de Ipratrópio 0,25mg/mL: 40 gotas (0,5 mg) associadas ao…; Prednisona 20mg: 40 a 50 mg VO 1x/dia pela manhã por 5 a 7 dias. | O2 so se SpO2 <92% (alvo 92-95%) + SABA +… [GINA 2026]
 Exacerbação Aguda de DPOC [J44.1]
   Fenoterol 5mg/mL + Brometo de Ipratrópio 0,25mg/mL: 10 a 20 gotas de…; Prednisona 20mg: 40 mg VO 1x/dia pela manhã por 5 dias.; Azitromicina 500mg: 01 comprimido (500 mg) VO 1x/dia por 5 dias (ou… | O2 baixo fluxo (1–3 L/min) com meta SatO2… [GOLD]
 Anafilaxia e Choque Anafilático [T78.2]
@@ -28,7 +28,7 @@ Taquiarritmias (TSVP e Fibrilação Atrial Aguda) [I47.1]
 Bradiarritmias Sintomáticas / Instáveis [I44.2]
   Atropina 0,5mg/mL: 1 mg (2 ampolas) IV bolus a cada 3–5 min (máx 3 mg).; Adrenalina 1mg/mL (BIC): 6 mg + 94 mL SF 0,9% (60 mcg/mL). Infundir a 2 a… | BAVT ou Mobitz II instável: preparar… [ESC]
 Sepse e Choque Séptico (Pacote da 1ª Hora) [A41.9]
-  Cristaloide Balanceado (Ringer Lactato): 30 mL/kg IV rápido nas primeiras…; Noradrenalina 4mg/4mL (BIC): BIC 0,05 a 2 mcg/kg/min para PAM ≥ 65 mmHg.…; Hidrocortisona 100mg: 50 mg IV de 6/6h apenas no choque séptico com… | Lactato + hemoculturas + ATB amplo… [Surviving Sepsis Campaign]
+  Cristaloide Balanceado (Ringer Lactato): 30 mL/kg IV rápido nas primeiras…; Noradrenalina 4mg/4mL (BIC): BIC 0,05 a 2 mcg/kg/min para PAM 65 (60-65 se >=65 anos).…; Hidrocortisona 100mg: 50 mg IV de 6/6h apenas no choque séptico com… | Lactato + hemoculturas + ATB amplo… [Surviving Sepsis Campaign]
 Trombose Venosa Profunda (TVP) e TEP Estável [I26.9]
   Enoxaparina Sódica (Clexane): 1 mg/kg SC de 12/12h (ajustar para 1 mg/kg… | Aplicar Escore de Wells. Se TEP maciço… [SBC]
 Cetoacidose Diabética (CAD) — Protocolo VIP [E10.1]

@@ -444,7 +444,7 @@
           }
         }
       ],
-      "reference": "EASL, doença hepática descompensada (2018); AASLD, ascite/PBE"
+      "reference": "EASL, doença hepática descompensada (2018); AASLD, ascite/PBE — na sepse, SSC 2026: sem albumina rotineira"
     },
     {
       "id": "med-alteplase",
@@ -1219,7 +1219,7 @@
           }
         }
       ],
-      "reference": "GINA (2024); SBPT, asma"
+      "reference": "GINA (2026); SBPT, asma"
     },
     {
       "id": "med-bromoprida",
@@ -1279,7 +1279,7 @@
           }
         }
       ],
-      "reference": "Bula ANVISA/RENAME — sintomático sem diretriz forte; conferir em fonte oficial antes de prescrever"
+      "reference": "Bula ANVISA/RENAME 2026 (Portaria GM/MS nº 12.741/2026) — sintomático sem diretriz forte; conferir em fonte oficial antes de prescrever"
     },
     {
       "id": "med-cabergolina",
@@ -1939,7 +1939,7 @@
           }
         }
       ],
-      "reference": "Bula ANVISA/RENAME; reposição hospitalar de potássio com monitorização conforme velocidade"
+      "reference": "Bula ANVISA/RENAME 2026 (Portaria GM/MS nº 12.741/2026); reposição hospitalar de potássio com monitorização conforme velocidade"
     },
     {
       "id": "med-dexametasona",
@@ -2321,10 +2321,24 @@
             "quantity": "SERINGAS PRÉ-ENCHIDAS",
             "instruction": "Aplicar via subcutânea no abdome."
           }
+        },
+        {
+          "condition": "Profilaxia de TEV — gestante/puérpera hospitalizada (escore FEBRASGO ≥ 3)",
+          "dose": "Enoxaparina SC 1x/dia por peso: até 50 kg: 20 mg; >50–90 kg: 40 mg; >90–130 kg: 60 mg; >130–170 kg: 80 mg; >170 kg: 0,6 mg/kg/dia. Iniciar/reiniciar 8–12 h após parto/cesárea se sem contraindicação e cateter peridural retirado; neuroeixo ≥12 h após dose profilática. Após alta: manter 10–15 dias (até 6 semanas se alto risco persistente). Escore < 3: sem HBPM, medidas gerais. Creatinina > 1,5 mg/dL: contraindicação relativa — individualizar.",
+          "protocolId": "prot-puerperio",
+          "preset": {
+            "presentation": "Seringa pré-enchida 40 mg/0,4 mL",
+            "route": "USO SUBCUTÂNEO",
+            "dose": "40 mg (Profilaxia TEV — faixa >50–90 kg)",
+            "frequency": "1x ao dia (Profilaxia)",
+            "duration": "Durante internação; 10–15 dias após alta (até 6 semanas se alto risco)",
+            "quantity": "SERINGAS PRÉ-ENCHIDAS",
+            "instruction": "Aplicar via subcutânea; registrar escore FEBRASGO, conduta e horário planejado de início no prontuário."
+          }
         }
       ],
-      "pregnancyAlert": "anticoagulante de escolha na gestação; suspender 12–24 h antes de neuroeixo conforme dose.",
-      "reference": "CHEST, tromboembolismo venoso (2021); FEBRASGO, tromboembolismo na gestação"
+      "pregnancyAlert": "anticoagulante de escolha na gestação; neuroeixo ≥12 h após dose profilática (≥24 h terapêutica); reiniciar 8–12 h pós-parto se sem contraindicação (FEBRASGO nº 56).",
+      "reference": "CHEST, tromboembolismo venoso (2021); FEBRASGO, Protocolo de Obstetrícia nº 56 — prevenção do TEV em gestantes hospitalizadas e puérperas"
     },
     {
       "id": "med-escopolamina",
@@ -2544,7 +2558,7 @@
           }
         }
       ],
-      "reference": "Bula ANVISA (Berotec) — não é o SABA preferido da GINA (2024); preferir salbutamol"
+      "reference": "Bula ANVISA (Berotec) — não é o SABA preferido da GINA (2026); preferir salbutamol"
     },
     {
       "id": "med-fentanil",
@@ -2938,7 +2952,7 @@
           }
         }
       ],
-      "reference": "Surviving Sepsis Campaign (2021) — choque com vasopressor persistente"
+      "reference": "Surviving Sepsis Campaign (2026) — choque com vasopressor persistente"
     },
     {
       "id": "med-ibuprofeno",
@@ -3081,7 +3095,7 @@
           }
         }
       ],
-      "reference": "ADA, Standards of Care (CAD e hipercalemia); SBD, cetoacidose diabética"
+      "reference": "Consenso ADA/EASD de crises hiperglicêmicas (2024) — CAD; SBD, cetoacidose diabética e hipercalemia"
     },
     {
       "id": "med-levofloxacino",
@@ -3568,7 +3582,7 @@
       "regimens": [
         {
           "condition": "Choque Séptico / Choque Cardiogênico (1ª Linha Vasopressor)",
-          "dose": "Iniciar em BIC a 0,05 mcg/kg/min e titular até 2,0 mcg/kg/min para manter PAM ≥ 65 mmHg.",
+          "dose": "Iniciar em BIC a 0,05 mcg/kg/min e titular até 2,0 mcg/kg/min para PAM 65 mmHg (60–65 mmHg se idade ≥ 65 anos — SSC 2026); periférica calibrosa se preciso, concomitante aos fluidos no choque instável.",
           "protocolId": "prot-sepse",
           "preset": {
             "presentation": "Ampola 4 mg/4 mL (1 mg/mL)",
@@ -3581,7 +3595,7 @@
           }
         }
       ],
-      "reference": "Surviving Sepsis Campaign (2021)"
+      "reference": "Surviving Sepsis Campaign (2026)"
     },
     {
       "id": "med-omeprazol",
@@ -4031,7 +4045,7 @@
           }
         }
       ],
-      "reference": "IDSA, pneumonia hospitalar/associada à ventilação; Surviving Sepsis Campaign (2021)"
+      "reference": "IDSA, pneumonia hospitalar/associada à ventilação; Surviving Sepsis Campaign (2026)"
     },
     {
       "id": "med-prednisona",
@@ -4075,7 +4089,7 @@
       "regimens": [
         {
           "condition": "Crise Asmática / DPOC Exacerbado",
-          "dose": "Asma: 40–50 mg VO 1x/dia por 5 dias. DPOC (GOLD): 40 mg VO 1x/dia por 5 dias. Sem corticoide para prevenir reação bifásica da anafilaxia.",
+          "dose": "Asma (GINA 2026): 40–50 mg VO 1x/dia por 5–7 dias. DPOC (GOLD): 40 mg VO 1x/dia por 5 dias. Sem corticoide para prevenir reação bifásica da anafilaxia.",
           "protocolId": "prot-asma",
           "preset": {
             "presentation": "Comprimido 20 mg",
@@ -4088,7 +4102,7 @@
           }
         }
       ],
-      "reference": "GINA (2024), asma; GOLD (2024), DPOC — sem corticoide para prevenir reação bifásica"
+      "reference": "GINA (2026), asma; GOLD, DPOC — sem corticoide para prevenir reação bifásica"
     },
     {
       "id": "med-propofol",
@@ -4317,7 +4331,7 @@
           "dose": "10 a 20 mg via nebulização (solução 5 mg/mL) como adjuvante — nunca monoterapia na hipercalemia grave."
         }
       ],
-      "reference": "GINA (2024) — SABA de resgate associado a corticoide inalatório"
+      "reference": "GINA (2026) — SABA de resgate associado a corticoide inalatório"
     },
     {
       "id": "med-sf09",
@@ -4394,7 +4408,7 @@
           }
         }
       ],
-      "reference": "Surviving Sepsis Campaign (2021), preferência por cristaloide balanceado; MS, manejo da dengue (2024)"
+      "reference": "Surviving Sepsis Campaign (2026), preferência por cristaloide balanceado; MS, manejo da dengue (2024)"
     },
     {
       "id": "med-succinilcolina",
@@ -4516,7 +4530,7 @@
           }
         }
       ],
-      "reference": "FEBRASGO, pré-eclâmpsia/eclâmpsia (Zuspan); MS, Gestação de Alto Risco (2022); GINA (2024), asma grave"
+      "reference": "FEBRASGO, pré-eclâmpsia/eclâmpsia (Zuspan); MS, Gestação de Alto Risco (2022); GINA (2026), asma grave"
     },
     {
       "id": "med-tramadol",
@@ -4755,7 +4769,7 @@
         }
       ],
       "pregnancyAlert": "usar na gestação só com indicação clara (ototoxicidade fetal).",
-      "reference": "MS, PCDT de IST (2022), DIP grave; bula ANVISA/RENAME — ajustar por peso e função renal"
+      "reference": "MS, PCDT de IST (2022), DIP grave; bula ANVISA/RENAME 2026 (Portaria GM/MS nº 12.741/2026) — ajustar por peso e função renal"
     },
     {
       "id": "med-meropenem",
@@ -4771,7 +4785,7 @@
           "dose": "1 g IV de 8/8 horas (2 g 8/8h em meningite/pseudomonas, conforme protocolo)."
         }
       ],
-      "reference": "Bula ANVISA/RENAME; IDSA, gram-negativos resistentes — dose por foco/MIC e infusão estendida"
+      "reference": "Bula ANVISA/RENAME 2026 (Portaria GM/MS nº 12.741/2026); IDSA, gram-negativos resistentes — dose por foco/MIC e infusão estendida"
     },
     {
       "id": "med-levetiracetam",
@@ -4856,7 +4870,7 @@
           "dose": "0,01 a 0,03 UI/min IV em BIC."
         }
       ],
-      "reference": "Surviving Sepsis Campaign (2021) — dose usual 0,03 UI/min associada à noradrenalina"
+      "reference": "Surviving Sepsis Campaign (2026) — dose usual 0,03 UI/min associada à noradrenalina"
     },
     {
       "id": "med-glicose50",
@@ -4892,7 +4906,7 @@
           "dose": "Cristaloide balanceado preferido ao SF 0,9% em grandes volumes; volume conforme reavaliação hemodinâmica."
         }
       ],
-      "reference": "Surviving Sepsis Campaign (2021) — cristaloide balanceado preferido"
+      "reference": "Surviving Sepsis Campaign (2026) — cristaloide balanceado preferido"
     },
     {
       "id": "med-metoclopramida",
@@ -6593,7 +6607,7 @@
           "dose": "10 mg VO à noite (adulto); criança por idade conforme bula"
         }
       ],
-      "reference": "GINA, Global Initiative for Asthma (estratégia atualizada); Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)"
+      "reference": "GINA, Global Strategy for Asthma (2026); Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)"
     },
     {
       "id": "med-budesonida-inalatoria",
@@ -6615,7 +6629,7 @@
         }
       ],
       "pregnancyAlert": "corticoide inalatório pode ser mantido na gestação (asma controlada protege o feto).",
-      "reference": "GINA, Global Initiative for Asthma (estratégia atualizada); SBP, Sociedade Brasileira de Pediatria — documentos científicos"
+      "reference": "GINA, Global Strategy for Asthma (2026); SBP, Sociedade Brasileira de Pediatria — documentos científicos"
     },
     {
       "id": "med-beclometasona-nasal",
@@ -6688,7 +6702,7 @@
         }
       ],
       "pregnancyAlert": "pode ser mantido na gestação quando indicado.",
-      "reference": "GINA, Global Initiative for Asthma (estratégia atualizada); GOLD, Global Initiative for Chronic Obstructive Lung Disease"
+      "reference": "GINA, Global Strategy for Asthma (2026); GOLD, Global Initiative for Chronic Obstructive Lung Disease"
     },
     {
       "id": "med-salmeterol-fluticasona",
@@ -6704,7 +6718,7 @@
           "dose": "1 inalação 12/12h conforme degrau"
         }
       ],
-      "reference": "GINA, Global Initiative for Asthma (estratégia atualizada); GOLD, Global Initiative for Chronic Obstructive Lung Disease"
+      "reference": "GINA, Global Strategy for Asthma (2026); GOLD, Global Initiative for Chronic Obstructive Lung Disease"
     },
     {
       "id": "med-tiotropio",
@@ -6733,7 +6747,7 @@
       "regimens": [
         {
           "condition": "Crise de asma criança",
-          "dose": "1–2 mg/kg VO 1x/dia (máx. 40–60 mg) por 3–5 dias",
+          "dose": "1–2 mg/kg VO 1x/dia (máx. 40 mg) por 3–5 dias (criança 6–11 anos — GINA 2026)",
           "protocolId": "prot-asma"
         },
         {
@@ -6741,7 +6755,7 @@
           "dose": "Dose única conforme peso/avaliação pediátrica"
         }
       ],
-      "reference": "GINA, Global Initiative for Asthma (estratégia atualizada); SBP, Sociedade Brasileira de Pediatria — documentos científicos"
+      "reference": "GINA, Global Strategy for Asthma (2026); SBP, Sociedade Brasileira de Pediatria — documentos científicos"
     },
     {
       "id": "med-metilprednisolona",
@@ -6754,7 +6768,7 @@
       "regimens": [
         {
           "condition": "Exacerbação grave asma/DPOC",
-          "dose": "40–60 mg IV/VO 1x/dia por 5 dias (equivalente prednisona)",
+          "dose": "Asma: equivalente a prednisona 40–50 mg/dia por 5–7 dias (preferir VO se deglute — GINA 2026). DPOC: 40 mg IV/VO 1x/dia por 5 dias.",
           "protocolId": "prot-asma"
         },
         {
@@ -6762,7 +6776,7 @@
           "dose": "500 mg–1 g IV 1x/dia por 3 dias conforme doença/especialista"
         }
       ],
-      "reference": "GINA, Global Initiative for Asthma (estratégia atualizada); GOLD, Global Initiative for Chronic Obstructive Lung Disease; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)"
+      "reference": "GINA, Global Strategy for Asthma (2026); GOLD, Global Initiative for Chronic Obstructive Lung Disease; Bula ANVISA do produto (consulta em bulas.anvisa.gov.br)"
     },
     {
       "id": "med-oximetazolina",
@@ -7764,7 +7778,7 @@
         }
       ],
       "pregnancyAlert": "evitar na gestação — insulina é o padrão.",
-      "reference": "SBD, Diretriz da Sociedade Brasileira de Diabetes; MS, PCDT DM2; ADA, Standards of Care in Diabetes (American Diabetes Association)"
+      "reference": "SBD, Diretriz da Sociedade Brasileira de Diabetes; MS, PCDT DM2; ADA, Standards of Care in Diabetes (2027)"
     },
     {
       "id": "med-sitagliptina",
@@ -7781,7 +7795,7 @@
         }
       ],
       "pregnancyAlert": "evitar na gestação — insulina é o padrão.",
-      "reference": "SBD, Diretriz da Sociedade Brasileira de Diabetes; MS, PCDT DM2; ADA, Standards of Care in Diabetes (American Diabetes Association)"
+      "reference": "SBD, Diretriz da Sociedade Brasileira de Diabetes; MS, PCDT DM2; ADA, Standards of Care in Diabetes (2027)"
     },
     {
       "id": "med-dapagliflozina",
@@ -7794,12 +7808,12 @@
       "regimens": [
         {
           "condition": "DM2 / IC / DRC com albuminúria",
-          "dose": "10 mg VO 1x/dia pela manhã",
+          "dose": "10 mg VO 1x/dia pela manhã (DM2: considerar precocemente p/ proteção renal/cardiovascular — ADA 2027; conferir TFGe e risco de infecção genital)",
           "protocolId": "prot-dm2-aps"
         }
       ],
       "pregnancyAlert": "evitar na gestação.",
-      "reference": "SBD, Diretriz da Sociedade Brasileira de Diabetes; MS, PCDT DM2; ADA, Standards of Care in Diabetes (American Diabetes Association); SBC, IC"
+      "reference": "SBD, Diretriz da Sociedade Brasileira de Diabetes; MS, PCDT DM2; ADA, Standards of Care in Diabetes (2027); SBC, IC"
     },
     {
       "id": "med-empagliflozina",
@@ -7816,7 +7830,7 @@
         }
       ],
       "pregnancyAlert": "evitar na gestação.",
-      "reference": "SBD, Diretriz da Sociedade Brasileira de Diabetes; MS, PCDT DM2; ADA, Standards of Care in Diabetes (American Diabetes Association); SBC, IC"
+      "reference": "SBD, Diretriz da Sociedade Brasileira de Diabetes; MS, PCDT DM2; ADA, Standards of Care in Diabetes (2027); SBC, IC"
     },
     {
       "id": "med-insulina-nph",
@@ -7834,7 +7848,7 @@
         }
       ],
       "pregnancyAlert": "insulina é o tratamento padrão na gestação.",
-      "reference": "SBD, Diretriz da Sociedade Brasileira de Diabetes; MS, PCDT DM2; ADA, Standards of Care in Diabetes (American Diabetes Association)"
+      "reference": "SBD, Diretriz da Sociedade Brasileira de Diabetes; MS, PCDT DM2; ADA, Standards of Care in Diabetes (2027)"
     },
     {
       "id": "med-insulina-glargina",
@@ -7851,7 +7865,7 @@
         }
       ],
       "pregnancyAlert": "pode ser usada na gestação quando indicada (NPH/detemir têm mais dados).",
-      "reference": "SBD, Diretriz da Sociedade Brasileira de Diabetes; MS, PCDT DM2; ADA, Standards of Care in Diabetes (American Diabetes Association)"
+      "reference": "SBD, Diretriz da Sociedade Brasileira de Diabetes; MS, PCDT DM2; ADA, Standards of Care in Diabetes (2027)"
     },
     {
       "id": "med-insulina-asparte",
@@ -7868,7 +7882,7 @@
         }
       ],
       "pregnancyAlert": "pode ser usada na gestação quando indicada.",
-      "reference": "SBD, Diretriz da Sociedade Brasileira de Diabetes; MS, PCDT DM2; ADA, Standards of Care in Diabetes (American Diabetes Association)"
+      "reference": "SBD, Diretriz da Sociedade Brasileira de Diabetes; MS, PCDT DM2; ADA, Standards of Care in Diabetes (2027)"
     },
     {
       "id": "med-levotiroxina",
@@ -9076,14 +9090,14 @@
           "role": "1ª Linha Corticoide",
           "route": "USO ORAL",
           "name": "Prednisona 20mg — 10 COMPRIMIDOS",
-          "posology": "40 a 60 mg (2 a 3 cp) VO 1x/dia pela manhã por 5 a 7 dias."
+          "posology": "40 a 50 mg VO 1x/dia pela manhã por 5 a 7 dias (adulto; GINA 2026)."
         },
         {
           "core": false,
           "role": "Alta (Resgate Spray)",
           "route": "USO INALATÓRIO",
           "name": "Salbutamol Spray (Aerolin) 100mcg — 01 FRASCO",
-          "posology": "Aplicar 2 a 4 jatos com espaçador de 4/4h ou 6/6h se falta de ar."
+          "posology": "4 a 10 jatos com espaçador a cada 20 min na 1ª hora, reavaliando a cada ciclo; alta: 2 a 4 jatos de 4/4h ou 6/6h se falta de ar."
         },
         {
           "core": false,
@@ -9093,9 +9107,9 @@
           "posology": "2 g (20 mL MgSO4 10%) + 100 mL SF 0,9% IV em 20 minutos."
         }
       ],
-      "conduct": "• O2 para SatO2 93–95% + Fenoterol + Ipratrópio 20/20 min na 1ªh + Corticoide precoce.\n• Refratária após 1ªh: Sulfato de Magnésio 2 g IV em 20 min.",
-      "orientations": "• Alta se Peak Flow > 60–70%, sem tiragem e SatO2 > 92% em AA. Prescrever Prednisona por 5–7 dias.",
-      "reference": "GINA, Global Strategy for Asthma (edição vigente); MS, PCDT de Asma"
+      "conduct": "• O2 suplementar SOMENTE se SpO2 < 92%, titulando para SpO2 92–95% (não hiperoxigenar; GINA 2026) + SABA (salbutamol preferido; fenoterol se for o disponível) + ipratrópio 20/20 min na 1ªh, reavaliando a cada ciclo + corticoide oral precoce (40–50 mg/dia, 5–7 dias).\n• Refratária após 1ªh: Sulfato de Magnésio 2 g IV em 20 min.",
+      "orientations": "• Alta se Peak Flow > 60–70%, sem tiragem e SpO2 ≥ 92% em ar ambiente. Prescrever prednisona 40–50 mg/dia por 5–7 dias e iniciar/ajustar corticoide inalatório (nunca SABA isolado).",
+      "reference": "GINA, Global Strategy for Asthma Management and Prevention (2026); MS, PCDT de Asma"
     },
     {
       "id": "prot-dpoc",
@@ -9341,7 +9355,7 @@
           "role": "1ª Linha Vasopressor",
           "route": "USO INTRAVENOSO",
           "name": "Noradrenalina 4mg/4mL (BIC) — 04 AMPOLAS",
-          "posology": "BIC 0,05 a 2 mcg/kg/min para PAM ≥ 65 mmHg. Pode iniciar em veia periférica calibrosa — não esperar acesso central. Associar vasopressina 0,03 UI/min se dose de noradrenalina em escalada (~0,25–0,5 mcg/kg/min) — SSC 2021."
+          "posology": "BIC 0,05 a 2 mcg/kg/min para PAM 65 mmHg (60–65 mmHg se idade ≥ 65 anos — SSC 2026). Pode iniciar em veia periférica calibrosa — não esperar acesso central; no choque instável, iniciar concomitante aos fluidos. Associar vasopressina 0,03 UI/min se dose de noradrenalina em escalada (~0,25–0,5 mcg/kg/min)."
         },
         {
           "core": false,
@@ -9351,9 +9365,9 @@
           "posology": "50 mg IV de 6/6 horas apenas no choque séptico com necessidade persistente de vasopressor."
         }
       ],
-      "conduct": "• Lactato + hemoculturas + ATB amplo espectro na 1ªh + cristaloide balanceado 30 mL/kg nas primeiras 3 h na hipoperfusão, com reavaliação frequente (individualizar em IC/DRC/obesidade).\n• Noradrenalina precoce, inclusive periférica, para PAM ≥ 65 mmHg.",
-      "orientations": "• UTI imediata.",
-      "reference": "Surviving Sepsis Campaign (2021); ILAS, protocolo de sepse"
+      "conduct": "• Lactato + hemoculturas + ATB amplo espectro na 1ªh (beta-lactâmico: dose de ataque e depois infusão prolongada na manutenção — SSC 2026) + cristaloide balanceado 30 mL/kg nas primeiras 3 h na hipoperfusão, com reavaliação frequente (individualizar em IC/DRC/obesidade; peso ajustado/ideal se IMC > 30).\n• Noradrenalina precoce, inclusive periférica, para PAM 65 mmHg (60–65 mmHg se ≥ 65 anos); choque instável: vasopressor concomitante aos fluidos, sem esperar completar o volume.\n• Controle de foco o mais cedo possível, idealmente em até 6 h; sem albumina rotineira (cristaloide isolado — albumina só considerar após grande volume de cristaloide ou na cirrose).",
+      "orientations": "• UTI em até 6 h se indicada; reavaliar perfusão/lactato e descalonar ATB com culturas.",
+      "reference": "Surviving Sepsis Campaign (2026); ILAS, protocolo de sepse"
     },
     {
       "id": "prot-tvp-tep",
@@ -9414,7 +9428,7 @@
       ],
       "conduct": "• Ordem VIP: Volume -> Íons (Potássio!) -> Insulina.\n• Quando HGT atingir 200–250 mg/dL: associar SG 5% e reduzir insulina BIC para 0,05 UI/kg/h até fechar ânion-gap.",
       "orientations": "• HGT de 1/1h; gasometria e eletrólitos de 2/2h a 4/4h.",
-      "reference": "ADA/EASD, consenso de crises hiperglicêmicas; SBD, diretrizes de diabetes"
+      "reference": "Consenso ADA/EASD/JBDS/AACE/DTS de crises hiperglicêmicas (2024); SBD, diretrizes de diabetes"
     },
     {
       "id": "prot-hipercalemia",
@@ -10803,7 +10817,7 @@
       ],
       "conduct": "• Sulfonilureia e insulina de longa ação: observação/internação por recorrência (≥24h).\n• Não dar insulina para 'corrigir rebote' sem reavaliar; procurar causa (dose, refeição, álcool, função renal, sepse).\n• Tiamina antes de glicose no etilista desnutrido.",
       "orientations": "• Orientação sobre hipoglicemia, glucagon domiciliar se risco, ajuste do esquema com médico assistente.",
-      "reference": "ADA Standards of Care, hypoglycemia; SBD, diretrizes"
+      "reference": "ADA Standards of Care (2027), hypoglycemia; SBD, diretrizes"
     },
     {
       "id": "prot-hdb",
@@ -11302,7 +11316,7 @@
       ],
       "conduct": "• Avaliação: sintomas (poliúria, sede, perda de peso, visão turva), sinais de infecção, pé diabético, medicações, última HbA1c, função renal, potássio.\n• Internar se: cetose/acidose, osmolaridade alta, desidratação grave, alteração de consciência, infecção grave, glicemia persistentemente >400–500 mg/dL com sintomas ou sem suporte domiciliar.\n• Alta só com glicemia em queda, hidratado, sem cetose, orientado, com medicação/insulina e retorno marcado.\n• Educar: automonitorização se usa insulina/sulfonilureia, sinais de hipoglicemia e regra dos 15, dias de doença (não suspender insulina basal).",
       "orientations": "• Tomar medicação/insulina nos horários, monitorar glicemia conforme orientado, hidratar-se.\n• Retornar se vômitos, dor abdominal, respiração rápida, sonolência, febre, ferida no pé ou glicemia persistentemente alta com mal-estar.\n• Trazer caderneta de glicemias e todas as medicações no retorno em 7–14 dias.",
-      "reference": "ADA, Standards of Care — hyperglycemia in hospital e DKA/HHS; SBD, Diretriz; MS, PCDT DM2"
+      "reference": "ADA, Standards of Care (2027) — hyperglycemia in hospital e DKA/HHS; SBD, Diretriz; MS, PCDT DM2"
     },
     {
       "id": "prot-dm2-aps",
@@ -11345,12 +11359,12 @@
           "role": "Proteção cardiorrenal",
           "route": "USO ORAL",
           "name": "Estatina, IECA/BRA se HAS/albuminúria, AAS só em prevenção secundária",
-          "posology": "Rastrear retinopatia, nefropatia (creatinina/TFGe + albuminúria), pé diabético e neuropatia anualmente."
+          "posology": "Rastrear retinopatia, nefropatia (creatinina/TFGe + albuminúria), pé diabético e neuropatia anualmente. ADA 2027: iSGLT2 precoce p/ prevenção de DRC no DM2; CGM desde o diagnóstico."
         }
       ],
-      "conduct": "• Confirmar diagnóstico (glicemia jejum ≥126, HbA1c ≥6,5%, TOTG ou glicemia aleatória ≥200 com sintomas — repetir se assintomático).\n• Exames basais: HbA1c, glicemia, perfil lipídico, creatinina/TFGe, relação albumina/creatinina urinária, TSH se indicado, ECG conforme risco.\n• Vacinas: influenza anual, pneumocócica, hepatite B, COVID e dT conforme calendário.\n• Encaminhar: endócrino (controle difícil), oftalmo, nefro, nutrição, educação em diabetes; gestante com DM segue pré-natal de alto risco.",
+      "conduct": "• Confirmar diagnóstico (glicemia jejum ≥126, HbA1c ≥6,5%, TOTG ou glicemia aleatória ≥200 com sintomas — repetir se assintomático).\n• Exames basais: HbA1c, glicemia, perfil lipídico, creatinina/TFGe, relação albumina/creatinina urinária, TSH se indicado, ECG conforme risco.\n• Vacinas: influenza anual, pneumocócica, hepatite B, COVID e dT conforme calendário.\n• Encaminhar: endócrino (controle difícil), oftalmo, nefro, nutrição, educação em diabetes; gestante com DM segue pré-natal de alto risco.\n• ADA 2027: considerar CGM desde o diagnóstico, em qualquer esquema (insulina ou não); sistema automatizado de insulina (AID) é o preferido no DM1 e pode ser considerado no DM2 em basal fora da meta — encaminhar ao especialista.\n• ADA 2027: iSGLT2 precoce para prevenir DRC no DM2 (sobretudo com risco cardiovascular), sem esperar albuminúria; insulina basal semanal é opção (disponibilidade/especialista). HAS no DM: iniciar 2 anti-hipertensivos se PA ≥ 140/90 mmHg.",
       "orientations": "• Tomar metformina com alimento; se diarreia persistente, avisar (existe forma XR).\n• Sinais de hipoglicemia (suor frio, tremor, confusão): 15 g de carboidrato rápido e rechecar em 15 min.\n• Cuidar dos pés diariamente, não andar descalço, procurar atendimento se ferida.\n• Retorno com HbA1c em 3 meses até atingir meta, depois 6/6 meses.",
-      "reference": "MS, PCDT Diabetes Mellitus Tipo 2; SBD, Diretriz; ADA, Standards of Care"
+      "reference": "MS, PCDT Diabetes Mellitus Tipo 2; SBD, Diretriz; ADA, Standards of Care in Diabetes (2027)"
     },
     {
       "id": "prot-has-aps",
@@ -11379,7 +11393,7 @@
           "role": "Combinação (maioria precisa)",
           "route": "USO ORAL",
           "name": "Associar 2 classes em doses baixas (ex.: losartana 50 mg + anlodipino 5 mg, ou losartana + HCTZ 25 mg) 1x/dia",
-          "posology": "Preferir comprimido único combinado para adesão quando disponível."
+          "posology": "Preferir comprimido único combinado para adesão quando disponível. No diabetes, iniciar 2 classes se PA ≥ 140/90 mmHg (ADA 2027)."
         },
         {
           "core": false,
@@ -11391,7 +11405,7 @@
       ],
       "conduct": "• Exames basais: creatinina/TFGe, K, glicemia/HbA1c, perfil lipídico, urina/albuminúria, ECG; fundo de olho conforme risco.\n• Estilo de vida: reduzir sal (<5 g/dia), peso, atividade física, álcool, tabagismo, apneia do sono.\n• Evitar AINE crônico, descongestionante e corticoide sem necessidade (elevam PA).\n• Gestante: NÃO usar IECA/BRA — metildopa, nifedipina de liberação prolongada ou hidralazina conforme protocolo GO. Crise hipertensiva segue protocolo próprio.",
       "orientations": "• Tomar todo dia no mesmo horário, mesmo com PA normal; não suspender por conta própria.\n• Medir PA em casa sentado, após 5 min de repouso, e anotar.\n• Retornar se PA repetidamente ≥180/110, dor no peito, falta de ar, fraqueza ou fala enrolada (emergência).",
-      "reference": "SBC/SBH/SBN, Diretriz Brasileira de Hipertensão Arterial; MS, PCDT HAS; ESC, Hypertension Guidelines"
+      "reference": "SBC/SBH/SBN, Diretriz Brasileira de Hipertensão Arterial; MS, PCDT HAS; ESC, Hypertension Guidelines; ADA, Standards of Care (2027) — HAS no diabetes"
     },
     {
       "id": "prot-ansiedade",
@@ -11799,9 +11813,9 @@
           "posology": "Descartar retenção de restos, infecção de ferida, mastite, ITU e trombose no diferencial da febre puerperal."
         }
       ],
-      "conduct": "• Consulta em 7–10 dias e revisão completa até 42 dias: PA, temperatura, lóquios, involução uterina, períneo/cesárea, mamas e amamentação, humor (blues x depressão pós-parto), contracepção, retorno à atividade sexual.\n• Amamentação: pega correta, livre demanda, esvaziar mama, tratar fissura com técnica e leite materno; ingurgitamento com ordenha e frio local entre mamadas.\n• Sinais de alerta: sangramento abundante/coágulos, febre, dor abdominal/perineal crescente, secreção fétida, cefaleia/visual (pré-eclâmpsia tardia), dor torácica/dispneia, dor/edema em panturrilha, tristeza intensa/ideação suicida.\n• Tromboprofilaxia conforme risco (cesárea, obesidade, imobilidade, trombofilia) — enoxaparina quando indicada.",
+      "conduct": "• Consulta em 7–10 dias e revisão completa até 42 dias: PA, temperatura, lóquios, involução uterina, períneo/cesárea, mamas e amamentação, humor (blues x depressão pós-parto), contracepção, retorno à atividade sexual.\n• Amamentação: pega correta, livre demanda, esvaziar mama, tratar fissura com técnica e leite materno; ingurgitamento com ordenha e frio local entre mamadas.\n• Sinais de alerta: sangramento abundante/coágulos, febre, dor abdominal/perineal crescente, secreção fétida, cefaleia/visual (pré-eclâmpsia tardia), dor torácica/dispneia, dor/edema em panturrilha, tristeza intensa/ideação suicida.\n• Tromboprofilaxia (FEBRASGO nº 56): aplicar o escore em toda gestante hospitalizada/puérpera; se ≥ 3 e sem contraindicação, enoxaparina SC 1x/dia por peso (até 50 kg: 20 mg; >50–90: 40 mg; >90–130: 60 mg; >130–170: 80 mg; >170 kg: 0,6 mg/kg/dia), iniciar 8–12 h pós-parto, manter 10–15 dias após alta (até 6 semanas se alto risco persistente); escore < 3: deambulação/hidratação, sem HBPM.",
       "orientations": "• Lóquios diminuem e clareiam em 2–4 semanas; absorvente externo, higiene com água, sem ducha vaginal.\n• Amamentar em livre demanda; procurar banco de leite/UBS se dor, fissura ou bebê não ganhando peso.\n• Retornar imediatamente se sangramento forte, febre, dor de cabeça forte, falta de ar ou tristeza que não passa.",
-      "reference": "MS, Manual de Gestação de Alto Risco e atenção ao puerpério; FEBRASGO, puerpério e amamentação; OMS, postnatal care"
+      "reference": "MS, Manual de Gestação de Alto Risco e atenção ao puerpério; FEBRASGO, puerpério/amamentação e Protocolo nº 56 (prevenção do TEV); OMS, postnatal care"
     },
     {
       "id": "prot-candidiase-vulvovaginal",
@@ -12038,9 +12052,9 @@
           "posology": "Nunca LABA sem corticoide inalatório na asma."
         }
       ],
-      "conduct": "• Avaliar controle (sintomas diurnos/noturnos, resgate, limitação, exacerbações), técnica, adesão, gatilhos, tabagismo/vaping, comorbidades e espirometria.\n• Plano de ação escrito: manutenção diária, o que fazer na piora, quando iniciar corticoide oral prescrito e quando procurar emergência.\n• Vacina influenza anual e pneumocócica conforme indicação; gestante: manter CI (asma não controlada é pior para o feto).\n• Crise aguda segue protocolo de crise asmática; alta com CI iniciado/ajustado e retorno em 2–7 dias.",
+      "conduct": "• Avaliar controle (sintomas diurnos/noturnos, resgate, limitação, exacerbações), técnica, adesão, gatilhos, tabagismo/vaping, comorbidades e espirometria.\n• Plano de ação escrito: manutenção diária, o que fazer na piora, quando iniciar corticoide oral prescrito e quando procurar emergência.\n• Vacina influenza anual e pneumocócica conforme indicação; gestante: manter CI (asma não controlada é pior para o feto).\n• Crise aguda segue protocolo de crise asmática; alta com CI iniciado/ajustado e retorno em 2–7 dias.\n• Resgate preferencial anti-inflamatório (CI-formoterol ou CI-SABA — GINA 2026); nunca SABA isolado como único tratamento.",
       "orientations": "• Usar o inalador de controle todo dia mesmo sem sintomas, com espaçador e enxaguar a boca depois.\n• Levar o resgate sempre junto; se precisar cada vez mais, procurar atendimento.\n• Retornar se acordar à noite com falta de ar, resgate não aliviar ou lábios roxos.",
-      "reference": "GINA, Global Strategy for Asthma Management and Prevention; SBPT, diretrizes de asma"
+      "reference": "GINA, Global Strategy for Asthma Management and Prevention (2026); SBPT, diretrizes de asma"
     }
   ],
   "evolutions": [
